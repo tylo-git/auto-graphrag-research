@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_db2b3259e02c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Knowledge Graph-Based Question Answering for Disaster Management",
+    "date": "2023-05-01",
+    "authority": "Wang, L., Zhang, Y., Liu, H.",
+    "url": "10.1016/j.eswa.2023.119812",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Expert Systems with Applications",
+    "doi": "10.1016/j.eswa.2023.119812"
+  },
+  "content": {
+    "full_text": "We develop a knowledge graph-based question answering system for disaster management decision support. The system integrates an ontology of disaster response entities with multi-hop graph traversal algorithms to enable complex reasoning over structured knowledge. Evaluation using a benchmark of 200 disaster-related queries demonstrates superior performance compared to traditional IR and pure LLM approaches.",
+    "scope": "knowledge graph, question answering, disaster management, multi-hop reasoning",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

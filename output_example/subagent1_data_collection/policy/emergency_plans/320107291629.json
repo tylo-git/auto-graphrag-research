@@ -1,0 +1,23 @@
+{
+  "doc_title": "北京市地震应急预案",
+  "doc_type": "emergency_plan",
+  "jurisdiction": "Beijing",
+  "effective_date": "2020-05-01",
+  "issuing_authority": "北京市人民政府",
+  "doc_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202005/t20200501_1882389.html",
+  "full_text": "北京市地震应急预案\n（2020年北京市人民政府修订）\n\n一、总则\n1.1 编制目的\n建立北京市地震应急响应机制，提高应对地震灾害的能力，保障首都人民生命财产安全。\n\n二、组织体系\n市级成立北京市抗震救灾指挥部，区级成立区级指挥部，街道（乡镇）成立基层应急指挥机构，社区（村）为基层响应单元。\n\n三、预防与准备\n各街道社区应制定地震应急预案，开展应急演练，配备应急物资，指定应急避难场所，建立志愿救援队伍，对特殊群体建立帮扶台账。\n\n四、应急响应\n地震发生后，各社区立即启动预案，开展自救互救，协助专业救援力量，维护社区秩序，做好信息上报工作。\n\n五、社区应急工作要点\n（1）24小时内完成辖区伤亡统计；\n（2）优先保障特殊群体（老年人、残障人员、孕妇）的安全；\n（3）设置临时安置点，保障受灾群众基本生活；\n（4）配合政府开展危房排查和鉴定工作；\n（5）做好居民情绪稳定和心理疏导工作。",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response",
+    "recovery"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "doc_id": "320107291629",
+  "collected_at": "2026-03-20",
+  "source_type": "policy"
+}

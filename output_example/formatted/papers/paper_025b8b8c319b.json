@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_025b8b8c319b",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "date": "2020-11-01",
+    "authority": "Lewis, P., Perez, E., Piktus, A., Petroni, F., et al.",
+    "url": "10.48550/arXiv.2005.11401",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Advances in Neural Information Processing Systems",
+    "doi": "10.48550/arXiv.2005.11401"
+  },
+  "content": {
+    "full_text": "We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) models, in which parametric and non-parametric memories are combined for language generation. We endow pre-trained, parametric-memory generation models with a non-parametric memory through a learned retrieval mechanism. RAG models prove to be flexible and achieve state of the art results on knowledge intensive NLP tasks.",
+    "scope": "retrieval-augmented generation, RAG, knowledge-intensive NLP, question answering",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

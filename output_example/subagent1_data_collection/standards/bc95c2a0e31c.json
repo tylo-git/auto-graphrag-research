@@ -1,0 +1,21 @@
+{
+  "standard_code": "GB/T 24439-2009",
+  "standard_title": "政府应急管理机构及基本装备",
+  "version": "2009年版",
+  "effective_date": "2009-06-01",
+  "issuing_body": "国家标准化管理委员会",
+  "standard_url": "https://www.gb688.cn/bzgk/gb/newGbInfo?hcno=example3",
+  "scope": "规定基层应急管理机构设置和基本应急装备配备要求。",
+  "key_provisions": "3 基层应急管理机构\n3.1 乡镇（街道）应设立应急管理办公室，配备专职或兼职应急管理人员；\n3.2 村（居）委员会应确定应急联络员，负责应急信息收集和上报。\n\n4 基本装备配备\n乡镇（街道）基本应急装备：\n（1）通讯：有线电话、无线通讯（对讲机）；\n（2）搜救：手电、铁铲、钢钎等简易搜救工具；\n（3）急救：急救箱、担架；\n（4）个人防护：安全帽、手套、防护服等。\n\n社区应根据实际情况，参照上述标准配备相应应急装备，建立台账，定期检查维护。",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "TechnicalStandard",
+    "ResourceRequirement"
+  ],
+  "standard_id": "bc95c2a0e31c",
+  "collected_at": "2026-03-20",
+  "source_type": "standard"
+}

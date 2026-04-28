@@ -1,0 +1,229 @@
+{
+  "evaluation": "E.3 RAG Retrieval Comparison",
+  "timestamp": "2026-03-21",
+  "total_questions": 20,
+  "mode_averages": {
+    "hybrid": {
+      "confidence": 0.85,
+      "graph_path_count": 5.25,
+      "vector_result_count": 5.0,
+      "source_count": 7.7,
+      "answer_length": 2451.15,
+      "graph_score": 0.71,
+      "vector_score": 1.0,
+      "source_diversity_score": 1.0,
+      "pma_coverage_score": 1.0,
+      "composite_score": 0.94,
+      "latency_seconds": 28.786
+    },
+    "graph_only": {
+      "confidence": 0.6725,
+      "graph_path_count": 5.25,
+      "vector_result_count": 0.0,
+      "source_count": 3.75,
+      "answer_length": 1578.6,
+      "graph_score": 0.71,
+      "vector_score": 0.0,
+      "source_diversity_score": 0.63,
+      "pma_coverage_score": 0.85,
+      "composite_score": 0.7145,
+      "latency_seconds": 20.0145
+    },
+    "vector_only": {
+      "confidence": 0.55,
+      "graph_path_count": 0.0,
+      "vector_result_count": 5.0,
+      "source_count": 5.0,
+      "answer_length": 2151.2,
+      "graph_score": 0.0,
+      "vector_score": 1.0,
+      "source_diversity_score": 1.0,
+      "pma_coverage_score": 1.0,
+      "composite_score": 0.82,
+      "latency_seconds": 24.8955
+    }
+  },
+  "type_averages": {
+    "solution": {
+      "hybrid": {
+        "confidence": 0.8583,
+        "graph_path_count": 5.5,
+        "vector_result_count": 5.0,
+        "source_count": 7.75,
+        "answer_length": 2414.3333,
+        "graph_score": 0.7167,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.9433,
+        "latency_seconds": 29.1308
+      },
+      "graph_only": {
+        "confidence": 0.6792,
+        "graph_path_count": 5.5,
+        "vector_result_count": 0.0,
+        "source_count": 3.8333,
+        "answer_length": 1584.1667,
+        "graph_score": 0.7167,
+        "vector_score": 0.0,
+        "source_diversity_score": 0.65,
+        "pma_coverage_score": 0.8333,
+        "composite_score": 0.7183,
+        "latency_seconds": 20.21
+      },
+      "vector_only": {
+        "confidence": 0.55,
+        "graph_path_count": 0.0,
+        "vector_result_count": 5.0,
+        "source_count": 5.0,
+        "answer_length": 2154.5,
+        "graph_score": 0.0,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.82,
+        "latency_seconds": 24.3433
+      }
+    },
+    "causal_chain": {
+      "hybrid": {
+        "confidence": 0.95,
+        "graph_path_count": 8.0,
+        "vector_result_count": 5.0,
+        "source_count": 9.0,
+        "answer_length": 2678.5,
+        "graph_score": 1.0,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.98,
+        "latency_seconds": 33.43
+      },
+      "graph_only": {
+        "confidence": 0.925,
+        "graph_path_count": 8.0,
+        "vector_result_count": 0.0,
+        "source_count": 6.0,
+        "answer_length": 1673.0,
+        "graph_score": 1.0,
+        "vector_score": 0.0,
+        "source_diversity_score": 0.9,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.94,
+        "latency_seconds": 18.655
+      },
+      "vector_only": {
+        "confidence": 0.55,
+        "graph_path_count": 0.0,
+        "vector_result_count": 5.0,
+        "source_count": 5.0,
+        "answer_length": 1865.0,
+        "graph_score": 0.0,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.82,
+        "latency_seconds": 24.495
+      }
+    },
+    "factual": {
+      "hybrid": {
+        "confidence": 0.85,
+        "graph_path_count": 5.3333,
+        "vector_result_count": 5.0,
+        "source_count": 7.6667,
+        "answer_length": 2559.0,
+        "graph_score": 0.7333,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.94,
+        "latency_seconds": 28.4133
+      },
+      "graph_only": {
+        "confidence": 0.7167,
+        "graph_path_count": 5.3333,
+        "vector_result_count": 0.0,
+        "source_count": 4.0,
+        "answer_length": 1946.0,
+        "graph_score": 0.7333,
+        "vector_score": 0.0,
+        "source_diversity_score": 0.6667,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.7867,
+        "latency_seconds": 25.9767
+      },
+      "vector_only": {
+        "confidence": 0.55,
+        "graph_path_count": 0.0,
+        "vector_result_count": 5.0,
+        "source_count": 5.0,
+        "answer_length": 2145.3333,
+        "graph_score": 0.0,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.82,
+        "latency_seconds": 25.0067
+      }
+    },
+    "multi_hop": {
+      "hybrid": {
+        "confidence": 0.75,
+        "graph_path_count": 2.3333,
+        "vector_result_count": 5.0,
+        "source_count": 6.6667,
+        "answer_length": 2339.0,
+        "graph_score": 0.4667,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.9,
+        "latency_seconds": 24.6833
+      },
+      "graph_only": {
+        "confidence": 0.4333,
+        "graph_path_count": 2.3333,
+        "vector_result_count": 0.0,
+        "source_count": 1.6667,
+        "answer_length": 1126.0,
+        "graph_score": 0.4667,
+        "vector_score": 0.0,
+        "source_diversity_score": 0.3333,
+        "pma_coverage_score": 0.6667,
+        "composite_score": 0.4766,
+        "latency_seconds": 14.1767
+      },
+      "vector_only": {
+        "confidence": 0.55,
+        "graph_path_count": 0.0,
+        "vector_result_count": 5.0,
+        "source_count": 5.0,
+        "answer_length": 2334.6667,
+        "graph_score": 0.0,
+        "vector_score": 1.0,
+        "source_diversity_score": 1.0,
+        "pma_coverage_score": 1.0,
+        "composite_score": 0.82,
+        "latency_seconds": 27.26
+      }
+    }
+  },
+  "methodology": {
+    "data_source": "query_summary.json (SubAgent2 integration tests)",
+    "modes_compared": [
+      "hybrid",
+      "graph_only",
+      "vector_only"
+    ],
+    "metrics": [
+      "confidence",
+      "graph_path_count",
+      "vector_result_count",
+      "source_count",
+      "composite_score",
+      "pma_coverage_score",
+      "latency_seconds"
+    ]
+  }
+}

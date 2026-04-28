@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_658ab76c0ea6",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "防震减灾法修订：进一步明确社区责任与权利",
+    "date": "2023-12-01",
+    "authority": "全国人民代表大会官网",
+    "url": "https://www.npc.gov.cn/npc/c2/c30834/2023/example.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "全国人大常委会正在推进《中华人民共和国防震减灾法》修订工作，修订草案拟进一步明确社区在防震减灾工作中的职责与权利，强化基层治理在防震减灾中的核心作用。\n\n修订草案主要变化包括：\n（1）明确规定居委会/村委会的防震减灾职责，包括制定预案、组织演练、管理物资、维护避难场所等，并赋予相应的指挥权；\n（2）增设社区地震风险评估制度，要求社区建立并定期更新地震风险档案；\n（3）强化政府对社区防震减灾能力建设的支持义务，包括经费、培训、技术等；\n（4）建立社区防震减灾工作绩效评估制度。\n\n参与立法调研的专家认为，此次修订将社区防震减灾职责法制化，有助于解决长期以来存在的社区层面'有任务无手段、有责任无保障'的问题。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

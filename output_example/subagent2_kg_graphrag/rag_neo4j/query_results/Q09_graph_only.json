@@ -1,0 +1,154 @@
+{
+  "question": "社区如何应对地震引发的次生灾害？",
+  "answer": "【政策依据】\n- 地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。（中华人民共和国防震减灾法（修订草案） 第三十三条）\n\n【治理措施】\n- 迅速启动应急预案、组织有序疏散并开展自救互救，以减少次生灾害对人员的直接伤害（措施：地震发生后的应急预案启动与组织疏散；来源：中华人民共和国防震减灾法（修订草案） 第三十三条）。  \n- 将长期科学前瞻融入风险评估与监测，增强对可能产生的次生灾害（如滑坡、地裂、次生火灾等）发生趋势和高风险地点的预判能力（措施：将科学前瞻融入风险评估与监测；来源：将科学前瞻融入风险评估与监测_措施）。  \n- 建立社区地震应急知识图谱，整合应急资源、风险点、避难场所和响应流程，支持快速决策与信息共享（措施：基于图数据库的社区地震应急知识图谱构建方法；来源：基于图数据库的社区地震应急知识图谱构建方法，并在成都市某社区验证应用）。  \n- 开展社区层面的损失估计，利用脆弱性函数与社会脆弱性指标识别高风险人群与关键基础设施，以便有针对性地缓解次生灾害影响（措施/案例：在社区应用脆弱性函数与社会脆弱性指标进行损失估计；来源：六个美国社区案例）。\n\n【社区行动】\n- 发生地震后立即按预案启动并组织居民有序疏散与自救互救，必要时向上级报告灾情（来源：中华人民共和国防震减灾法（修订草案） 第三十三条；措施：地震发生后的应急预案启动与组织疏散）。  \n- 在平时或震后尽快建立并利用社区地震应急知识图谱，归集易发次生灾害点、避难所、救援队伍与物资库存，作为次生灾害判断与资源调度的依据（来源：基于图数据库的社区地震应急知识图谱构建方法；案例：成都市某社区）。  \n- 组织或配合开展社区损失估计与脆弱性分析，识别弱势群体与关键设施，优先安排人员转移与加固/保护措施（来源：在社区应用脆弱性函数与社会脆弱性指标进行损失估计；案例：六个美国社区）。  \n- 注：关于针对具体次生灾害类型（如山体滑坡、堰塞湖、防化泄漏等）的具体技术处置或专业救援步骤，检索到的证据中未提供详细措施或案例，故无法在此作出具体建议（证据不足声明）。\n\n【执行步骤】\n1. 立即响应与人员安置：按预案启动响应机制，组织有序疏散、实施自救互救并报告上级，同时记录可能的次生灾害线索（如明显地裂、山体异常、燃气泄漏等）（来源：中华人民共和国防震减灾法（修订草案） 第三十三条；措施：地震发生后的应急预案启动与组织疏散）。  \n2. 快速信息整合：调用或启用社区地震应急知识图谱，汇总受灾点、避难所、救援资源与基础设施状况，作为现场决策与资源调配依据（来源：基于图数据库的社区地震应急知识图谱构建方法；案例：成都市某社区）。  \n3. 风险监测与科学评估：基于长期科学前瞻和监测数据，评估次生灾害发生概率与发展趋势，确定重点监测区和优先处置对象（来源：将科学前瞻融入风险评估与监测）。  \n4. 社区损失与脆弱性评估：应用脆弱性函数和社会脆弱性指标，快速估算可能损失并识别需优先保护的群体和设施，指导疏散与资源分配（来源：在社区应用脆弱性函数与社会脆弱性指标进行损失估计；案例：六个美国社区）。  \n5. 根据评估结果执行针对性处置并请求专业支援：对于超出社区处置能力的次生灾害（如大面积滑坡、危险化学品泄漏或堰塞湖风险），及时向上级或专业救援队伍报告并请求支援（来源：中华人民共和国防震减灾法（修订草案） 第三十三条 关于向上级报告的要求）。  \n\n若需更具体的次生灾害（如山体滑坡、次生火灾、堰塞湖、防化泄漏等）处置流程或技术规范，请告知具体灾害类型，以便在有相关证据时提供针对性、基于文献或措施的建议；当前检索证据对此类具体处置的细化内容不足，无法在本回答中详细展开（证据不足声明）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震' OR m.description CONTAINS '地震' OR m.name CONTAINS '次生灾害' OR m.description CONTAINS '次生灾害' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '疏散与避难所' OR m.description CONTAINS '疏散与避难所' OR m.name CONTAINS '搜救' OR m.description CONTAINS '搜救') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_integrate_scientific_foresight_into_assessment_01",
+          "measure_name": "将科学前瞻融入风险评估与监测",
+          "measure_desc": "利用长期科学预见和对断层带地震风险的警示，增强风险评估与监测体系的科学依据。",
+          "priority": null,
+          "phase": "预防",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "预防",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "准备",
+          "category": "信息与通讯"
+        }
+      ],
+      "execution_time_ms": 19.6
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_activation_01\", \"measure_recovery_planning_01\", \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 1,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_activation_01",
+          "measure_name": "地震发生后的应急预案启动与组织疏散",
+          "clause_id": "clause_33",
+          "clause_text": "地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。",
+          "clause_number": "第三十三条",
+          "doc_id": "policy_doc_fangzhen_01",
+          "doc_title": "中华人民共和国防震减灾法（修订草案）",
+          "doc_type": "law"
+        }
+      ],
+      "execution_time_ms": 9.5
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "成都市某社区",
+          "date": null,
+          "demonstrated_actions": [
+            "构建社区地震应急知识图谱"
+          ]
+        },
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "六个美国社区",
+          "date": null,
+          "demonstrated_actions": [
+            "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+          ]
+        }
+      ],
+      "execution_time_ms": 5.2
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震' OR m.description CONTAINS '地震' OR m.name CONTAINS '次生灾害' OR m.description CONTAINS '次生灾害' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '疏散与避难所' OR m.description CONTAINS '疏散与避难所' OR m.name CONTAINS '搜救' OR m.description CONTAINS '搜救') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (19.6ms)\n  Sample 1: {\"measure_id\": \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_name\": \"将科学前瞻融入风险评估与监测\", \"measure_desc\": \"利用长期科学预见和对断层带地震风险的警示，增强风险评估与监测体系的科学依据。\", \"priority\": null, \"phase\": \"预防\",\n  Sample 2: {\"measure_id\": \"measure_kg_construction_01\", \"measure_name\": \"基于图数据库的社区地震应急知识图谱构建方法\", \"measure_desc\": \"提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。\", \"priority\": null, \"phase\": \"预防\", \"\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_activation_01\", \"measure_recovery_planning_01\", \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 1 records (9.5ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_activation_01\", \"measure_name\": \"地震发生后的应急预案启动与组织疏散\", \"clause_id\": \"clause_33\", \"clause_text\": \"地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。\", \"clause_numb\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 2 records (5.2ms)\n  Sample 1: {\"case_name\": null, \"magnitude\": null, \"location\": \"成都市某社区\", \"date\": null, \"demonstrated_actions\": [\"构建社区地震应急知识图谱\"]}\n  Sample 2: {\"case_name\": null, \"magnitude\": null, \"location\": \"六个美国社区\", \"date\": null, \"demonstrated_actions\": [\"在社区应用脆弱性函数与社会脆弱性指标进行损失估计\"]}",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_emergency_activation_01",
+        "name": "地震发生后的应急预案启动与组织疏散"
+      },
+      "clause": {
+        "id": "clause_33",
+        "text": "地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。",
+        "number": "第三十三条"
+      },
+      "document": {
+        "id": "policy_doc_fangzhen_01",
+        "title": "中华人民共和国防震减灾法（修订草案）",
+        "type": "law"
+      }
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "成都市某社区",
+      "actions": [
+        "构建社区地震应急知识图谱"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "六个美国社区",
+      "actions": [
+        "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "地震",
+      "次生灾害",
+      "社区应急响应",
+      "疏散与避难所",
+      "搜救",
+      "灭火与危险源控制",
+      "信息通报与预警",
+      "医疗救援",
+      "互助组织与社区志愿者",
+      "风险识别与风险地图"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "查找社区节点(Community)-[:面临]->次生灾害节点(SecondaryHazard，如火灾、滑坡、液化、危险化学品外泄、海啸)-[:需要]->行动节点(Action，如疏散、设立避难点、灭火、搜救、医疗救助、临时安置)-[:由]->实施主体节点(如社区委员会、志愿者、小区物业、消防、医疗)。同时连带措施节点(Measure，如风险普查、危险源管控、应急物资储备、演练、预警系统)-[:支持]->行动，并追溯到政策节点(Policy，如避难场所规划、用地与建设管控、应急体系规定)-[:规定]->措施。优先按阶段(Preparedness/Response/Recovery)和受益人节点排序，标注资源与能力约束属性。"
+  },
+  "confidence": 0.86,
+  "mode": "graph_only",
+  "latency_seconds": 34.66
+}

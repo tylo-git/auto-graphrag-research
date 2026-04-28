@@ -1,0 +1,16 @@
+{
+  "answer": "未找到相关信息。请尝试更具体的问题，或检查知识图谱是否已正确构建。",
+  "graph_paths": [],
+  "text_contexts": [],
+  "sources": [],
+  "confidence": 0.0,
+  "mode": "graph_only",
+  "classification": {
+    "phases": [],
+    "categories": [],
+    "populations": [],
+    "buildings": [],
+    "query_type": "general"
+  },
+  "latency_seconds": 0.0
+}

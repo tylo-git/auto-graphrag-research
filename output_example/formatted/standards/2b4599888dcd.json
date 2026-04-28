@@ -1,0 +1,30 @@
+{
+  "formatted_id": "2b4599888dcd",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\2b4599888dcd.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "GovernanceMeasure",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "社会应急力量建设基础规范",
+    "date": "2020-07-01",
+    "authority": "国家标准化管理委员会",
+    "url": "https://www.gb688.cn/bzgk/gb/newGbInfo?hcno=example2",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "4 队伍建设\n4.1 社区应急志愿队人员构成：具备相应技能的成年志愿者，每支队伍不少于10人；\n4.2 技能要求：队员应具备基本急救知识、逃生技能、简单破拆救助技能；\n4.3 组织架构：设队长1名，副队长1名，下设搜救、急救、通讯、后勤等功能小组；\n4.4 培训要求：每年参加不少于16学时的专项培训。\n\n5 装备配备\n5.1 个人防护装备：安全帽、手套、反光背心、急救包；\n5.2 救援工具：手电筒、破拆工具、绳索、担架；\n5.3 通讯设备：对讲机（不依赖公共网络）；\n5.4 急救物品：急救箱、担架、颈托等基本急救装备。\n\n6 管理要求\n6.1 建立队员信息档案；\n6.2 定期组织训练和演练；\n6.3 建立与政府救援力量的协调机制。",
+    "scope": "本标准规定了社会应急力量建设的基本要求，适用于社区志愿救援队等社会应急力量的建设和管理。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

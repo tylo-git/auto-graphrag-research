@@ -1,0 +1,34 @@
+{
+  "formatted_id": "paper_24c475e8e7c2",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness",
+    "response",
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "九寨沟地震社区应急响应与灾后恢复重建案例研究",
+    "date": "2020-08-01",
+    "authority": "罗兰, 黄晨, 向琴",
+    "url": "10.3969/j.issn.1004-7298.2020.04.002",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "四川防灾减灾",
+    "doi": "10.3969/j.issn.1004-7298.2020.04.002"
+  },
+  "content": {
+    "full_text": "本文通过实地调研和文献分析，系统梳理了2017年九寨沟地震中社区层面的应急响应经验，重点分析了景区社区（社区—旅游区双重功能）的特殊应急需求和应对策略，以及震后恢复重建中的社区参与机制，为旅游型社区地震应急预案编制提供参考。",
+    "scope": "九寨沟地震, 社区应急响应, 灾后恢复, 旅游型社区",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

@@ -1,0 +1,22 @@
+{
+  "doc_title": "青海省防震减灾条例",
+  "doc_type": "regulation",
+  "jurisdiction": "Qinghai Province",
+  "effective_date": "2009-11-01",
+  "issuing_authority": "青海省人民代表大会常务委员会",
+  "doc_url": "https://www.qinghai.gov.cn/zwgk/system/2009/11/09/000091742.shtml",
+  "full_text": "青海省防震减灾条例\n（2009年9月25日青海省第十一届人民代表大会常务委员会第十一次会议通过）\n\n第一条 为了防御和减轻地震灾害，保护人民生命和财产安全，根据《中华人民共和国防震减灾法》等法律、法规，结合青海实际，制定本条例。\n\n第七条 县级人民政府及乡镇（街道）应当将防震减灾工作纳入日常行政管理，发挥村（居）委员会的基层作用，建立群众性防震减灾工作机制。\n\n第十一条 农村村委会应当组织农村居民学习防震避震知识，开展地震应急演练，对危房及时排查上报。\n\n第二十条 各地应当根据实际情况设置地震应急避难场所，优先利用学校操场、公共广场等开阔地带，配备基本应急物资。\n\n第二十八条 地震发生后，村（居）委员会应立即组织居民转移至安全地点，开展自救互救，协助救援队伍开展搜救工作，及时向上级报告灾情。",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "doc_id": "866b0e67a205",
+  "collected_at": "2026-03-20",
+  "source_type": "policy"
+}

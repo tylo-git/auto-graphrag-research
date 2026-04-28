@@ -1,0 +1,245 @@
+{
+  "evaluation": "E.1 Knowledge Extraction Quality",
+  "timestamp": "2026-03-21",
+  "data_summary": {
+    "total_chunks_analyzed": 121,
+    "total_extracted_entities": 3242,
+    "total_extracted_relations": 5149,
+    "avg_entities_per_chunk": 26.79,
+    "avg_relations_per_chunk": 42.55
+  },
+  "entity_type_coverage": {
+    "total_ontology_types": 15,
+    "covered_types": 15,
+    "uncovered_types": [],
+    "coverage_rate": 1.0,
+    "per_type": {
+      "PolicyDocument": {
+        "extracted_count": 24,
+        "covered": true
+      },
+      "PolicyClause": {
+        "extracted_count": 200,
+        "covered": true
+      },
+      "TechnicalStandard": {
+        "extracted_count": 8,
+        "covered": true
+      },
+      "GovernanceMeasure": {
+        "extracted_count": 535,
+        "covered": true
+      },
+      "MeasureCategory": {
+        "extracted_count": 386,
+        "covered": true
+      },
+      "GovernancePhase": {
+        "extracted_count": 275,
+        "covered": true
+      },
+      "CommunityAction": {
+        "extracted_count": 492,
+        "covered": true
+      },
+      "ExecutionStep": {
+        "extracted_count": 428,
+        "covered": true
+      },
+      "ResourceRequirement": {
+        "extracted_count": 299,
+        "covered": true
+      },
+      "CommunityOrganization": {
+        "extracted_count": 267,
+        "covered": true
+      },
+      "EarthquakeScenario": {
+        "extracted_count": 24,
+        "covered": true
+      },
+      "CaseStudy": {
+        "extracted_count": 40,
+        "covered": true
+      },
+      "BuildingType": {
+        "extracted_count": 27,
+        "covered": true
+      },
+      "PopulationGroup": {
+        "extracted_count": 116,
+        "covered": true
+      },
+      "DocumentSource": {
+        "extracted_count": 121,
+        "covered": true
+      }
+    }
+  },
+  "relation_type_coverage": {
+    "total_ontology_types": 16,
+    "covered_types": 16,
+    "uncovered_types": [],
+    "coverage_rate": 1.0,
+    "per_type": {
+      "CONTAINS": {
+        "extracted_count": 194,
+        "covered": true
+      },
+      "MANDATES": {
+        "extracted_count": 242,
+        "covered": true
+      },
+      "OPERATIONALIZED_BY": {
+        "extracted_count": 531,
+        "covered": true
+      },
+      "BELONGS_TO_PHASE": {
+        "extracted_count": 727,
+        "covered": true
+      },
+      "HAS_CATEGORY": {
+        "extracted_count": 536,
+        "covered": true
+      },
+      "APPLIES_TO_BUILDING": {
+        "extracted_count": 33,
+        "covered": true
+      },
+      "TARGETS_POPULATION": {
+        "extracted_count": 226,
+        "covered": true
+      },
+      "HAS_STEP": {
+        "extracted_count": 434,
+        "covered": true
+      },
+      "REQUIRES_RESOURCE": {
+        "extracted_count": 321,
+        "covered": true
+      },
+      "DEPENDS_ON": {
+        "extracted_count": 9,
+        "covered": true
+      },
+      "PERFORMED_BY": {
+        "extracted_count": 620,
+        "covered": true
+      },
+      "COORDINATES_WITH": {
+        "extracted_count": 88,
+        "covered": true
+      },
+      "APPLICABLE_UNDER": {
+        "extracted_count": 66,
+        "covered": true
+      },
+      "DEMONSTRATED_IN": {
+        "extracted_count": 110,
+        "covered": true
+      },
+      "DOCUMENTED_IN": {
+        "extracted_count": 1009,
+        "covered": true
+      },
+      "REFERENCES": {
+        "extracted_count": 3,
+        "covered": true
+      }
+    }
+  },
+  "chain_compliance": {
+    "rules": {
+      "GovernanceMeasure_has_phase": {
+        "description": "GovernanceMeasure nodes linked to GovernancePhase",
+        "total_source": 448,
+        "total_links": 643,
+        "avg_links_per_node": 1.44,
+        "compliance_rate": 1.0,
+        "compliant": true
+      },
+      "GovernanceMeasure_has_category": {
+        "description": "GovernanceMeasure nodes linked to MeasureCategory",
+        "total_source": 448,
+        "total_links": 452,
+        "avg_links_per_node": 1.01,
+        "compliance_rate": 1.0,
+        "compliant": true
+      },
+      "CommunityAction_has_performer": {
+        "description": "CommunityAction nodes linked to CommunityOrganization",
+        "total_source": 452,
+        "total_links": 614,
+        "avg_links_per_node": 1.36,
+        "compliance_rate": 1.0,
+        "compliant": true
+      },
+      "PolicyClause_mandates": {
+        "description": "PolicyClause nodes with MANDATES links",
+        "total_source": 189,
+        "total_links": 242,
+        "avg_links_per_node": 1.28,
+        "compliance_rate": 1.0,
+        "compliant": true
+      },
+      "GovernanceMeasure_operationalized": {
+        "description": "GovernanceMeasure nodes with OPERATIONALIZED_BY links",
+        "total_source": 448,
+        "total_links": 509,
+        "avg_links_per_node": 1.14,
+        "compliance_rate": 1.0,
+        "compliant": true
+      }
+    },
+    "compliant_rule_count": 5,
+    "total_rules": 5,
+    "overall_compliance_rate": 1.0
+  },
+  "quality_metrics": {
+    "total_extracted_entities": 3242,
+    "total_kg_nodes": 2156,
+    "dedup_rate": 0.1087,
+    "dedup_rate_pct": 10.87,
+    "orphan_rate": 0.0209,
+    "orphan_rate_pct": 2.09,
+    "pm_link_count": 241,
+    "ma_link_count": 509,
+    "pm_coverage_per_measure": 0.5379,
+    "ma_coverage_per_measure": 1.1362
+  },
+  "entity_type_distribution": {
+    "DocumentSource": 121,
+    "CaseStudy": 40,
+    "EarthquakeScenario": 24,
+    "MeasureCategory": 386,
+    "GovernancePhase": 275,
+    "BuildingType": 27,
+    "PopulationGroup": 116,
+    "CommunityOrganization": 267,
+    "GovernanceMeasure": 535,
+    "CommunityAction": 492,
+    "ExecutionStep": 428,
+    "ResourceRequirement": 299,
+    "PolicyDocument": 24,
+    "PolicyClause": 200,
+    "TechnicalStandard": 8
+  },
+  "relation_type_distribution": {
+    "APPLICABLE_UNDER": 66,
+    "APPLIES_TO_BUILDING": 33,
+    "HAS_CATEGORY": 536,
+    "BELONGS_TO_PHASE": 727,
+    "OPERATIONALIZED_BY": 531,
+    "DOCUMENTED_IN": 1009,
+    "PERFORMED_BY": 620,
+    "TARGETS_POPULATION": 226,
+    "HAS_STEP": 434,
+    "REQUIRES_RESOURCE": 321,
+    "DEMONSTRATED_IN": 110,
+    "COORDINATES_WITH": 88,
+    "DEPENDS_ON": 9,
+    "CONTAINS": 194,
+    "MANDATES": 242,
+    "REFERENCES": 3
+  }
+}

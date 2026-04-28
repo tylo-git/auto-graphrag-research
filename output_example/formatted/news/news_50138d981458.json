@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_50138d981458",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "全国社区防灾减灾工作经验交流会：推广成功模式",
+    "date": "2023-10-20",
+    "authority": "应急管理部官网",
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202310/t20231020_example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "应急管理部10月19-20日在成都主办全国社区防灾减灾工作经验交流会，来自全国31个省（自治区、直辖市）的代表共200余人参加，围绕社区防灾减灾能力建设的成功经验和创新模式进行了深入交流。\n\n会上，成都、上海、昆明等地的社区代表分别介绍了各具特色的防震减灾经验：\n成都武侯区：建立'社区—街道—区'三级联动应急响应机制，实现快速响应；\n上海徐汇区：推进社区防灾减灾数字化管理，实现基础数据实时更新；\n昆明盘龙区：构建'政府+社区+企业'多元参与防震减灾体系。\n\n会议确定了下一步工作重点：加强西部农村地区社区防灾减灾能力建设；推进社区防灾减灾与社区治理的深度融合；探索社区防灾减灾志愿服务新模式。\n\n应急管理部副部长强调，社区是防灾减灾的基础阵地，要把社区防灾减灾工作作为基层应急治理体系建设的重要组成部分，持续加大投入和支持力度。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

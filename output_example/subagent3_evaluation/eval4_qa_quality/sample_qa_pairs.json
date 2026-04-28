@@ -1,0 +1,42 @@
+{
+  "best_3": [
+    {
+      "score": 0.989,
+      "question_id": "Q01",
+      "question": "社区如何进行地震风险评估？主要包括哪些步骤？",
+      "phase": "prevention"
+    },
+    {
+      "score": 0.989,
+      "question_id": "Q02",
+      "question": "老旧住宅建筑抗震加固有哪些具体措施和政策依据？",
+      "phase": "prevention"
+    },
+    {
+      "score": 0.989,
+      "question_id": "Q03",
+      "question": "社区地震隐患排查工作由哪些组织负责？如何开展？",
+      "phase": "prevention"
+    }
+  ],
+  "worst_3": [
+    {
+      "score": 0.911,
+      "question_id": "Q05",
+      "question": "什么是地震安全性评价？哪类建设工程必须进行？",
+      "phase": "prevention"
+    },
+    {
+      "score": 0.911,
+      "question_id": "Q08",
+      "question": "社区避难场所的选址有哪些标准？如何进行日常管理？",
+      "phase": "preparedness"
+    },
+    {
+      "score": 0.911,
+      "question_id": "Q18",
+      "question": "震后社区心理援助工作如何开展？",
+      "phase": "recovery"
+    }
+  ]
+}

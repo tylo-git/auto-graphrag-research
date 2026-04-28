@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1000" width="2000" height="1000">
+  <!-- Background -->
+  <rect x="0" y="0" width="2000" height="1000" fill="#FFFFFF"/>
+
+  <!-- Title and Subtitle -->
+  <text x="1000" y="50" font-family="serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333333">Multi-Dimensional QA Quality Comparison</text>
+  <text x="1000" y="85" font-family="serif" font-size="18" text-anchor="middle" fill="#333333">20 earthquake governance questions; reference = hybrid RAG output</text>
+
+  <!-- Main Content Group -->
+  <g transform="translate(0, 100)">
+    <!-- Radar Chart Container -->
+    <g transform="translate(700, 450)">
+      <!-- Radar Grid -->
+      <g fill="none" stroke="#CCCCCC" stroke-width="1">
+        <circle cx="0" cy="0" r="87.5"/>
+        <circle cx="0" cy="0" r="175"/>
+        <circle cx="0" cy="0" r="262.5"/>
+        <circle cx="0" cy="0" r="350"/>
+      </g>
+      <g fill="none" stroke="#CCCCCC" stroke-width="1">
+        <line x1="0" y1="0" x2="0" y2="-350"/>
+        <line x1="0" y1="0" x2="303.1" y2="-175"/>
+        <line x1="0" y1="0" x2="303.1" y2="175"/>
+        <line x1="0" y1="0" x2="0" y2="350"/>
+        <line x1="0" y1="0" x2="-303.1" y2="175"/>
+        <line x1="0" y1="0" x2="-303.1" y2="-175"/>
+      </g>
+      <!-- Axis Labels -->
+      <g font-family="serif" font-size="14" fill="#333333" text-anchor="middle">
+        <text x="0" y="-370">Faithfulness (0-5)</text>
+        <text x="320" y="-185" text-anchor="start">Relevance (0-5)</text>
+        <text x="320" y="195" text-anchor="start">Source Coverage (0-10)</text>
+        <text x="0" y="380">Answer Completeness (0-3)</text>
+        <text x="-320" y="195" text-anchor="end">METEOR Score (0-1)</text>
+        <text x="-320" y="-185" text-anchor="end">Avg Step Count (0-10)</text>
+      </g>
+      <!-- Grid Tick Labels -->
+      <g font-family="serif" font-size="10" fill="#888888" text-anchor="end">
+        <text x="-5" y="-87.5">0.25</text>
+        <text x="-5" y="-175">0.50</text>
+        <text x="-5" y="-262.5">0.75</text>
+        <text x="-5" y="-350">1.00</text>
+      </g>
+
+      <!-- Data Series -->
+      <!-- C1: Pure LLM -->
+      <polygon points="0,-245 215.2,-124.25 0,0 0,35 -14.2,8.2 0,0" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="5,5"/>
+      <!-- C2: Vector RAG -->
+      <polygon points="0,-280 242.5,-140 151.55,87.5 0,350 -114.2,65.9 -218.2,-126" fill="#ED7D31" fill-opacity="0.3" stroke="#ED7D31" stroke-width="2"/>
+      <!-- C3: Hybrid (Proposed) -->
+      <polygon points="0,-333.9 289.2,-166.95 233.4,134.75 0,350 -303.1,175 -245.5,-141.75" fill="#70AD47" fill-opacity="0.4" stroke="#70AD47" stroke-width="3"/>
+
+      <!-- Annotation -->
+      <g transform="translate(40, -280)">
+        <text x="0" y="0" font-family="serif" font-size="14" fill="#333333" font-weight="bold">C3 vs C1: +36% Faithfulness</text>
+        <line x1="-20" y1="10" x2="-20" y2="50" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+      </g>
+    </g>
+
+    <!-- Companion Bar Chart Container -->
+    <g transform="translate(1400, 200)">
+      <text x="0" y="0" font-family="serif" font-size="18" font-weight="bold" fill="#333333">METEOR Score</text>
+      
+      <!-- Bars -->
+      <g transform="translate(0, 40)">
+        <!-- C1 -->
+        <text x="-10" y="25" font-family="serif" font-size="14" fill="#333333" text-anchor="end">C1</text>
+        <rect x="0" y="5" width="18.8" height="40" fill="#AAAAAA" stroke="#AAAAAA" stroke-width="1" stroke-dasharray="5,5"/>
+        <text x="25" y="25" font-family="serif" font-size="14" fill="#333333">0.047</text>
+        
+        <!-- C2 -->
+        <text x="-10" y="85" font-family="serif" font-size="14" fill="#333333" text-anchor="end">C2</text>
+        <rect x="0" y="65" width="150.8" height="40" fill="#ED7D31" fill-opacity="0.3" stroke="#ED7D31" stroke-width="1"/>
+        <text x="160" y="85" font-family="serif" font-size="14" fill="#333333">0.377</text>
+        
+        <!-- C3 -->
+        <text x="-10" y="145" font-family="serif" font-size="14" fill="#333333" text-anchor="end">C3</text>
+        <rect x="0" y="125" width="400" height="40" fill="#70AD47" fill-opacity="0.4" stroke="#70AD47" stroke-width="2"/>
+        <text x="410" y="145" font-family="serif" font-size="14" fill="#333333">1.000</text>
+      </g>
+      
+      <!-- Axis Line -->
+      <line x1="0" y1="40" x2="0" y2="180" stroke="#CCCCCC" stroke-width="1"/>
+    </g>
+
+    <!-- Legend -->
+    <g transform="translate(1400, 750)">
+      <rect x="0" y="0" width="30" height="15" fill="none" stroke="#AAAAAA" stroke-width="2" stroke-dasharray="5,5"/>
+      <text x="40" y="12" font-family="serif" font-size="14" fill="#333333">C1: Pure LLM</text>
+      
+      <rect x="0" y="30" width="30" height="15" fill="#ED7D31" fill-opacity="0.3" stroke="#ED7D31" stroke-width="1"/>
+      <text x="40" y="42" font-family="serif" font-size="14" fill="#333333">C2: Vector RAG</text>
+      
+      <rect x="0" y="60" width="30" height="15" fill="#70AD47" fill-opacity="0.4" stroke="#70AD47" stroke-width="2"/>
+      <text x="40" y="72" font-family="serif" font-size="14" fill="#333333" font-weight="bold">C3: Hybrid (Proposed)</text>
+    </g>
+  </g>
+
+  <!-- Definitions -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333333"/>
+    </marker>
+  </defs>
+</svg>

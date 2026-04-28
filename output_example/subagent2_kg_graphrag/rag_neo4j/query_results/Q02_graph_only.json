@@ -1,0 +1,96 @@
+{
+  "question": "老旧小区建筑抗震鉴定的流程是什么？",
+  "answer": "【政策依据】\n- 在本次知识图谱检索中，仅检索到一条与“老旧小区建筑抗震鉴定/加固”直接相关的治理措施：抗震加固改造技术体系与经济适用加固方案（measure_retrofit_technical_system_01）。未检索到与该措施对应的具体政策条款或政策文件记录，因此无法在本次证据中引用正式政策文件说明鉴定流程的法定依据。（来源：抗震加固改造技术体系与经济适用加固方案；检索结果显示未找到上级政策文件）\n\n【治理措施】\n- 已检索到的治理措施内容摘要：提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案；该措施被归入“预防”和“准备”阶段，优先级为 high。（来源：抗震加固改造技术体系与经济适用加固方案，measure_retrofit_technical_system_01）\n\n【社区行动】\n- 本次检索未返回与该措施关联的社区级具体实施行动（如社区动员、鉴定机构对接、居民告知等）或典型案例记录，故无法基于知识图谱提供社区层面的已实施动作清单或示范案例。（来源：检索步骤3–5结果，未找到社区行动或案例；参照措施：抗震加固改造技术体系与经济适用加固方案）\n\n【执行步骤】\n- 证据限制说明：知识图谱中没有关于“老旧小区建筑抗震鉴定”具体流程步骤（如初步调查、资料核验、结构检查、计算鉴定、报告出具、意见审定等）的详细条目或标准操作流程记录。因此无法在本回答中提供完整、逐条的鉴定流程步骤（证据不足；未检索到相应政策文件或操作规范）。（来源：检索结果空白，参见上述查询）\n- 可从现有证据确认的高阶活动（有限信息）：该治理措施涉及“实地评估”并以此提出“经济适用的加固改造方案”，可视为鉴定与后续加固方案形成的两类高层次环节——（1）现场评估/实地调查；（2）基于评估提出适用的加固方案。（来源：抗震加固改造技术体系与经济适用加固方案，measure_retrofit_technical_system_01）\n\n结论与建议（基于证据的限定性建议）\n- 由于知识图谱检索未提供完整流程或相关政策文件，若需获得规范化、可操作的“老旧小区建筑抗震鉴定流程”，建议进一步检索或查阅国家/地方有关抗震鉴定的规范、行业标准、以及有资质的鉴定机构发布的操作手册和鉴定报告范本（本建议为对检索空白的应对方向；当前知识图谱中未提供这些文档以供引用）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧小区' OR m.description CONTAINS '老旧小区' OR m.name CONTAINS '建筑抗震鉴定' OR m.description CONTAINS '建筑抗震鉴定' OR m.name CONTAINS '鉴定流程' OR m.description CONTAINS '鉴定流程' OR m.name CONTAINS '鉴定机构' OR m.description CONTAINS '鉴定机构' OR m.name CONTAINS '初步调查' OR m.description CONTAINS '初步调查') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_retrofit_technical_system_01",
+          "measure_name": "抗震加固改造技术体系与经济适用加固方案",
+          "measure_desc": "提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。",
+          "priority": "high",
+          "phase": "预防",
+          "category": "建筑抗震设防"
+        },
+        {
+          "measure_id": "measure_retrofit_technical_system_01",
+          "measure_name": "抗震加固改造技术体系与经济适用加固方案",
+          "measure_desc": "提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "建筑抗震设防"
+        }
+      ],
+      "execution_time_ms": 19.5
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 11.5
+    },
+    {
+      "step_name": "Building-specific: measures for '住宅楼'",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '住宅楼'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 15.8
+    },
+    {
+      "step_name": "Building-specific: measures for '砖混结构'",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '砖混结构'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 1.3
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 2.6
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧小区' OR m.description CONTAINS '老旧小区' OR m.name CONTAINS '建筑抗震鉴定' OR m.description CONTAINS '建筑抗震鉴定' OR m.name CONTAINS '鉴定流程' OR m.description CONTAINS '鉴定流程' OR m.name CONTAINS '鉴定机构' OR m.description CONTAINS '鉴定机构' OR m.name CONTAINS '初步调查' OR m.description CONTAINS '初步调查') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 2 records (19.5ms)\n  Sample 1: {\"measure_id\": \"measure_retrofit_technical_system_01\", \"measure_name\": \"抗震加固改造技术体系与经济适用加固方案\", \"measure_desc\": \"提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。\", \"priority\": \"high\", \"phase\":\n  Sample 2: {\"measure_id\": \"measure_retrofit_technical_system_01\", \"measure_name\": \"抗震加固改造技术体系与经济适用加固方案\", \"measure_desc\": \"提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。\", \"priority\": \"high\", \"phase\":\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 0 records (11.5ms)\n\n──────────────────────────────────────────────────\nStep 3: Building-specific: measures for '住宅楼'\nCypher: MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '住宅楼'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5\nResults: 0 records (15.8ms)\n\n──────────────────────────────────────────────────\nStep 4: Building-specific: measures for '砖混结构'\nCypher: MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '砖混结构'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5\nResults: 0 records (1.3ms)\n\n──────────────────────────────────────────────────\nStep 5: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (2.6ms)",
+  "evidence": [],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "老旧小区",
+      "建筑抗震鉴定",
+      "鉴定流程",
+      "鉴定机构",
+      "初步调查",
+      "现场勘测",
+      "结构计算与评估",
+      "鉴定结论与等级",
+      "加固建议与方案",
+      "相关规范与法规"
+    ],
+    "building_types": [
+      "住宅楼",
+      "砖混结构",
+      "框架结构",
+      "剪力墙结构"
+    ],
+    "population_groups": [],
+    "cypher_hints": "查找以步骤节点串联的有向路径：初步调查 → 委托与受理 → 现场勘测 → 资料整理 → 结构计算与评估 → 鉴定结论（等级/风险） → 出具鉴定报告 → 提出加固或拆除建议；每一步应关联责任主体节点（业主、社区、鉴定机构、住建主管部门）、标准/法规节点（如抗震规范、鉴定技术规程）和输出节点（鉴定报告、整改通知、加固方案）。"
+  },
+  "confidence": 0.1,
+  "mode": "graph_only",
+  "latency_seconds": 32.71
+}

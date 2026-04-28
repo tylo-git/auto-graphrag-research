@@ -1,0 +1,313 @@
+{
+  "answer": "【政策依据】\n- 社区在地震初期常依靠自救互救开展现场搜救与初期救护，专业救援到达前由村（居）委会和志愿者组织实施初期处置（来源：社区自救互救组织与行动）[Graph Path 1,3]。\n- 要建设并动员社区志愿者队伍，分配搜救与救援任务，并向专业救援队伍提供现场信息以衔接后续救援（来源：社区志愿者队伍建设与动员）[Graph Path 5]。\n- 鼓励宗教和社区组织在应急期间协助维护秩序、参与救援和安置，作为政府应急体系的补充（来源：动员宗教组织参与应急响应）[Graph Path 6]。\n\n【治理措施】\n1. 明确职责分工：由村（居）委会或社区互助小组组织初期搜救、生命迹象排查和简单救护（来源：社区自救互救组织与行动）[Graph Path 1,3,4]。  \n2. 建立社区—专业救援的信息衔接机制：社区及时向消防救援队提供现场情况、被困人员位置与已开展的行动，便于专业队伍接入（来源：社区志愿者队伍建设与动员）[Graph Path 5]。  \n3. 维持现场秩序与后勤保障：社区组织力量负责维持疏散通道、治安与临时安置，协助专业队伍开展工作（来源：建立社区互助小组；动员宗教组织参与应急响应）[Graph Path 4,6]。\n\n【执行步骤】\n1. 现场初期处置（社区主导，专业抵达前）\n   - 组织村（居）委会、志愿者与互助小组按照分组方案对受损房屋及废墟进行地毯式搜救与生命迹象排查（来源：社区自救互救组织与行动）[Graph Path 1]。  \n   - 对发现的伤员实施现场简单救护，做好记录并标记位置，等待专业救援接入（来源：社区自救互救组织与行动）[Graph Path 1]。  \n2. 与消防救援队接触衔接（专业队伍抵达时）\n   - 由村（居）委会或指定的社区负责人将已掌握的现场信息（被困人数/位置、已救助情况、危险区域等）口头或书面告知消防救援队，便于其快速研判与部署（来源：社区志愿者队伍建设与动员）[Graph Path 5]。  \n   - 在消防救援队到场后，社区撤出开展高风险搜救的人员，将协助角色转为维持秩序、后勤与现场信息补充（由社区已知职责分工与等待专业救援接入的做法推导）（来源：社区自救互救组织与行动；社区志愿者队伍建设与动员）[Graph Path 1,5]。  \n3. 协助与衔接（专业救援实施期间）\n   - 社区继续为消防救援队提供现场向导、被困人员家属联络、临时安置点与后勤支持（来源：建立社区互助小组；动员宗教组织参与应急响应）[Graph Path 4,6]。  \n   - 将社区志愿者按需安排到非技术性岗位（如秩序维护、伤员转送后的陪护、物资分发等），并向专业队伍实时反馈现场变化（来源：社区志愿者队伍建设与动员）[Graph Path 5]。  \n\n【注意事项】\n- 社区应以初期自救互救和简单救护为主，及时向专业救援队通报现场信息并等待专业队伍接入（来源：社区自救互救组织与行动；社区志愿者队伍建设与动员）[Graph Path 1,5]。  \n- 在组织志愿者和互助小组时注意分工明确、记录救援和受伤情况，便于专业队伍接手时快速衔接（来源：社区志愿者队伍建设与动员；建立社区互助小组）[Graph Path 5,4]。  \n- 可动员寺庙、宗教人员协助维持秩序和安置工作，作为政府和专业救援的补充力量（来源：动员宗教组织参与应急响应）[Graph Path 6]。  \n\n信息局限性说明：\n- 提供的证据明确描述了社区在专业救援到达前开展自救互救、向专业队伍提供现场信息及协助维护秩序等做法（见上述来源），但检索结果中未包含具体的对接流程、统一指挥体系、通信方式或交接文书样式等细节。若需操作性更强的对接模板（如联络单范本、指定联络人格式、与消防队的联络频率与频道等），需补充相关标准或政策文件作为依据。\n\n引用信息来源：\n- 社区自救互救组织与行动（Graph Path 1,3）  \n- 社区志愿者队伍建设与动员（Graph Path 5）  \n- 建立社区互助小组（Graph Path 4）  \n- 动员宗教组织参与应急响应（Graph Path 6）",
+  "graph_paths": [
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_community_self_rescue_01",
+        "name": "社区自救互救组织与行动",
+        "description": "在外部救援无法及时进入的情况下，社区依托自救互救成为初期应急响应的主要方式。",
+        "measure_type": "community_based",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441468",
+        "source_docs": "2025年定日地震|2010年玉树地震|2022年泸定地震|2014年鲁甸地震",
+        "last_updated": "2026-03-21T00:31:20.443599"
+      },
+      "action": {
+        "id": "ca_action_village_self_rescue_01",
+        "name": "村民自救互救行动",
+        "description": "受灾村庄在专业救援到达前，村委会组织志愿者开展互救，成功救出被埋人员",
+        "difficulty_level": "moderate",
+        "estimated_duration": "数小时至数日",
+        "created_at": "2026-03-21T00:31:20.441474",
+        "source_docs": "2025年定日地震|2022年泸定地震",
+        "last_updated": "2026-03-21T00:31:20.442825"
+      },
+      "steps": [
+        "组织村委会干部与村民分组对受损房屋及废墟区域进行地毯式搜救与生命迹象排查。",
+        "村委会组织并动员志愿者与居民开展就地搜索与互救",
+        "进行现场简单救护并等待专业救援队伍接入"
+      ],
+      "performers": [
+        "村委会",
+        "村委会",
+        "志愿者组织"
+      ],
+      "resources": [
+        "村民搜救力量(None)"
+      ],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_community_self_rescue_01",
+        "name": "社区自救互救组织与行动",
+        "description": "在外部救援无法及时进入的情况下，社区依托自救互救成为初期应急响应的主要方式。",
+        "measure_type": "community_based",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441468",
+        "source_docs": "2025年定日地震|2010年玉树地震|2022年泸定地震|2014年鲁甸地震",
+        "last_updated": "2026-03-21T00:31:20.443599"
+      },
+      "action": {
+        "id": "ca_action_local_self_rescue_01",
+        "name": "社区自救互救行为",
+        "description": "在外部救援到达之前，藏族群众开展自救互救，成功实施大量人员营救。",
+        "difficulty_level": "difficult",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.441916",
+        "source_docs": "2010年玉树地震"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_community_self_rescue_01",
+        "name": "社区自救互救组织与行动",
+        "description": "在外部救援无法及时进入的情况下，社区依托自救互救成为初期应急响应的主要方式。",
+        "measure_type": "community_based",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441468",
+        "source_docs": "2025年定日地震|2010年玉树地震|2022年泸定地震|2014年鲁甸地震",
+        "last_updated": "2026-03-21T00:31:20.443599"
+      },
+      "action": {
+        "id": "ca_action_community_self_rescue_01",
+        "name": "社区自救互救",
+        "description": "受灾社区在初期依靠自身开展自救和互救行动，成为主要应急响应方式。",
+        "difficulty_level": "difficult",
+        "estimated_duration": "数日",
+        "created_at": "2026-03-21T00:31:20.442646",
+        "source_docs": "2022年泸定地震|2014年鲁甸地震",
+        "last_updated": "2026-03-21T00:31:20.443616"
+      },
+      "steps": [
+        "村委会和志愿者组织现场互救并实施初期搜救。"
+      ],
+      "performers": [
+        "村委会",
+        "志愿者组织",
+        "社区互助小组"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_community_self_rescue_01",
+        "name": "社区自救互救组织与行动",
+        "description": "在外部救援无法及时进入的情况下，社区依托自救互救成为初期应急响应的主要方式。",
+        "measure_type": "community_based",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441468",
+        "source_docs": "2025年定日地震|2010年玉树地震|2022年泸定地震|2014年鲁甸地震",
+        "last_updated": "2026-03-21T00:31:20.443599"
+      },
+      "action": {
+        "id": "ca_action_form_mutual_aid_groups_01",
+        "name": "建立社区互助小组",
+        "description": "受灾社区自发形成社区互助小组，对伤亡救助和临时安置发挥重要作用。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "初期数日",
+        "created_at": "2026-03-21T00:31:20.443619",
+        "source_docs": "2014年鲁甸地震"
+      },
+      "steps": [
+        "自发组织并成立社区互助小组。",
+        "开展伤亡救助和临时安置工作。"
+      ],
+      "performers": [
+        "社区互助小组",
+        "村组长"
+      ],
+      "resources": [
+        "社区互助小组成员(None)"
+      ],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_volunteer_build_01",
+        "name": "社区志愿者队伍建设与动员",
+        "description": "建设并动员社区志愿者队伍参与自救互救与初期搜救，震后志愿者预计帮助解救被困人员1200余人。",
+        "measure_type": "人力资源建设",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441670",
+        "source_docs": "2013年芦山地震"
+      },
+      "action": {
+        "id": "ca_action_volunteer_self_mutual_rescue_01",
+        "name": "动员志愿者开展自救互救与救援被困",
+        "description": "震后社区志愿者队伍迅速投入自救互救，开展搜救工作并参与解救被困人员（文本预计帮助解救被困人员1200余人）。",
+        "difficulty_level": "difficult",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.441691",
+        "source_docs": "2013年芦山地震"
+      },
+      "steps": [
+        "动员社区志愿者队伍并分配搜救与救援任务",
+        "开展自救互救与现场初期搜救，救助被困人员并向专业救援队伍提供现场信息"
+      ],
+      "performers": [
+        "社区志愿者队伍"
+      ],
+      "resources": [
+        "防震帮扶员（志愿者）(2 per elderly)"
+      ],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_religious_organizations_participation_01",
+        "name": "动员宗教组织参与应急响应",
+        "description": "鼓励和动员寺庙与喇嘛等宗教力量在应急期间协助维护社区秩序、参与救援和安置工作，作为政府应急体系的补充。",
+        "measure_type": "实践",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.441906",
+        "source_docs": "2010年玉树地震"
+      },
+      "action": {
+        "id": "ca_action_religious_orgs_assist_01",
+        "name": "寺庙与喇嘛组织协调与救援",
+        "description": "寺庙和喇嘛协助维护社区秩序，参与救援行动和安置工作。",
+        "difficulty_level": "moderate",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.441919",
+        "source_docs": "2010年玉树地震"
+      },
+      "steps": [],
+      "performers": [
+        "玉树寺庙与喇嘛"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_response",
+        "name": "响应",
+        "name_en": "Response",
+        "description": "Immediate actions during/after earthquake: 紧急疏散, 搜救, 信息上报, 临时安置",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269930",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_self_rescue_01",
+        "name": "社区自救互救能力建设",
+        "description": "提升高原藏区社区在外部救援到达前的自救互救能力与社区凝聚力，以减少伤亡并进行初期人员营救。",
+        "measure_type": "社区实践",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.442050",
+        "source_docs": "2010年玉树地震"
+      },
+      "action": {
+        "id": "ca_action_self_rescue_01",
+        "name": "组织受灾群众和单位开展自救互救",
+        "description": "组织受灾群众和单位开展自救互救（第52条）。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "即时/短期",
+        "created_at": "2026-03-21T00:31:20.442069",
+        "source_docs": "2010年玉树地震|中华人民共和国防震减灾法",
+        "last_updated": "2026-03-21T00:31:20.462227"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会",
+        "社区居民委员会"
+      ],
+      "resources": [
+        "生活必需品(按需供应)"
+      ],
+      "hops": 2
+    }
+  ],
+  "text_contexts": [],
+  "sources": [
+    "2025年定日地震",
+    "2010年玉树地震",
+    "2022年泸定地震",
+    "2014年鲁甸地震",
+    "2013年芦山地震",
+    "中华人民共和国防震减灾法"
+  ],
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "classification": {
+    "phases": [
+      "phase_response"
+    ],
+    "categories": [
+      "cat_rescue_medical"
+    ],
+    "populations": [],
+    "buildings": [],
+    "query_type": "action_centric"
+  },
+  "latency_seconds": 21.87
+}

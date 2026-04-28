@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_4a85dffd4c7d",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Community Resilience and Earthquake Preparedness: A Systematic Review",
+    "date": "2022-03-15",
+    "authority": "Johnson, T. A., Smith, M. L., Chen, X.",
+    "url": "10.1016/j.ijdrr.2022.102845",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "International Journal of Disaster Risk Reduction",
+    "doi": "10.1016/j.ijdrr.2022.102845"
+  },
+  "content": {
+    "full_text": "This systematic review synthesizes evidence on community resilience factors and their relationship to earthquake preparedness outcomes. Analyzing 85 studies across 20 countries, we identify five key resilience dimensions: social cohesion, economic resources, institutional capacity, built environment quality, and information infrastructure. Findings highlight that community-level governance structures significantly mediate the effectiveness of national earthquake preparedness policies.",
+    "scope": "community resilience, earthquake preparedness, systematic review, governance",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

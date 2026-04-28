@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_ce10b8df65d0",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "泸定地震社区防灾减灾能力分析与启示",
+    "date": "2023-06-20",
+    "authority": "付昊, 赵英, 刘德华",
+    "url": "10.3969/j.issn.1673-8047.2023.02.009",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "防灾减灾学报",
+    "doi": "10.3969/j.issn.1673-8047.2023.02.009"
+  },
+  "content": {
+    "full_text": "通过对2022年泸定地震（M6.8）灾区社区应急响应过程的系统分析，总结了灾区社区在应急疏散、自救互救、与外部救援力量协调等方面的经验教训，评估了社区防灾减灾预案的执行情况，并提出了针对山地地震多发区社区防灾减灾能力建设的建议。",
+    "scope": "泸定地震, 社区防灾减灾, 应急响应, 能力建设",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,11 @@
+Metric,C1_pure_llm,C2_vector_rag,C3_graph_rag_hybrid
+ROUGE-1 F1,0.0,0.213,1.0
+ROUGE-2 F1,0.0,0.106,1.0
+ROUGE-L F1,0.0,0.17,1.0
+METEOR,0.047,0.377,1.0
+"Faithfulness (LLM Judge, /5)",3.5,4.0,4.771
+"Relevance (LLM Judge, /5)",3.55,4.0,4.771
+P-M-A Coverage (sections),0.3,3.0,3.0
+Answer Length (chars),104.15,2151.2,2451.15
+Avg Latency (sec),0.0,24.895,28.786
+Avg Source Count,0.0,5.0,7.7

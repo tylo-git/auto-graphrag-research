@@ -1,0 +1,342 @@
+{
+  "question": "社区应急物资储备的种类和数量标准？",
+  "answer": "【政策依据】\n- 检索到的资料主要为社区层面的准备与决策支持框架，未检索到含有具体物资清单或数量标准的政策文件或规范性条目（例如“社区应急准备措施”─框架性描述，但未列明物资种类/数量）。（来源：社区应急准备措施）  \n- 强调通过科学—政策—社区长期对话将前瞻性知识纳入风险治理，这为基于社区风险评估制定物资标准提供制度性依据，但该条目本身不含物资明细。（来源：促进科学、政策与社区之间的长期对话）\n\n【治理措施】\n- 建立/应用决策支持和评估框架，以根据历史案例与社区风险特点制定应急准备（包括物资需求）：如“基于案例推理的社区地震应急决策支持系统”，用于生成参考方案；以及“社区层面地震损失估计模型集成框架”，用于识别受影响较大的群体与建筑类型。（来源：基于案例推理的社区地震应急决策支持系统；社区层面地震损失估计模型集成框架）  \n- 强化与外部救援力量的协调与应急疏散、自救互救等能力建设，以补足社区储备与即时救援之间的衔接。（来源：与外部救援力量协调；应急疏散；自救互救）\n\n【社区行动】\n- 部署与验证决策支持系统：建立历史地震案例知识库并用相似度匹配生成参考方案，社区据此调整应急计划与资源配置（执行主体：社区居民委员会）。（来源：部署基于案例推理的应急决策支持系统；在典型地震案例中验证决策支持系统）  \n- 在社区层面开展损失估计：应用物理脆弱性函数与社会脆弱性指标预测损失并识别高风险群体/建筑，从而确定物资种类与数量的优先级。（来源：在社区应用脆弱性函数与社会脆弱性指标进行损失估计）  \n- 建立联络与协同机制：与外部救援力量建立联络渠道，明确补给衔接与增援流程，作为社区自身储备规划的重要参考。（来源：协调与外部救援力量的联络与协同）  \n- 组织应急疏散与自救互救演练：通过演练检验自有物资和装备是否满足实际需要，反馈到储备标准调整中。（来源：组织应急疏散；开展自救互救）\n\n【执行步骤】\n- 建立历史案例知识库并运用到物资准备：收集典型地震案例（如汶川、芦山、九寨沟等），将经验用于推演可能的需求场景，生成参考物资清单与数量估算模板；对系统生成方案结合社区实际调整后形成可执行计划。（步骤来源：建立历史地震案例知识库；利用案例相似度匹配算法；结合社区实际情况调整）（来源：部署基于案例推理的应急决策支持系统）  \n- 开展社区级损失与脆弱性评估：按“物理脆弱性函数+社会脆弱性指标”的方法预测可能受灾规模和受影响群体，依据评估结果确定哪些物资为优先（如救生、保暖、医疗、临时庇护等）以及大致数量分配原则。（步骤/方法来源：在社区应用脆弱性函数与社会脆弱性指标进行损失估计）（来源：社区层面地震损失估计模型集成框架）  \n- 建立与外部救援的补给链条与信息通道：明确何种情况下动用外部补给、补给到位的时序预期和社区临时自救所需最低储备量，由此形成“自救靠前、外援为后盾”的储备与补给策略。（步骤来源：协调与外部救援力量的联络与协同）（来源：与外部救援力量协调）  \n- 通过演练与反馈调整储备：组织疏散与自救互救演练，检验物资可用性与数量是否满足演练场景，基于演练结果修订物资清单与数量估算。（步骤来源：组织应急疏散；开展自救互救）（来源：应急疏散；自救互救）\n\n结论（证据说明）\n- 检索得到的知识图谱证据中没有直接列出“社区应急物资的具体种类和数量标准”的清单或数值性标准；因此无法按规范性数据直接回答“哪些物资、各多少”的问题。（证据不足说明来源：检索结果总体内容——社区应急准备与决策支持框架，但未含物资明细）（来源：社区应急准备措施；基于案例推理的社区地震应急决策支持系统；社区层面地震损失估计模型集成框架）  \n- 建议依据现有治理路径：通过社区层面的损失估计与基于案例的决策支持系统，结合与外部救援的协调与演练，推导并逐步验证本社区的物资种类与数量标准（即按上述措施与步骤实施以形成本地化标准）。（建议来源：相关措施与行动）（来源：基于案例推理的社区地震应急决策支持系统；社区层面地震损失估计模型集成框架；协调与外部救援力量的联络与协同）\n\n若需我继续：可以基于社区人口、建筑类型、历史震害案例等信息，按照“损失估计→需求场景→物资清单与数量”流程，协助构建一套本地化的物资清单与初步数量估算（此步骤将基于前述措施与方法）。该后续工作需要提供社区具体数据以便执行（提示来源：损失估计与案例推理措施）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '应急物资储备' OR m.description CONTAINS '应急物资储备' OR m.name CONTAINS '种类' OR m.description CONTAINS '种类' OR m.name CONTAINS '数量标准' OR m.description CONTAINS '数量标准') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_preparedness_01",
+          "measure_name": "社区应急准备措施",
+          "measure_desc": "框架整合了社区层面的准备措施以提升不同资源与制度能力社区的抗灾准备水平。",
+          "priority": null,
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_foster_long_term_dialogue_01",
+          "measure_name": "促进科学、政策与社区之间的长期对话",
+          "measure_desc": "强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。",
+          "priority": null,
+          "phase": "准备",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_community_loss_estimation_01",
+          "measure_name": "社区层面地震损失估计模型集成框架",
+          "measure_desc": "将物理脆弱性函数与社会脆弱性指标相结合，开发社区层面的地震损失估计模型，以捕捉地震对社会脆弱人群和不同建筑类型的不均衡影响，支持更有针对性的社区防灾准备投资。",
+          "priority": null,
+          "phase": "准备",
+          "category": "风险评估与监测"
+        }
+      ],
+      "execution_time_ms": 171.1
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\", \"measure_self_and_mutual_rescue_01\", \"measure_coordination_with_external_rescue_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 8,
+      "sample_results": [
+        {
+          "measure_id": "measure_cbr_decision_support_01",
+          "measure_name": "基于案例推理的社区地震应急决策支持系统",
+          "action_id": "action_deploy_cbr_system_01",
+          "action_name": "部署基于案例推理的应急决策支持系统",
+          "action_desc": "建立历史地震案例知识库，并通过案例相似度匹配算法为社区应急决策者提供参考方案，结合实际情况对方案进行调整。",
+          "difficulty": null,
+          "steps": [
+            "建立历史地震案例知识库（收集汶川、芦山、九寨沟等典型地震案例并组织为可检索的知识库）。",
+            "利用案例相似度匹配算法，根据实时事件与知识库中的历史案例进行相似度计算，生成参考方案。",
+            "结合社区实际情况对系统生成的参考方案进行调整以形成可执行的应急决策。"
+          ],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_cbr_decision_support_01",
+          "measure_name": "基于案例推理的社区地震应急决策支持系统",
+          "action_id": "action_validate_system_01",
+          "action_name": "在典型地震案例中验证决策支持系统",
+          "action_desc": "在汶川、芦山、九寨沟等典型地震案例中验证系统并评估效果。",
+          "difficulty": null,
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_community_loss_estimation_01",
+          "measure_name": "社区层面地震损失估计模型集成框架",
+          "action_id": "action_apply_fragility_social_vulnerability_01",
+          "action_name": "在社区应用脆弱性函数与社会脆弱性指标进行损失估计",
+          "action_desc": "在社区层面实施集成的损失估计模型，结合物理脆弱性函数和社会脆弱性指标以预测地震造成的损失并识别受影响较大的群体和建筑类型。",
+          "difficulty": null,
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        }
+      ],
+      "execution_time_ms": 34.4
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 4,
+      "sample_results": [
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "六个美国社区",
+          "date": null,
+          "demonstrated_actions": [
+            "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+          ]
+        },
+        {
+          "case_name": "汶川地震",
+          "magnitude": null,
+          "location": "汶川",
+          "date": null,
+          "demonstrated_actions": [
+            "在典型地震案例中验证决策支持系统"
+          ]
+        },
+        {
+          "case_name": "芦山地震",
+          "magnitude": null,
+          "location": "芦山",
+          "date": null,
+          "demonstrated_actions": [
+            "在典型地震案例中验证决策支持系统"
+          ]
+        }
+      ],
+      "execution_time_ms": 32.1
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '应急物资储备' OR m.description CONTAINS '应急物资储备' OR m.name CONTAINS '种类' OR m.description CONTAINS '种类' OR m.name CONTAINS '数量标准' OR m.description CONTAINS '数量标准') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (171.1ms)\n  Sample 1: {\"measure_id\": \"measure_preparedness_01\", \"measure_name\": \"社区应急准备措施\", \"measure_desc\": \"框架整合了社区层面的准备措施以提升不同资源与制度能力社区的抗灾准备水平。\", \"priority\": null, \"phase\": \"准备\", \"category\": \"应急预案与演练\"}\n  Sample 2: {\"measure_id\": \"measure_foster_long_term_dialogue_01\", \"measure_name\": \"促进科学、政策与社区之间的长期对话\", \"measure_desc\": \"强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。\", \"priority\": null, \"phase\": \"准备\", \"category\":\n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\", \"measure_self_and_mutual_rescue_01\", \"measure_coordination_with_external_rescue_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 8 records (34.4ms)\n  Sample 1: {\"measure_id\": \"measure_cbr_decision_support_01\", \"measure_name\": \"基于案例推理的社区地震应急决策支持系统\", \"action_id\": \"action_deploy_cbr_system_01\", \"action_name\": \"部署基于案例推理的应急决策支持系统\", \"action_desc\": \"建立历史地震案例知识库，并通过\n  Sample 2: {\"measure_id\": \"measure_cbr_decision_support_01\", \"measure_name\": \"基于案例推理的社区地震应急决策支持系统\", \"action_id\": \"action_validate_system_01\", \"action_name\": \"在典型地震案例中验证决策支持系统\", \"action_desc\": \"在汶川、芦山、九寨沟等典型地震案例中\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_foster_long_term_dialogue_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 4 records (32.1ms)\n  Sample 1: {\"case_name\": null, \"magnitude\": null, \"location\": \"六个美国社区\", \"date\": null, \"demonstrated_actions\": [\"在社区应用脆弱性函数与社会脆弱性指标进行损失估计\"]}\n  Sample 2: {\"case_name\": \"汶川地震\", \"magnitude\": null, \"location\": \"汶川\", \"date\": null, \"demonstrated_actions\": [\"在典型地震案例中验证决策支持系统\"]}",
+  "evidence": [
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_cbr_decision_support_01",
+        "name": "基于案例推理的社区地震应急决策支持系统"
+      },
+      "action": {
+        "id": "action_deploy_cbr_system_01",
+        "name": "部署基于案例推理的应急决策支持系统",
+        "description": "建立历史地震案例知识库，并通过案例相似度匹配算法为社区应急决策者提供参考方案，结合实际情况对方案进行调整。",
+        "difficulty": null
+      },
+      "steps": [
+        "建立历史地震案例知识库（收集汶川、芦山、九寨沟等典型地震案例并组织为可检索的知识库）。",
+        "利用案例相似度匹配算法，根据实时事件与知识库中的历史案例进行相似度计算，生成参考方案。",
+        "结合社区实际情况对系统生成的参考方案进行调整以形成可执行的应急决策。"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_cbr_decision_support_01",
+        "name": "基于案例推理的社区地震应急决策支持系统"
+      },
+      "action": {
+        "id": "action_validate_system_01",
+        "name": "在典型地震案例中验证决策支持系统",
+        "description": "在汶川、芦山、九寨沟等典型地震案例中验证系统并评估效果。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_community_loss_estimation_01",
+        "name": "社区层面地震损失估计模型集成框架"
+      },
+      "action": {
+        "id": "action_apply_fragility_social_vulnerability_01",
+        "name": "在社区应用脆弱性函数与社会脆弱性指标进行损失估计",
+        "description": "在社区层面实施集成的损失估计模型，结合物理脆弱性函数和社会脆弱性指标以预测地震造成的损失并识别受影响较大的群体和建筑类型。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_coordination_with_external_rescue_01",
+        "name": "与外部救援力量协调"
+      },
+      "action": {
+        "id": "action_coordinate_with_external_rescue_01",
+        "name": "协调与外部救援力量的联络与协同",
+        "description": "建立联络渠道并与外部救援力量开展协同救援",
+        "difficulty": ""
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_emergency_evacuation_01",
+        "name": "应急疏散"
+      },
+      "action": {
+        "id": "action_organize_emergency_evacuation_01",
+        "name": "组织应急疏散",
+        "description": "在地震发生后组织社区居民进行有序疏散",
+        "difficulty": ""
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_foster_long_term_dialogue_01",
+        "name": "促进科学、政策与社区之间的长期对话"
+      },
+      "action": {
+        "id": "action_establish_long_term_dialogue_mechanism_01",
+        "name": "建立长期对话机制",
+        "description": "设立常态化的平台或机制，支持科学家、政策制定者与社区之间的持续对话与协商。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_kg_construction_01",
+        "name": "基于图数据库的社区地震应急知识图谱构建方法"
+      },
+      "action": {
+        "id": "action_build_kg_01",
+        "name": "构建社区地震应急知识图谱",
+        "description": "实施基于图数据库的知识图谱构建流程，包含本体设计、实体识别、关系抽取并构建覆盖政策、措施、行动三层的知识图谱，用于地震应急决策支持。",
+        "difficulty": null
+      },
+      "steps": [
+        "本体设计",
+        "实体识别",
+        "关系抽取",
+        "构建知识图谱并在成都市某社区验证"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_self_and_mutual_rescue_01",
+        "name": "自救互救"
+      },
+      "action": {
+        "id": "action_conduct_self_and_mutual_rescue_01",
+        "name": "开展自救互救",
+        "description": "社区居民实施自救和互救以减少伤害和损失",
+        "difficulty": ""
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "六个美国社区",
+      "actions": [
+        "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "汶川地震",
+      "magnitude": null,
+      "location": "汶川",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "芦山地震",
+      "magnitude": null,
+      "location": "芦山",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "九寨沟地震",
+      "magnitude": null,
+      "location": "九寨沟",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "preparedness",
+      "response"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "top_down",
+    "key_entities": [
+      "社区",
+      "应急物资储备",
+      "种类",
+      "数量标准"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "匹配模式：(Policy)-[:defines]->(Measure {category:'应急物资'})-[:applies_to]->(Action {level:'社区'})，提取属性：物资类别、每人/每户或按人口分配数量、保质期、特殊群体配额（如老年人/儿童/残障）、地区与灾种差异"
+  },
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "latency_seconds": 29.42
+}

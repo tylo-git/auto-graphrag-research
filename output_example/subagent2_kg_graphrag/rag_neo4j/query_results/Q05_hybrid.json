@@ -1,0 +1,312 @@
+{
+  "question": "社区应急物资储备的种类和数量标准？",
+  "answer": "【政策依据】\n- 国家/地方发布的物资配备规范要求社区按标准配备基本应急物资，并建立台账与定期检查机制（《城乡社区地震应急物资储备指导标准》；《社区应急物资储备管理指南》（国家减灾委员会办公室））。（《城乡社区地震应急物资储备指导标准》；《社区应急物资储备管理指南》）\n\n【治理措施】\n- 基本必备物资及数量（城市社区以500户为基准）：帐篷25顶；毛毯/睡袋50套；应急食品满足500人3天需求；瓶装饮用水满足500人3天需求；急救箱5套；应急手电50支；对讲机5对；简易救援工具（铁铲、斧头、绳索）各10件。（措施：社区应急物资配备 → 配备城市社区应急物资（500户基准））\n- 配置比例与标准说明：帐篷建议按辖区户数5%–10%配备；应急食品建议按3天份量；饮用水建议按人均3升/天×3天计算。（措施：应急物资种类与配备标准；《社区应急物资储备管理指南》）\n- 扩展物资（可按条件配备，但文献未给出统一数量标准）：发电设备（小型发电机）、折叠床/睡袋等属于扩展物资类别，需因地制宜配置。（措施：应急物资种类与配备标准；《社区应急物资储备管理指南》）\n\n【社区行动】\n- 主要责任主体：社区居民委员会负责组织配备、建立和维护应急物资库与台账，并按要求定期检查与补充物资。（措施：社区应急物资配备；建立并维护社区应急物资库；应急物资台账管理 → 建立应急物资台账并每季度检查）\n- 城乡差异处理：农村社区参照城市标准适当调整，户均储备量可更大并因地制宜增加适合农村的物资。（措施：社区应急物资配备 → 农村社区因地制宜调整物资储备）\n\n【执行步骤】\n- 建立台账：记录物资名称、数量、存放位置、入库时间、有效期及调用记录（台账可纸质或电子）。（措施：应急物资台账管理 → 建立应急物资台账并每季度检查）\n- 定期检查：至少每季度检查一次，重点核查食品和饮用水的有效期，对损坏或过期物资及时更换并在台账中记录；每次演练后核查物资使用情况并补充。（措施：应急物资台账管理 → 每季度检查；社区应急物资配备 → 建立物资台账并定期检查）\n- 物资库维护与补充：设立社区专用应急物资库房，物资调用须有记录，用后及时补充并记录补充来源。（措施：建立并维护社区应急物资库；应急物资台账管理）\n\n证据不足说明\n- 提取到的文献/措施明确了上述基本物资种类与500户基准数量，以及按人均3L/天×3天的饮水计算方法，但对以下内容无充分量化证据：发电设备、折叠床/睡袋等扩展物资的具体配备数量；特定人群（婴幼儿、慢性病患者、残障人士）的专用物资清单与数量标准；口罩、防护服等个人防护装备的详细配备数额。文献提到“扩展物资需因地制宜”，但未给出统一数量指标。（参见：应急物资种类与配备标准；《社区应急物资储备管理指南》）\n\n如需，我可基于上述标准帮您换算成按人口或按户的清单模板（例如按100户或按每1000人换算），或整理一份可填写的台账样表；但这些换算或表格将基于现有证据规则进行推算，并会明确标注为推算结果。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区应急物资' OR m.description CONTAINS '社区应急物资' OR m.name CONTAINS '物资种类' OR m.description CONTAINS '物资种类' OR m.name CONTAINS '数量标准' OR m.description CONTAINS '数量标准' OR m.name CONTAINS '人口基数' OR m.description CONTAINS '人口基数' OR m.name CONTAINS '储备周期' OR m.description CONTAINS '储备周期') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_supply_types_01",
+          "measure_name": "应急物资种类与配备标准",
+          "measure_desc": "列明必备物资（应急帐篷、应急食品、饮用水、应急照明、急救物品、通讯工具）及扩展物资（发电设备、折叠床/睡袋、雨具、简易救援工具）；包含推荐配备比例或数量说明（帐篷按辖区户数5%-10%配备；应急食品建议3天份量；饮用水建议人均3升/天×3天；应急照明含备用电池）。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "物资与资源管理"
+        },
+        {
+          "measure_id": "measure_inventory_ledger_01",
+          "measure_name": "应急物资台账管理",
+          "measure_desc": "建立应急物资台账，记录物资种类、数量、存放位置、有效期；每季度检查物资状态并更新台账；物资调用须有记录，用后及时补充。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "物资与资源管理"
+        },
+        {
+          "measure_id": "measure_inventory_ledger_01",
+          "measure_name": "应急物资台账管理",
+          "measure_desc": "建立应急物资台账，记录物资种类、数量、存放位置、有效期；每季度检查物资状态并更新台账；物资调用须有记录，用后及时补充。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "物资与资源管理"
+        }
+      ],
+      "execution_time_ms": 34.2
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_emergency_supply_provision_01\", \"measure_maintain_materials_01\", \"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 6,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_supply_provision_01",
+          "measure_name": "社区应急物资配备",
+          "action_id": "community_action_provision_city_community_supplies_500households_01",
+          "action_name": "配备城市社区应急物资（500户基准）",
+          "action_desc": "按标准为城市社区（以500户为基准）配备：帐篷25顶；毛毯/睡袋50套；应急食品满足500人3天需求；瓶装饮用水满足500人3天需求；急救箱5套；应急手电50支；对讲机5对；简易救援工具（铁铲、斧头、绳索）各10件。",
+          "difficulty": "moderate",
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": [
+            "帐篷",
+            "毛毯/睡袋",
+            "应急食品",
+            "瓶装饮用水",
+            "急救箱",
+            "应急手电",
+            "对讲机",
+            "简易救援工具（铁铲、斧头、绳索）"
+          ]
+        },
+        {
+          "measure_id": "measure_emergency_supply_provision_01",
+          "measure_name": "社区应急物资配备",
+          "action_id": "community_action_adjust_rural_supplies_01",
+          "action_name": "农村社区因地制宜调整物资储备",
+          "action_desc": "农村社区参照城市标准适当调整，户均储备量可更大，因地制宜增加适合农村实际的物资。",
+          "difficulty": "moderate",
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_emergency_supply_provision_01",
+          "measure_name": "社区应急物资配备",
+          "action_id": "community_action_establish_inventory_and_regular_inspection_01",
+          "action_name": "建立物资台账并定期检查",
+          "action_desc": "建立物资台账，定期检查（每季度至少一次），确保食品饮用水等在有效期内；对损坏或过期物资及时更换并做好台账记录；每次演练后检查物资实际使用情况。",
+          "difficulty": "moderate",
+          "steps": [
+            "建立物资台账，记录物资名称、数量、入库时间、有效期、使用情况等信息",
+            "每季度至少进行一次物资检查，确认数量和状态，重点检查食品和饮用水的有效期",
+            "对损坏或过期的物资及时更换并在台账中记录更换情况",
+            "每次演练后检查物资的实际使用情况并补充消耗的物资"
+          ],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        }
+      ],
+      "execution_time_ms": 32.2
+    },
+    {
+      "step_name": "Population-specific: actions for '社区居民'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 20.0
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 22.0
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区应急物资' OR m.description CONTAINS '社区应急物资' OR m.name CONTAINS '物资种类' OR m.description CONTAINS '物资种类' OR m.name CONTAINS '数量标准' OR m.description CONTAINS '数量标准' OR m.name CONTAINS '人口基数' OR m.description CONTAINS '人口基数' OR m.name CONTAINS '储备周期' OR m.description CONTAINS '储备周期') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (34.2ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_supply_types_01\", \"measure_name\": \"应急物资种类与配备标准\", \"measure_desc\": \"列明必备物资（应急帐篷、应急食品、饮用水、应急照明、急救物品、通讯工具）及扩展物资（发电设备、折叠床/睡袋、雨具、简易救援工具）；包含推荐配备比例或数量说明（帐篷按辖区户数5%-10%配备；应急食品建\n  Sample 2: {\"measure_id\": \"measure_inventory_ledger_01\", \"measure_name\": \"应急物资台账管理\", \"measure_desc\": \"建立应急物资台账，记录物资种类、数量、存放位置、有效期；每季度检查物资状态并更新台账；物资调用须有记录，用后及时补充。\", \"priority\": \"high\", \"phase\": \"准备\", \"category\": \n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_emergency_supply_provision_01\", \"measure_maintain_materials_01\", \"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 6 records (32.2ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_supply_provision_01\", \"measure_name\": \"社区应急物资配备\", \"action_id\": \"community_action_provision_city_community_supplies_500households_01\", \"action_name\": \"配备城市社区应急物资（500户基\n  Sample 2: {\"measure_id\": \"measure_emergency_supply_provision_01\", \"measure_name\": \"社区应急物资配备\", \"action_id\": \"community_action_adjust_rural_supplies_01\", \"action_name\": \"农村社区因地制宜调整物资储备\", \"action_desc\": \"农村社区参照城市标\n\n──────────────────────────────────────────────────\nStep 3: Population-specific: actions for '社区居民'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (20.0ms)\n\n──────────────────────────────────────────────────\nStep 4: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_emergency_supply_types_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\", \"measure_inventory_ledger_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (22.0ms)",
+  "evidence": [
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_emergency_supply_provision_01",
+        "name": "社区应急物资配备"
+      },
+      "action": {
+        "id": "community_action_provision_city_community_supplies_500households_01",
+        "name": "配备城市社区应急物资（500户基准）",
+        "description": "按标准为城市社区（以500户为基准）配备：帐篷25顶；毛毯/睡袋50套；应急食品满足500人3天需求；瓶装饮用水满足500人3天需求；急救箱5套；应急手电50支；对讲机5对；简易救援工具（铁铲、斧头、绳索）各10件。",
+        "difficulty": "moderate"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [
+        "帐篷",
+        "毛毯/睡袋",
+        "应急食品",
+        "瓶装饮用水",
+        "急救箱",
+        "应急手电",
+        "对讲机",
+        "简易救援工具（铁铲、斧头、绳索）"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_emergency_supply_provision_01",
+        "name": "社区应急物资配备"
+      },
+      "action": {
+        "id": "community_action_adjust_rural_supplies_01",
+        "name": "农村社区因地制宜调整物资储备",
+        "description": "农村社区参照城市标准适当调整，户均储备量可更大，因地制宜增加适合农村实际的物资。",
+        "difficulty": "moderate"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_emergency_supply_provision_01",
+        "name": "社区应急物资配备"
+      },
+      "action": {
+        "id": "community_action_establish_inventory_and_regular_inspection_01",
+        "name": "建立物资台账并定期检查",
+        "description": "建立物资台账，定期检查（每季度至少一次），确保食品饮用水等在有效期内；对损坏或过期物资及时更换并做好台账记录；每次演练后检查物资实际使用情况。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "建立物资台账，记录物资名称、数量、入库时间、有效期、使用情况等信息",
+        "每季度至少进行一次物资检查，确认数量和状态，重点检查食品和饮用水的有效期",
+        "对损坏或过期的物资及时更换并在台账中记录更换情况",
+        "每次演练后检查物资的实际使用情况并补充消耗的物资"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_inventory_ledger_01",
+        "name": "应急物资台账管理"
+      },
+      "action": {
+        "id": "action_establish_and_check_inventory_01",
+        "name": "建立应急物资台账并每季度检查",
+        "description": "按照台账管理要求建立记录物资种类、数量、存放位置、有效期的台账，并每季度检查物资状态、更新台账，物资调用须有记录并及时补充。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "建立应急物资台账，记录物资种类、数量、存放位置、有效期。",
+        "每季度检查物资状态，尤其食品有效期，更新台账。"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [
+        "应急物资台账记录（纸质或电子）"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_inventory_ledger_01",
+        "name": "应急物资台账管理"
+      },
+      "action": {
+        "id": "action_establish_ledger_01",
+        "name": "建立应急物资台账并季度检查",
+        "description": "建立并维护应急物资台账，记录物资种类、数量、存放位置和有效期；每季度检查并更新台账，记录物资调用情况并及时补充。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "建立应急物资台账，记录物资种类、数量、存放位置、有效期。",
+        "每季度检查物资状态并更新台账。",
+        "物资调用须有记录，用后及时补充并记录补充来源。",
+        "按户填写信息卡并录入台账",
+        "定期更新台账中的房屋受损、安置与物资发放信息"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [
+        "社区专用应急物资库房",
+        "物资发放工作组人员"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_maintain_materials_01",
+        "name": "建立并维护社区应急物资库"
+      },
+      "action": {
+        "id": "action_maintain_materials_01",
+        "name": "建立并维护应急物资库",
+        "description": "建立社区应急物资库并定期检查更新库存与有效期。",
+        "difficulty": ""
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会",
+        "保障组"
+      ],
+      "resources": [
+        "帐篷",
+        "应急食品"
+      ]
+    }
+  ],
+  "text_contexts": [
+    {
+      "text": "应急管理部、国家减灾委员会办公室近期发布《城乡社区地震应急物资储备指导标准》，对城乡社区应急物资的种类、数量、管理要求等作出明确规定，为各地社区防灾减灾物资配备提供规范指导。\n\n标准规定城市社区（以500户为基准）基本应急物资配备要求：\n帐篷：25顶（5%）；毛毯/睡袋：50套（10%）；应急食品：满足500人3天需求；饮用水：瓶装水，满足500人3天需求；急救箱：5套；应急手电：50支；对讲机：",
+      "title": "地震应急物资配备标准发布：社区应怎么做",
+      "score": 0.7713328003883362
+    },
+    {
+      "text": "社区应急物资储备与管理指南\n（国家减灾委员会办公室 2019年印发）\n\n一、社区应急物资种类\n1.1 必备物资\n（1）应急帐篷：用于临时安置，建议按辖区户数5%-10%配备；\n（2）应急食品：压缩饼干、罐头等不易变质食品，建议3天份量；\n（3）饮用水：瓶装水，人均3升/天×3天；\n（4）应急照明：手电筒、应急灯（含备用电池）；\n（5）急救物品：急救箱、绷带、消毒液、止痛药等；\n（6）通讯工具：手摇",
+      "title": "社区应急物资储备管理指南",
+      "score": 0.7098552584648132
+    },
+    {
+      "text": "3 基层应急管理机构\n3.1 乡镇（街道）应设立应急管理办公室，配备专职或兼职应急管理人员；\n3.2 村（居）委员会应确定应急联络员，负责应急信息收集和上报。\n\n4 基本装备配备\n乡镇（街道）基本应急装备：\n（1）通讯：有线电话、无线通讯（对讲机）；\n（2）搜救：手电、铁铲、钢钎等简易搜救工具；\n（3）急救：急救箱、担架；\n（4）个人防护：安全帽、手套、防护服等。\n\n社区应根据实际情况，参照上述标",
+      "title": "政府应急管理机构及基本装备",
+      "score": 0.5636786818504333
+    },
+    {
+      "text": "4 场址要求\n4.1 地震应急避难场所的场址，宜选在远离地震次生灾害危险源的开阔平坦的公共场所，如：公园、绿地、广场、学校操场、体育场等。\n4.2 场址距危险化学品、易燃易爆物品存放点、高压输电线路的防护距离不得少于200m。\n4.3 有效避难面积：I类(长期)≥20000平方米，II类(中期)≥4000平方米，III类(短期)≥2000平方米。\n\n5 配套设施\n5.1 必备设施：应急供水、应急供",
+      "title": "地震应急避难场所——场址及配套设施",
+      "score": 0.5277113318443298
+    },
+    {
+      "text": "西安市社区地震应急预案\n（西安市应急管理局 2020年印发）\n\n一、总则\n根据《中华人民共和国防震减灾法》《突发事件应对法》和西安市相关规定，结合社区实际，制定本预案。\n\n二、组织机构\n成立社区地震应急工作组，由社区党支部书记和居委会主任共同负责，下设疏散组、搜救组、医救组、通讯组和保障组。\n\n三、预防准备\n3.1 定期开展风险隐患排查，重点检查老旧建筑、地下管线等;\n3.2 每年组织至少一次全社",
+      "title": "西安市社区地震应急预案",
+      "score": 0.5235685110092163
+    }
+  ],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "preparedness",
+      "response"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "top_down",
+    "key_entities": [
+      "社区应急物资",
+      "物资种类",
+      "数量标准",
+      "人口基数",
+      "储备周期",
+      "保质期"
+    ],
+    "building_types": [],
+    "population_groups": [
+      "社区居民"
+    ],
+    "cypher_hints": "匹配从政策节点到措施节点再到具体行动节点的路径：Policy-[:規定]->SupplyCategory-[:要求每人/每户数量]->Quantity，SupplyCategory-[:需储备于]->StorageLocation，Storage-[:记录]->Inventory{count,expiry}，并将Inventory与Population{size,vulnerable_groups}关联以计算标准。"
+  },
+  "confidence": 0.67,
+  "mode": "hybrid",
+  "latency_seconds": 24.58
+}

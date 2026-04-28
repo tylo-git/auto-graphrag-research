@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_0e8ca32f5214",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "From scientific foresight to risk governance: reflections on earthquake resilience and the 2023 Türkiye disaster",
+    "date": "2026-01-01",
+    "authority": "Ayse Yildiz, N. Görür",
+    "url": "10.1080/13669877.2025.2611948",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Journal of Risk Research",
+    "doi": "10.1080/13669877.2025.2611948"
+  },
+  "content": {
+    "full_text": "Abstract The 2023 Türkiye-Syria earthquake was a devastating event, but not an unpredictable one. For decades, the scientific community has consistently warned of the seismic risks across Türkiye’s major fault lines, particularly in the East Anatolian and North Anatolian fault zones. This perspective paper reflects on how decades of scientific foresight can inform not only our understanding of hazards, but also the broader systems and approaches that support disaster risk governance. It explores the evolving role of scientists in engaging public audiences and decision-makers, and highlights the importance of fostering long-term dialogue between science, policy, and communities. The paper offers forward-looking reflections on how risk knowledge can be more effectively used to support resilience. It aims to contribute to global discussions on disaster governance, and highlights the importance of systems that are informed by science and capable of turning knowledge into action.",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

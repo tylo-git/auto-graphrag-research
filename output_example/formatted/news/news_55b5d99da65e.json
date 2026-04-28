@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_55b5d99da65e",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "云南漾濞地震社区自救互救：志愿者救出被埋群众20余人",
+    "date": "2021-05-23",
+    "authority": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/sh/2021/05-23/example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2021年漾濞地震"
+  },
+  "content": {
+    "full_text": "中国新闻网大理5月23日电 2021年5月21日云南大理漾濞发生6.4级地震后，当地社区志愿救援队迅速投入救援，在专业救援力量到达之前成功救出被埋群众20余人。\n\n漾濞县苍山西镇某村村委会主任介绍，地震发生后，村里事先组建的20人志愿队立即集结，按照平时演练的分工，搜救组挨家挨户排查，紧急救出3名被压埋老人；医救组对受伤人员进行初步救治；信息组负责向乡镇汇报灾情。\n\n云南省地震局专家表示，漾濞地震中，部分已建立应急预案和志愿队的社区，初期响应效率明显高于没有准备的社区，充分体现了平时准备工作的价值。\n\n此次地震再次提醒各地：必须将平时的准备工作做扎实，包括制定预案、组建志愿队、定期演练等，方能在灾害来临时从容应对。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

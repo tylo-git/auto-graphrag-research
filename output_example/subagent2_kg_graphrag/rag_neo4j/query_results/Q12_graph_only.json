@@ -1,0 +1,179 @@
+{
+  "question": "震后社区心理援助和危机干预如何开展？",
+  "answer": "【政策依据】\n- 图谱中未检索到与“心理援助/危机干预”直接关联的具体政策条款或政策文件（Cypher查询结果：Step 2 未返回PolicyClause）。（来源：Cypher查询结果 Step 2）\n- 可作为总体依据的响应期措施条目包括“响应协议与行动指南”（用于在地震及其次生灾害发生时组织响应行动）和“促进科学、政策与社区之间的长期对话”（用于建立长期沟通机制）。（来源：措施条目：响应协议与行动指南；促进科学、政策与社区之间的长期对话）\n\n【治理措施】\n- 在图谱中与响应/恢复阶段相关且可支撑心理援助组织的治理性措施包括：\n  - 组织化的响应协议与行动指南，可用于在社区层面组织各类救援与支持行动（尽管条目未专指心理援助）。（来源：响应协议与行动指南）\n  - 建立并保持科学、政策与社区之间的长期对话机制，为持续的心理支持与康复提供制度化沟通渠道。（来源：促进科学、政策与社区之间的长期对话）\n- 图谱中的技术与演示性案例可为实施决策支持和信息管理提供支撑，例如“构建社区地震应急知识图谱”（成都市某社区案例）和在典型地震案例中验证决策支持系统（汶川、芦山、九寨沟等案例）——这些可用于集中受援信息、指引资源调配与协同，但案例中并未具体展示心理援助流程或干预方法。（来源：成都市某社区：构建社区地震应急知识图谱；汶川地震/芦山地震/九寨沟地震：验证决策支持系统）\n\n【社区行动】\n- 在检索结果中未发现明确标注为针对“幸存者”或“遇难者家属”的社区行动记录；Step 3 与 Step 4 查询未返回相关CommunityAction条目，说明图谱内缺乏具体社区层面心理援助或危机干预的行动实例记录。（来源：Cypher查询结果 Step 3 与 Step 4）\n- 现有社区案例主要展示了应急知识图谱构建与决策支持、以及组织应急疏散等响应性行动；这些可以为后续在信息汇总、人员统计与资源调配上提供基础，但图谱中没有直接证据显示这些行动包含具体的心理干预流程或效果评估。（来源：成都市某社区：构建社区地震应急知识图谱；泸定地震：组织应急疏散）\n\n【执行步骤】\n注意：以下为基于图谱中已检索到的“响应协议/长期对话/知识图谱与决策支持”三类条目所能推导的高层次可参照步骤。图谱中未提供关于具体心理干预技术、人员配置或操作细则的证据，因此无法在图谱证据基础上给出更细化的干预流程或疗法建议（证据不足，见下文说明）。（来源：响应协议与行动指南；促进科学、政策与社区之间的长期对话；成都市某社区：构建社区地震应急知识图谱；Cypher查询结果 Step 2/3/4）\n1. 按已制定的“响应协议与行动指南”将心理援助纳入社区整体响应架构：在响应指挥/社区工作组中明确心理援助的组织隶属、联络渠道与资源调配职责（参照：响应协议与行动指南）。（来源：响应协议与行动指南）\n2. 利用已有或待构建的社区地震应急知识图谱与决策支持平台，建立受灾人员信息登记与需求上报通道，为心理援助队伍提供信息支撑与优先级判断依据（参照：成都市某社区：构建社区地震应急知识图谱；汶川/芦山/九寨沟案例：验证决策支持系统）。（来源：成都市某社区：构建社区地震应急知识图谱；汶川地震等：验证决策支持系统）\n3. 将心理援助纳入长期对话机制：通过“促进科学、政策与社区之间的长期对话”机制，协调医疗、社会服务、志愿组织与社区代表，制定并持续优化震后心理支持的制度安排（参照：促进科学、政策与社区之间的长期对话）。（来源：促进科学、政策与社区之间的长期对话）\n4. 在社区应急行动（如疏散、救援）中保留信息通道与转介机制，确保需要心理支持的幸存者/遇难者家属能够被识别并转到相应服务；有关具体的识别、分流、干预和随访流程，图谱中没有检索到可供复制的操作性实例，需要补充外部专业指南或政策文件作为依据（图谱证据不足，需外部资料补充）。（来源：泸定地震：组织应急疏散；Cypher查询结果 Step 3/4）\n\n证据局限与后续建议（基于检索结果的透明说明）\n- 本次知识图谱检索未返回与心理援助/危机干预直接对应的政策条款、具体社区行动或操作性流程（见 Step 2、3、4 的查询结果），因此无法在仅依赖该图谱证据的前提下给出详细的干预技术、岗位配置、培训内容或效果评估方法。（来源：Cypher查询结果 Step 2/3/4）\n- 建议补充来源：查阅相关国家/地方的应急心理卫生政策、专业心理急救操作规程、以及已经记录的社区心理援助案例，以获得可操作的干预步骤、岗位职责与质量监测指标（该建议超出当前图谱证据范围，需外部资料支持）。\n\n如果您希望，我可以：\n- 基于图谱继续检索更多关键词或扩大检索范围（例如查找“热线”“心理急救”“心理干预流程”等），或\n- 在获得外部政策/操作指南后，将具体的心理干预步骤、人员配置与培训内容与图谱中的响应机制对接并形成可执行方案。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '心理援助' OR m.description CONTAINS '心理援助' OR m.name CONTAINS '危机干预' OR m.description CONTAINS '危机干预' OR m.name CONTAINS '心理急救' OR m.description CONTAINS '心理急救' OR m.name CONTAINS '热线与远程辅导' OR m.description CONTAINS '热线与远程辅导') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_response_protocols_01",
+          "measure_name": "响应协议与行动指南",
+          "measure_desc": "包含社区响应协议，用于在地震及其次生灾害发生时组织响应行动。",
+          "priority": null,
+          "phase": "响应",
+          "category": "搜救与医疗响应"
+        },
+        {
+          "measure_id": "measure_foster_long_term_dialogue_01",
+          "measure_name": "促进科学、政策与社区之间的长期对话",
+          "measure_desc": "强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。",
+          "priority": null,
+          "phase": "响应",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "响应",
+          "category": "信息与通讯"
+        }
+      ],
+      "execution_time_ms": 12.1
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\", \"measure_self_and_mutual_rescue_01\", \"measure_coordination_with_external_rescue_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\", \"measure_recovery_planning_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 1.0
+    },
+    {
+      "step_name": "Population-specific: actions for '幸存者'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '幸存者'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 7.3
+    },
+    {
+      "step_name": "Population-specific: actions for '遇难者家属'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '遇难者家属'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 11.9
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 5,
+      "sample_results": [
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "成都市某社区",
+          "date": null,
+          "demonstrated_actions": [
+            "构建社区地震应急知识图谱"
+          ]
+        },
+        {
+          "case_name": "汶川地震",
+          "magnitude": null,
+          "location": "汶川",
+          "date": null,
+          "demonstrated_actions": [
+            "在典型地震案例中验证决策支持系统"
+          ]
+        },
+        {
+          "case_name": "芦山地震",
+          "magnitude": null,
+          "location": "芦山",
+          "date": null,
+          "demonstrated_actions": [
+            "在典型地震案例中验证决策支持系统"
+          ]
+        }
+      ],
+      "execution_time_ms": 2.4
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '心理援助' OR m.description CONTAINS '心理援助' OR m.name CONTAINS '危机干预' OR m.description CONTAINS '危机干预' OR m.name CONTAINS '心理急救' OR m.description CONTAINS '心理急救' OR m.name CONTAINS '热线与远程辅导' OR m.description CONTAINS '热线与远程辅导') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (12.1ms)\n  Sample 1: {\"measure_id\": \"measure_response_protocols_01\", \"measure_name\": \"响应协议与行动指南\", \"measure_desc\": \"包含社区响应协议，用于在地震及其次生灾害发生时组织响应行动。\", \"priority\": null, \"phase\": \"响应\", \"category\": \"搜救与医疗响应\"}\n  Sample 2: {\"measure_id\": \"measure_foster_long_term_dialogue_01\", \"measure_name\": \"促进科学、政策与社区之间的长期对话\", \"measure_desc\": \"强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。\", \"priority\": null, \"phase\": \"响应\", \"category\":\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\", \"measure_self_and_mutual_rescue_01\", \"measure_coordination_with_external_rescue_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\", \"measure_recovery_planning_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 0 records (1.0ms)\n\n──────────────────────────────────────────────────\nStep 3: Population-specific: actions for '幸存者'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '幸存者'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (7.3ms)\n\n──────────────────────────────────────────────────\nStep 4: Population-specific: actions for '遇难者家属'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '遇难者家属'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (11.9ms)\n\n──────────────────────────────────────────────────\nStep 5: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_evacuation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 5 records (2.4ms)\n  Sample 1: {\"case_name\": null, \"magnitude\": null, \"location\": \"成都市某社区\", \"date\": null, \"demonstrated_actions\": [\"构建社区地震应急知识图谱\"]}\n  Sample 2: {\"case_name\": \"汶川地震\", \"magnitude\": null, \"location\": \"汶川\", \"date\": null, \"demonstrated_actions\": [\"在典型地震案例中验证决策支持系统\"]}",
+  "evidence": [
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "成都市某社区",
+      "actions": [
+        "构建社区地震应急知识图谱"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "汶川地震",
+      "magnitude": null,
+      "location": "汶川",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "芦山地震",
+      "magnitude": null,
+      "location": "芦山",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "九寨沟地震",
+      "magnitude": null,
+      "location": "九寨沟",
+      "actions": [
+        "在典型地震案例中验证决策支持系统"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "泸定地震",
+      "magnitude": "M6.8",
+      "location": "泸定",
+      "actions": [
+        "组织应急疏散"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "社区",
+      "心理援助",
+      "危机干预",
+      "心理急救",
+      "热线与远程辅导",
+      "心理评估与筛查",
+      "专业人员与志愿者",
+      "转诊机制",
+      "心理康复小组"
+    ],
+    "building_types": [],
+    "population_groups": [
+      "幸存者",
+      "遇难者家属",
+      "儿童与青少年",
+      "老年人",
+      "残障人士",
+      "救援人员/一线工作人员"
+    ],
+    "cypher_hints": "查找社区节点到干预节点路径，例如 (Community)-[:PROVIDES]->(Intervention {type:'psych_support'|'crisis_intervention'})-[:DELIVERED_BY]->(Provider {role:'mental_health_professional'|'volunteer'}) 并连接 (Intervention)-[:TARGETS]->(PopulationGroup)，同时包含属性 phase:'response'|'recovery'、screening/referral 和 training/resources 需求"
+  },
+  "confidence": 0.45,
+  "mode": "graph_only",
+  "latency_seconds": 41.94
+}

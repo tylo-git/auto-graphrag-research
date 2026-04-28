@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_022ba12187b5",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Economic Loss from Earthquake in Nepal and Strategies for Recovery and Resilience Building",
+    "date": "2018-01-01",
+    "authority": "G. Joshi, N. Joshi",
+    "url": "10.1007/978-3-319-68044-6_13",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "",
+    "doi": "10.1007/978-3-319-68044-6_13"
+  },
+  "content": {
+    "full_text": "",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

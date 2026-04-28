@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_8425ea5cf0ad",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "From Documents to Knowledge Graphs: Information Extraction for Disaster Domain",
+    "date": "2021-07-01",
+    "authority": "Noy, N., Gao, L., Jain, A., Narayanan, A., et al.",
+    "url": "10.3233/SW-210428",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Semantic Web Journal",
+    "doi": "10.3233/SW-210428"
+  },
+  "content": {
+    "full_text": "We present a pipeline for automated construction of domain knowledge graphs from disaster management documents. The pipeline integrates named entity recognition, relation extraction, and ontology alignment to transform heterogeneous document collections into structured knowledge representations. Evaluation on FEMA disaster management documents achieves 0.82 F1 for entity extraction and 0.74 F1 for relation extraction.",
+    "scope": "knowledge graph construction, information extraction, disaster domain, ontology",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

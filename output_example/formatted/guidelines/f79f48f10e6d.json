@@ -1,0 +1,31 @@
+{
+  "formatted_id": "f79f48f10e6d",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\guidelines\\f79f48f10e6d.json",
+  "source_type": "guideline",
+  "ontology_layer": "Measure/Action",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "防震减灾示范社区创建标准",
+    "date": "2026-03-20",
+    "authority": "中国地震局",
+    "url": "https://www.cea.gov.cn/cea/xwzx/gzdt/2020/example.html",
+    "jurisdiction": "",
+    "doc_type": "guideline"
+  },
+  "content": {
+    "full_text": "全国防震减灾示范社区创建标准\n（中国地震局 2020年修订）\n\n一、创建目标\n提升社区防震减灾工作水平，打造一批防震减灾工作规范、居民防震减灾意识强、应急能力突出的示范社区。\n\n二、创建标准\n（一）组织保障（20分）\n1. 成立防震减灾工作领导小组，有明确分工；（5分）\n2. 制定完善的社区地震应急预案，每年修订；（5分）\n3. 建立不少于20人的社区志愿救援队；（5分）\n4. 配备专兼职防震减灾信息员1-2名。（5分）\n\n（二）宣传教育（20分）\n1. 每年开展防震减灾宣传活动不少于4次；（8分）\n2. 设置防震减灾宣传专栏，定期更新；（4分）\n3. 发放防震减灾宣传材料，覆盖辖区居民；（4分）\n4. 利用新媒体开展宣传，微信群等覆盖率达80%以上。（4分）\n\n（三）应急演练（20分）\n1. 每年开展地震应急疏散演练不少于1次；（10分）\n2. 演练参与率达辖区居民60%以上；（5分）\n3. 演练后有总结评估报告。（5分）\n\n（四）应急准备（20分）\n1. 配备基本应急物资，建立台账管理；（8分）\n2. 设置应急避难场所，有明显标识；（7分）\n3. 疏散路线图张贴显眼处。（5分）\n\n（五）特殊群体保障（10分）\n建立特殊群体台账，明确帮扶措施和责任人。（10分）\n\n（六）风险管理（10分）\n1. 建立社区地震风险档案；（5分）\n2. 定期开展建筑隐患排查，及时上报危险情况。（5分）\n\n三、申报与评审\n总分达到80分以上可申报全国防震减灾示范社区，由省级地震部门组织评审，中国地震局最终审定命名。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

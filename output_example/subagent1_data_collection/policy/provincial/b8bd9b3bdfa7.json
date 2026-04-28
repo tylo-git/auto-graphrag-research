@@ -1,0 +1,22 @@
+{
+  "doc_title": "甘肃省防震减灾条例",
+  "doc_type": "regulation",
+  "jurisdiction": "Gansu Province",
+  "effective_date": "2010-12-01",
+  "issuing_authority": "甘肃省人民代表大会常务委员会",
+  "doc_url": "https://www.gansu.gov.cn/gsszf/c100059/201012/733424.shtml",
+  "full_text": "甘肃省防震减灾条例\n（2010年9月29日甘肃省第十一届人民代表大会常务委员会第十七次会议通过）\n\n第一章 总则\n第一条 为了防御和减轻地震灾害，保护人民生命和财产安全，根据《中华人民共和国防震减灾法》等法律、法规，结合甘肃实际，制定本条例。\n\n第三条 防震减灾工作坚持预防为主、防御与救助相结合的方针，遵循政府主导、社会参与、群测群防的原则。\n\n第十条 乡镇（街道）、村（居）委员会应当做好本辖区防震减灾工作：\n(一) 开展防震减灾知识宣传教育；\n(二) 制定社区地震应急预案；\n(三) 组织居民开展地震应急演练；\n(四) 建立社区应急志愿者队伍；\n(五) 配置必要的应急救灾物资。\n\n第二十五条 县级以上人民政府应当统筹规划地震应急避难场所，优先选择公园、广场、操场等开敞地带，配备应急物资和设施，并向公众公告。\n\n第三十条 地震发生后，社区、村委会应立即组织居民疏散至应急避难场所，积极开展自救互救，做好伤亡人员救助工作，并及时上报灾情信息。",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "doc_id": "b8bd9b3bdfa7",
+  "collected_at": "2026-03-20",
+  "source_type": "policy"
+}

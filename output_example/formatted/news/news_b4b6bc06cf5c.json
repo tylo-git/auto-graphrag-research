@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_b4b6bc06cf5c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "九寨沟地震七年：灾区社区韧性建设成效显著",
+    "date": "2024-08-08",
+    "authority": "四川省政府网",
+    "url": "https://www.sc.gov.cn/10462/10464/10465/2024/08/example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2017年九寨沟地震"
+  },
+  "content": {
+    "full_text": "2017年8月8日九寨沟7.0级地震过去七年，灾区社区已完成全面恢复重建，社区韧性建设成效显著。记者在九寨沟县走访发现，灾区社区发生了脱胎换骨的变化。\n\n九寨沟县旅游型社区防灾减灾建设成为全国示范：景区管委会与社区居委会建立了联合应急响应机制，配合旅游旺季特点制定游客与居民协同应急预案，多语言应急广播系统全覆盖，社区志愿者经培训后同时具备旅游救援和社区救援双重能力。\n\n九寨沟县政府负责人介绍，震后七年，全县建成防震减灾示范社区12个，社区应急预案覆盖率达100%，建立应急避难场所35处，志愿救援队员总数超过500人。\n\n专家表示，九寨沟的经验表明，将旅游开发与防灾减灾能力建设有机结合，是旅游型社区减轻地震灾害风险的有效路径。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

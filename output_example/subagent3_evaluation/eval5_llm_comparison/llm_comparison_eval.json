@@ -1,0 +1,126 @@
+{
+  "evaluation": "E.5 Multi-Configuration Comparison",
+  "timestamp": "2026-03-21",
+  "llm_used": "gpt-5-mini (same for all configurations)",
+  "total_questions": 20,
+  "configurations": {
+    "C2_vector_rag": "Vector RAG only (FAISS retrieval)",
+    "C3_graph_rag": "Graph only (P-M-A KG traversal)",
+    "C4_hybrid": "Hybrid Graph RAG (proposed — graph + vector + P-M-A)"
+  },
+  "config_averages": {
+    "C1_pure_llm": {},
+    "C2_vector_rag": {
+      "pma_coverage_score": 1.0,
+      "structure_completeness_score": 1.0,
+      "answer_length": 2151.2,
+      "section_count": 8.35,
+      "source_count": 5.0,
+      "step_count": 9.7,
+      "confidence": 0.55,
+      "latency_sec": 24.8955,
+      "graph_path_count": 0.0,
+      "vector_result_count": 5.0
+    },
+    "C3_graph_rag": {
+      "pma_coverage_score": 0.85,
+      "structure_completeness_score": 0.85,
+      "answer_length": 1578.6,
+      "section_count": 5.35,
+      "source_count": 3.75,
+      "step_count": 6.45,
+      "confidence": 0.6725,
+      "latency_sec": 20.0145,
+      "graph_path_count": 5.25,
+      "vector_result_count": 0.0
+    },
+    "C4_hybrid": {
+      "pma_coverage_score": 1.0,
+      "structure_completeness_score": 1.0,
+      "answer_length": 2451.15,
+      "section_count": 9.35,
+      "source_count": 7.7,
+      "step_count": 9.3,
+      "confidence": 0.85,
+      "latency_sec": 28.786,
+      "graph_path_count": 5.25,
+      "vector_result_count": 5.0
+    }
+  },
+  "phase_analysis": {
+    "prevention": {
+      "C4_hybrid": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 25.2
+      },
+      "C3_graph_rag": {
+        "avg_pma_score": 0.8,
+        "n": 5,
+        "avg_latency": 16.6
+      },
+      "C2_vector_rag": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 23.5
+      }
+    },
+    "preparedness": {
+      "C4_hybrid": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 29.8
+      },
+      "C3_graph_rag": {
+        "avg_pma_score": 0.8,
+        "n": 5,
+        "avg_latency": 23.0
+      },
+      "C2_vector_rag": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 25.8
+      }
+    },
+    "response": {
+      "C4_hybrid": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 27.3
+      },
+      "C3_graph_rag": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 23.0
+      },
+      "C2_vector_rag": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 27.3
+      }
+    },
+    "recovery": {
+      "C4_hybrid": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 32.8
+      },
+      "C3_graph_rag": {
+        "avg_pma_score": 0.8,
+        "n": 5,
+        "avg_latency": 17.5
+      },
+      "C2_vector_rag": {
+        "avg_pma_score": 1.0,
+        "n": 5,
+        "avg_latency": 23.0
+      }
+    }
+  },
+  "improvements": {
+    "hybrid_vs_vector_pma": 0.0,
+    "hybrid_vs_graph_pma": 17.65,
+    "hybrid_vs_vector_confidence": 54.55,
+    "hybrid_vs_vector_sources": 54.0
+  }
+}

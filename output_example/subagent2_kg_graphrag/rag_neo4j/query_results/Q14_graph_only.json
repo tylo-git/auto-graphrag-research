@@ -1,0 +1,445 @@
+{
+  "question": "社区如何针对老旧住宅进行防震加固？",
+  "answer": "【政策依据】\n- 国家要求对存在严重抗震安全隐患的建设工程实施加固或改建，地方政府应组织排查并公布结果，优先推进学校、医院、农村住房等的抗震加固（建设工程抗震管理条例 第十四条；第十五条）。\n  （来源：建设工程抗震管理条例 第十四条；第十五条）\n\n【治理措施】\n- 对被认定为“存在严重抗震安全隐患”的建筑，采取抗震加固或改建等安全处置措施（对存在严重抗震安全隐患的建设工程实施抗震加固或改建）。\n  （来源：对存在严重抗震安全隐患的建设工程实施抗震加固或改建）\n- 对具备改造条件的农村危旧房实施“原地抗震加固”，可采用加设构造柱、圈梁、抗震墙等技术手段；对抗震性能严重不足的老旧土坯房则开展改造升级或重建以提高抗震设防标准（农村危旧房原地抗震加固；农村老旧土坯房改造升级；农村房屋抗震重建与提高抗震能力）。\n  （来源：农村危旧房原地抗震加固；农村老旧土坯房改造升级；农村房屋抗震重建与提高抗震能力）\n\n【社区行动】\n- 组织排查与台账建立：由村委会、居委会负责开展房屋排查、形成上报材料，并建立改造台账（排查上报、协调入户施工并建立改造台账；农村危旧房原地抗震加固）。\n  （来源：排查上报、协调入户施工并建立改造台账；农村危旧房原地抗震加固）\n- 协调施工与监督：社区（村委、居委）负责协调入户施工、监督施工进度，县级政府负责组织治理工作（实施原地抗震加固；对存在严重抗震隐患的建设工程实施加固或改建）。\n  （来源：实施原地抗震加固；对存在严重抗震隐患的建设工程实施加固或改建）\n- 争取资金支持：在有中央财政补贴政策的情形下，申请中央财政补贴，特别是针对西部等困难地区的改造支持（落实中央财政补贴支持；农村危旧房原地抗震加固）。\n  （来源：落实中央财政补贴支持；农村危旧房原地抗震加固）\n\n【执行步骤】\n- 第一步：开展建筑安全排查，重点检查建造年代较早（如1981年前）的砖混结构、改扩建后结构可能削弱的建筑、有明显损坏迹象的老旧住宅，并形成上报材料（建筑安全排查；排查上报、协调入户施工并建立改造台账）。\n  （来源：建筑安全排查；排查上报、协调入户施工并建立改造台账）\n- 第二步：依据排查结果判定改造条件，分类处置——对具备原地加固条件的，纳入“原地抗震加固”方案；对存在严重隐患且不宜加固的，按法规实施改建或拆除重建（排查确定具备改造条件的危旧房屋；实施原地抗震加固；对存在严重抗震安全隐患的建设工程实施抗震加固或改建）。\n  （来源：排查确定具备改造条件的危旧房屋；实施原地抗震加固；对存在严重抗震安全隐患的建设工程实施抗震加固或改建）\n- 第三步：制定并实施具体加固技术措施（如加设构造柱、圈梁、抗震墙等），由有资质的施工单位按规范施工，社区负责协调与监督（采用加设构造柱、圈梁、抗震墙等技术手段实施加固施工；协调入户施工并监督施工进度）。\n  （来源：采用加设构造柱、圈梁、抗震墙等技术手段实施加固施工；协调入户施工并监督施工进度）\n- 第四步：建立并维护改造台账，跟踪补助资金落实与施工质量验收，向公众公布排查与治理结果，接受社会监督（建立并维护改造台账；县级以上地方人民政府应当组织对存在严重抗震安全隐患的建设工程进行排查和治理，公布排查结果）。\n  （来源：建立并维护改造台账；建设工程抗震管理条例 第十五条）\n- 第五步：针对资金困难的家庭，优先申请中央财政补贴或地方专项资金支持，确保低收入群体能得到改造支持（中央财政对西部困难地区给予补贴支持；落实中央财政补贴支持）。\n  （来源：落实中央财政补贴支持；农村危旧房原地抗震加固）\n\n证据限制说明\n- 检索证据中列出了可采取的技术手段（如加设构造柱、圈梁、抗震墙）和组织流程（排查—上报—施工—台账），以及政策层面的责任与补贴支持（建设工程抗震管理条例；中央财政补贴），但没有提供具体的工程设计参数、施工规范条文或具体案例样板。关于具体加固方案的技术细节、施工图纸与质量验收规范等，图谱中证据不足，需由具备资质的结构工程师依据现行抗震设计与加固规范进一步制定（证据不足，请求专业设计）。\n  （来源：农村危旧房原地抗震加固；建设工程抗震管理条例 第十四条、第十五条；证据库无具体工程规范或案例）",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧住宅' OR m.description CONTAINS '老旧住宅' OR m.name CONTAINS '结构鉴定' OR m.description CONTAINS '结构鉴定' OR m.name CONTAINS '抗震加固' OR m.description CONTAINS '抗震加固' OR m.name CONTAINS '加固方案' OR m.description CONTAINS '加固方案' OR m.name CONTAINS '资金筹措' OR m.description CONTAINS '资金筹措') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 7,
+      "sample_results": [
+        {
+          "measure_id": "measure_retrofit_rural_houses_01",
+          "measure_name": "高原地区农村房屋抗震加固",
+          "measure_desc": "加强高原地区农村房屋的抗震加固工作，以降低冬季地震造成的倒塌风险并减少人员伤亡。",
+          "priority": "high",
+          "phase": "预防",
+          "category": "建筑抗震设防"
+        },
+        {
+          "measure_id": "measure_rural_retrofit_in_place_01",
+          "measure_name": "农村危旧房原地抗震加固",
+          "measure_desc": "对具备改造条件的危旧房屋实施原地抗震加固，采用加设构造柱、圈梁、抗震墙等技术手段。",
+          "priority": "high",
+          "phase": "预防",
+          "category": "建筑抗震设防"
+        },
+        {
+          "measure_id": "measure_seismic_performance_assessment_01",
+          "measure_name": "抗震性能评估方法",
+          "measure_desc": "建立针对1980年代以前老旧住宅的系统化抗震性能评估方法，通过实地评估典型小区识别结构与耐震薄弱环节。",
+          "priority": "high",
+          "phase": "预防",
+          "category": "风险评估与监测"
+        }
+      ],
+      "execution_time_ms": 11.0
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 4,
+      "sample_results": [
+        {
+          "measure_id": "measure_retrofit_and_reconstruction_01",
+          "measure_name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建",
+          "action_id": "action_retrofit_or_reconstruct_hazardous_buildings_01",
+          "action_name": "对存在严重抗震隐患的建设工程实施加固或改建",
+          "action_desc": "对被认定存在严重抗震安全隐患的建筑实施抗震加固、改建等安全处置措施。",
+          "difficulty": "difficult",
+          "steps": [],
+          "performers": [
+            "县级以上地方人民政府"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_rural_retrofit_in_place_01",
+          "measure_name": "农村危旧房原地抗震加固",
+          "action_id": "action_retrofit_implementation_01",
+          "action_name": "实施原地抗震加固",
+          "action_desc": "对具备改造条件的危旧房屋在原地实施加固，采用加设构造柱、圈梁、抗震墙等技术手段进行施工加固。",
+          "difficulty": "difficult",
+          "steps": [
+            "排查确定具备改造条件的危旧房屋。",
+            "采用加设构造柱、圈梁、抗震墙等技术手段实施加固施工。"
+          ],
+          "performers": [
+            "村委会",
+            "县级政府"
+          ],
+          "resources": [
+            "中央财政补贴"
+          ]
+        },
+        {
+          "measure_id": "measure_rural_retrofit_in_place_01",
+          "measure_name": "农村危旧房原地抗震加固",
+          "action_id": "action_survey_reporting_and_ledger_01",
+          "action_name": "排查上报、协调入户施工并建立改造台账",
+          "action_desc": "居委会和村委会负责对危旧房进行排查并上报，协调入户施工，建立改造台账等工作。",
+          "difficulty": "moderate",
+          "steps": [
+            "开展房屋排查并形成上报材料。",
+            "协调入户施工并监督施工进度。",
+            "建立并维护改造台账。"
+          ],
+          "performers": [
+            "村委会",
+            "居委会"
+          ],
+          "resources": []
+        }
+      ],
+      "execution_time_ms": 29.1
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_retrofit_and_reconstruction_01",
+          "measure_name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建",
+          "clause_id": "policy_clause_di14_01",
+          "clause_text": "国家对存在严重抗震安全隐患的建设工程实施抗震加固、改建等安全处置措施。",
+          "clause_number": "第十四条",
+          "doc_id": "policy_doc_jianshe_gongcheng_kangzhen_01",
+          "doc_title": "建设工程抗震管理条例",
+          "doc_type": "regulation"
+        },
+        {
+          "measure_id": "measure_retrofit_and_reconstruction_01",
+          "measure_name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建",
+          "clause_id": "policy_clause_di15_01",
+          "clause_text": "县级以上地方人民政府应当组织对存在严重抗震安全隐患的建设工程进行排查和治理，公布排查结果，优先推进学校、医院、农村住房等建设工程的抗震加固工作，防止发生重大地震灾害。",
+          "clause_number": "第十五条",
+          "doc_id": "policy_doc_jianshe_gongcheng_kangzhen_01",
+          "doc_title": "建设工程抗震管理条例",
+          "doc_type": "regulation"
+        }
+      ],
+      "execution_time_ms": 67.9
+    },
+    {
+      "step_name": "Building-specific: measures for '老旧住宅'",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '老旧住宅'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5",
+      "result_count": 5,
+      "sample_results": [
+        {
+          "building": "老旧住宅",
+          "measure_name": "农村老旧土坯房改造升级",
+          "measure_desc": "针对农村大量土坯房抗震性能不足，开展改造升级与加固以降低倒塌风险",
+          "actions": [
+            "老旧土坯房改造与加固实施"
+          ]
+        },
+        {
+          "building": "老旧住宅",
+          "measure_name": "高原地区农村房屋抗震加固",
+          "measure_desc": "加强高原地区农村房屋的抗震加固工作，以降低冬季地震造成的倒塌风险并减少人员伤亡。",
+          "actions": []
+        },
+        {
+          "building": "老旧住宅",
+          "measure_name": "提升农村社区房屋抗震能力",
+          "measure_desc": "通过重建与加固提升农房抗震设防标准，减少人员伤亡（文本指出重建后新建房屋达到抗震设防要求）",
+          "actions": []
+        }
+      ],
+      "execution_time_ms": 20.0
+    },
+    {
+      "step_name": "Population-specific: actions for '社区居民'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 1.0
+    },
+    {
+      "step_name": "Population-specific: actions for '老年人'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '老年人'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 5,
+      "sample_results": [
+        {
+          "population": "老年人",
+          "action_name": "冬季安置保暖措施实施",
+          "action_desc": "针对高原严寒，开展发放棉被、搭建保暖帐篷、提供热食并优先将孕妇、老年人等特殊群体安置到更保暖的过渡安置房。",
+          "performers": [
+            "村委会",
+            "社区居民委员会"
+          ]
+        },
+        {
+          "population": "老年人",
+          "action_name": "建立并制度化特殊群体保障机制",
+          "action_desc": "制定并实施针对老年人、残障人员等特殊群体的专项保障措施和制度，以弥补当前不足（文本指出保障不足，需制度化）。",
+          "performers": [
+            "社区居民委员会"
+          ]
+        },
+        {
+          "population": "老年人",
+          "action_name": "震后心理援助与特殊群体保护行动",
+          "action_desc": "提供心理援助并对老年人、残障人员等特殊群体给予特别关注与保护（基于文本教训）",
+          "performers": [
+            "村（居）委员会"
+          ]
+        }
+      ],
+      "execution_time_ms": 1.2
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 11.3
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧住宅' OR m.description CONTAINS '老旧住宅' OR m.name CONTAINS '结构鉴定' OR m.description CONTAINS '结构鉴定' OR m.name CONTAINS '抗震加固' OR m.description CONTAINS '抗震加固' OR m.name CONTAINS '加固方案' OR m.description CONTAINS '加固方案' OR m.name CONTAINS '资金筹措' OR m.description CONTAINS '资金筹措') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 7 records (11.0ms)\n  Sample 1: {\"measure_id\": \"measure_retrofit_rural_houses_01\", \"measure_name\": \"高原地区农村房屋抗震加固\", \"measure_desc\": \"加强高原地区农村房屋的抗震加固工作，以降低冬季地震造成的倒塌风险并减少人员伤亡。\", \"priority\": \"high\", \"phase\": \"预防\", \"category\": \"建筑抗震设防\"}\n  Sample 2: {\"measure_id\": \"measure_rural_retrofit_in_place_01\", \"measure_name\": \"农村危旧房原地抗震加固\", \"measure_desc\": \"对具备改造条件的危旧房屋实施原地抗震加固，采用加设构造柱、圈梁、抗震墙等技术手段。\", \"priority\": \"high\", \"phase\": \"预防\", \"category\": \"建筑抗震设防\"\n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 4 records (29.1ms)\n  Sample 1: {\"measure_id\": \"measure_retrofit_and_reconstruction_01\", \"measure_name\": \"对存在严重抗震安全隐患的建设工程实施抗震加固或改建\", \"action_id\": \"action_retrofit_or_reconstruct_hazardous_buildings_01\", \"action_name\": \"对存在严重抗震隐患的建设\n  Sample 2: {\"measure_id\": \"measure_rural_retrofit_in_place_01\", \"measure_name\": \"农村危旧房原地抗震加固\", \"action_id\": \"action_retrofit_implementation_01\", \"action_name\": \"实施原地抗震加固\", \"action_desc\": \"对具备改造条件的危旧房屋在原地实施加固，采用加\n\n──────────────────────────────────────────────────\nStep 3: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 2 records (67.9ms)\n  Sample 1: {\"measure_id\": \"measure_retrofit_and_reconstruction_01\", \"measure_name\": \"对存在严重抗震安全隐患的建设工程实施抗震加固或改建\", \"clause_id\": \"policy_clause_di14_01\", \"clause_text\": \"国家对存在严重抗震安全隐患的建设工程实施抗震加固、改建等安全处置措施。\", \"claus\n  Sample 2: {\"measure_id\": \"measure_retrofit_and_reconstruction_01\", \"measure_name\": \"对存在严重抗震安全隐患的建设工程实施抗震加固或改建\", \"clause_id\": \"policy_clause_di15_01\", \"clause_text\": \"县级以上地方人民政府应当组织对存在严重抗震安全隐患的建设工程进行排查和治理，公布排查结果\n\n──────────────────────────────────────────────────\nStep 4: Building-specific: measures for '老旧住宅'\nCypher: MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '老旧住宅'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5\nResults: 5 records (20.0ms)\n  Sample 1: {\"building\": \"老旧住宅\", \"measure_name\": \"农村老旧土坯房改造升级\", \"measure_desc\": \"针对农村大量土坯房抗震性能不足，开展改造升级与加固以降低倒塌风险\", \"actions\": [\"老旧土坯房改造与加固实施\"]}\n  Sample 2: {\"building\": \"老旧住宅\", \"measure_name\": \"高原地区农村房屋抗震加固\", \"measure_desc\": \"加强高原地区农村房屋的抗震加固工作，以降低冬季地震造成的倒塌风险并减少人员伤亡。\", \"actions\": []}\n\n──────────────────────────────────────────────────\nStep 5: Population-specific: actions for '社区居民'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (1.0ms)\n\n──────────────────────────────────────────────────\nStep 6: Population-specific: actions for '老年人'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '老年人'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 5 records (1.2ms)\n  Sample 1: {\"population\": \"老年人\", \"action_name\": \"冬季安置保暖措施实施\", \"action_desc\": \"针对高原严寒，开展发放棉被、搭建保暖帐篷、提供热食并优先将孕妇、老年人等特殊群体安置到更保暖的过渡安置房。\", \"performers\": [\"村委会\", \"社区居民委员会\"]}\n  Sample 2: {\"population\": \"老年人\", \"action_name\": \"建立并制度化特殊群体保障机制\", \"action_desc\": \"制定并实施针对老年人、残障人员等特殊群体的专项保障措施和制度，以弥补当前不足（文本指出保障不足，需制度化）。\", \"performers\": [\"社区居民委员会\"]}\n\n──────────────────────────────────────────────────\nStep 7: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_rural_houses_01\", \"measure_rural_retrofit_in_place_01\", \"measure_seismic_performance_assessment_01\", \"measure_retrofit_technical_system_01\", \"measure_retrofit_and_reconstruction_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (11.3ms)",
+  "evidence": [
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_retrofit_and_reconstruction_01",
+        "name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建"
+      },
+      "action": {
+        "id": "action_retrofit_or_reconstruct_hazardous_buildings_01",
+        "name": "对存在严重抗震隐患的建设工程实施加固或改建",
+        "description": "对被认定存在严重抗震安全隐患的建筑实施抗震加固、改建等安全处置措施。",
+        "difficulty": "difficult"
+      },
+      "steps": [],
+      "performers": [
+        "县级以上地方人民政府"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_rural_retrofit_in_place_01",
+        "name": "农村危旧房原地抗震加固"
+      },
+      "action": {
+        "id": "action_retrofit_implementation_01",
+        "name": "实施原地抗震加固",
+        "description": "对具备改造条件的危旧房屋在原地实施加固，采用加设构造柱、圈梁、抗震墙等技术手段进行施工加固。",
+        "difficulty": "difficult"
+      },
+      "steps": [
+        "排查确定具备改造条件的危旧房屋。",
+        "采用加设构造柱、圈梁、抗震墙等技术手段实施加固施工。"
+      ],
+      "performers": [
+        "村委会",
+        "县级政府"
+      ],
+      "resources": [
+        "中央财政补贴"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_rural_retrofit_in_place_01",
+        "name": "农村危旧房原地抗震加固"
+      },
+      "action": {
+        "id": "action_survey_reporting_and_ledger_01",
+        "name": "排查上报、协调入户施工并建立改造台账",
+        "description": "居委会和村委会负责对危旧房进行排查并上报，协调入户施工，建立改造台账等工作。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "开展房屋排查并形成上报材料。",
+        "协调入户施工并监督施工进度。",
+        "建立并维护改造台账。"
+      ],
+      "performers": [
+        "村委会",
+        "居委会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_rural_retrofit_in_place_01",
+        "name": "农村危旧房原地抗震加固"
+      },
+      "action": {
+        "id": "action_funding_subsidy_support_01",
+        "name": "落实中央财政补贴支持",
+        "description": "中央财政对西部困难地区给予补贴支持，确保农村低收入群众能够得到改造支持。",
+        "difficulty": "easy"
+      },
+      "steps": [],
+      "performers": [
+        "中央财政"
+      ],
+      "resources": [
+        "中央财政补贴"
+      ]
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_retrofit_and_reconstruction_01",
+        "name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建"
+      },
+      "clause": {
+        "id": "policy_clause_di14_01",
+        "text": "国家对存在严重抗震安全隐患的建设工程实施抗震加固、改建等安全处置措施。",
+        "number": "第十四条"
+      },
+      "document": {
+        "id": "policy_doc_jianshe_gongcheng_kangzhen_01",
+        "title": "建设工程抗震管理条例",
+        "type": "regulation"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_retrofit_and_reconstruction_01",
+        "name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建"
+      },
+      "clause": {
+        "id": "policy_clause_di15_01",
+        "text": "县级以上地方人民政府应当组织对存在严重抗震安全隐患的建设工程进行排查和治理，公布排查结果，优先推进学校、医院、农村住房等建设工程的抗震加固工作，防止发生重大地震灾害。",
+        "number": "第十五条"
+      },
+      "document": {
+        "id": "policy_doc_jianshe_gongcheng_kangzhen_01",
+        "title": "建设工程抗震管理条例",
+        "type": "regulation"
+      }
+    },
+    {
+      "type": "building_specific",
+      "building": "老旧住宅",
+      "measure": "农村老旧土坯房改造升级",
+      "description": "针对农村大量土坯房抗震性能不足，开展改造升级与加固以降低倒塌风险",
+      "actions": [
+        "老旧土坯房改造与加固实施"
+      ]
+    },
+    {
+      "type": "building_specific",
+      "building": "老旧住宅",
+      "measure": "高原地区农村房屋抗震加固",
+      "description": "加强高原地区农村房屋的抗震加固工作，以降低冬季地震造成的倒塌风险并减少人员伤亡。",
+      "actions": []
+    },
+    {
+      "type": "building_specific",
+      "building": "老旧住宅",
+      "measure": "提升农村社区房屋抗震能力",
+      "description": "通过重建与加固提升农房抗震设防标准，减少人员伤亡（文本指出重建后新建房屋达到抗震设防要求）",
+      "actions": []
+    },
+    {
+      "type": "building_specific",
+      "building": "老旧住宅",
+      "measure": "农村房屋抗震重建与提高抗震能力",
+      "description": "在灾后开展农村房屋的抗震重建，提升新建房屋抗震设防标准并改善农村建筑质量以减少伤亡。",
+      "actions": [
+        "农村房屋抗震重建实施"
+      ]
+    },
+    {
+      "type": "building_specific",
+      "building": "老旧住宅",
+      "measure": "建筑安全排查",
+      "description": "定期对辖区建筑开展抗震安全排查，重点检查建造年代较早（1981年前）的砖混结构、改扩建后结构可能削弱的建筑、有明显损坏迹象的建筑及公共设施。",
+      "actions": [
+        "定期建筑安全排查行动",
+        "定期开展建筑抗震安全排查",
+        "开展辖区建筑安全排查"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "老年人",
+      "action": "冬季安置保暖措施实施",
+      "description": "针对高原严寒，开展发放棉被、搭建保暖帐篷、提供热食并优先将孕妇、老年人等特殊群体安置到更保暖的过渡安置房。",
+      "performers": [
+        "村委会",
+        "社区居民委员会"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "老年人",
+      "action": "建立并制度化特殊群体保障机制",
+      "description": "制定并实施针对老年人、残障人员等特殊群体的专项保障措施和制度，以弥补当前不足（文本指出保障不足，需制度化）。",
+      "performers": [
+        "社区居民委员会"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "老年人",
+      "action": "震后心理援助与特殊群体保护行动",
+      "description": "提供心理援助并对老年人、残障人员等特殊群体给予特别关注与保护（基于文本教训）",
+      "performers": [
+        "村（居）委员会"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "老年人",
+      "action": "组织震后心理援助",
+      "description": "为震后受影响居民提供心理援助服务，关注长期心理康复。",
+      "performers": [
+        "社区居民委员会",
+        "村委会"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "老年人",
+      "action": "按楼栋长指示有序疏散",
+      "description": "主震结束、余震平息后，遵从楼栋长指示按预定路线有序疏散；走楼梯不乘电梯，不惊慌奔跑；协助老年人、残障人员撤离，到避难场所后等待点名。",
+      "performers": [
+        "社区居民委员会"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bidirectional",
+    "key_entities": [
+      "老旧住宅",
+      "结构鉴定",
+      "抗震加固",
+      "加固方案",
+      "资金筹措",
+      "居民参与",
+      "施工监管"
+    ],
+    "building_types": [
+      "老旧住宅"
+    ],
+    "population_groups": [
+      "社区居民",
+      "老年人"
+    ],
+    "cypher_hints": "Match (community)-[:MANAGES|INVOLVES]->(building:OldResidential)-[:NEEDS]->(measure:Reinforcement {type}) and (measure)-[:IMPLEMENTED_BY]->(action:WorkPlan) optionally link to (policy:LocalPolicy)-[:ENABLES]->(measure); return paths connecting community→policy→measure→action and community→building→action."
+  },
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "latency_seconds": 30.82
+}

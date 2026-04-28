@@ -1,0 +1,214 @@
+{
+  "answer": "【政策依据】\n- 灾后重建与社区提升措施明确要求在重点村庄配备避难场所和应急物资储备（措施：重建抗震标准提升—重点村庄配备避难场所和应急物资储备）。（来源：检索结果 Graph Path 4）\n- 在重建和恢复过程中应同步建立社区应急预案和志愿者队伍，强化社区层面的应急管理能力（措施：政府主导下的社区参与重建与对口援建机制——建立社区应急预案与志愿者队伍）。（来源：检索结果 Graph Path 5）\n- 灾后重建强调抗震专项设计、提升建设标准，体现政府与基层组织（村委会）在实施中的责任分工（措施：重建标准提升-抗震专项设计；重建抗震标准提升）。（来源：检索结果 Graph Path 3、4）\n\n【治理措施】\n基于上述政策导向，社区临时安置点设置与管理应至少包括：\n1. 明确并设置避难/安置场所，并配备应急物资储备，作为社区应急能力的重要组成部分（措施：重点村庄配备避难场所和应急物资储备）。（来源：Graph Path 4）\n2. 在社区层面形成应急预案并组织志愿者队伍参与安置点管理与运行（措施：建立社区应急预案与志愿者队伍）。（来源：Graph Path 5）\n3. 在政府指导与村（居）委会组织下实施和管理，确保责任落实与资源对接（措施：重建抗震标准提升—执行主体为政府、村委会；建立社区应急预案—执行主体为村委会）。（来源：Graph Path 4、5）\n\n【执行步骤（社区可直接执行的操作性建议）】\n1. 指定和准备安置点\n   - 在重点村/社区预先选定1–2处可作为临时安置点的场地（例如学校操场、村部大院、社区活动中心等），并在灾前予以标注与备案。（基于“配备避难场所”的要求）。（来源：Graph Path 4）\n2. 建立应急物资清单与储备\n   - 根据社区规模确定基础生活物资清单并开展储备（至少涵盖临时庇护、基本生活用品），并明确物资保管人与领取流程。（基于“应急物资储备”的要求）。（来源：Graph Path 4）\n3. 制定安置点管理预案\n   - 将安置点运行纳入社区应急预案，明确职责分工（政府/村委会牵头、志愿者队伍具体执行），建立信息登记、分配物资、临时安置安排等基本流程。（基于“建立社区应急预案与志愿者队伍”与政府/村委会责任分工）。（来源：Graph Path 5、4）\n4. 组建并培训志愿者队伍\n   - 由村（居）委会组织招募志愿者，开展岗位培训（登记、秩序维护、物资发放等），并在社区预案中明确志愿者职责。（基于“建立社区应急预案与志愿者队伍”）。（来源：Graph Path 5）\n5. 明确管理与对接渠道\n   - 明确安置点运行时与上级政府、应急部门的联络人和上报流程，确保资源与决策能迅速对接。（基于政府主导与村委会参与的治理模式）。（来源：Graph Path 4、5）\n\n【注意事项】\n- 责任主体要明确：政策导向强调政府与村（居）委会在建设与配备中的职责，社区应在这些主体框架下落实具体操作（措施：重建抗震标准提升；建立社区应急预案）。（来源：Graph Path 4、5）\n- 社区能力建设同步推进：除物资与场所外，应同步建设社区预案与志愿力量，以保障安置点可持续运行（措施：建立社区应急预案与志愿者队伍）。（来源：Graph Path 5）\n- 信息与局限性声明：检索结果中明确提出“配备避难场所和应急物资储备”和“建立社区应急预案与志愿者队伍”，以及政府/村委会的执行角色（来源：Graph Path 4、5）。但当前检索结果未提供临时安置点的详细技术规范（如选址标准、容量计算、卫生与医疗配置、安置生活设施详细清单、治安与心理援助具体做法等）以及具体的操作模板或表格。因此，社区在制定和实施具体方案时，应同时参照国家/地方关于避难场所、应急管理和灾后安置的专项规范与标准（检索结果中未包含这些具体标准）。（信息局限说明：基于当前检索证据）\n\n引用来源：\n- 重建抗震标准提升—重点村庄配备避难场所和应急物资储备（Graph Path 4）\n- 建立社区应急预案与志愿者队伍（Graph Path 5）\n- 重建标准提升-抗震专项设计（Graph Path 3）",
+  "graph_paths": [
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_recovery",
+        "name": "恢复",
+        "name_en": "Recovery",
+        "description": "Post-earthquake restoration: 损失评估, 临时安置, 重建, 心理援助",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269933",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_cultural_protection_reconstruction_01",
+        "name": "文化保护导向的重建",
+        "description": "在重建过程中注重保护藏族传统文化和建筑风格，以增强社区认同感和参与积极性。",
+        "measure_type": "政策/实践导向",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.441910",
+        "source_docs": "2010年玉树地震"
+      },
+      "action": {
+        "id": "ca_action_cultural_sensitive_reconstruction_01",
+        "name": "文化保护导向的重建行动",
+        "description": "在重建中保持藏族传统文化与建筑风格，增强社区认同感与参与度。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "长期",
+        "created_at": "2026-03-21T00:31:20.441922",
+        "source_docs": "2010年玉树地震"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_recovery",
+        "name": "恢复",
+        "name_en": "Recovery",
+        "description": "Post-earthquake restoration: 损失评估, 临时安置, 重建, 心理援助",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269933",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_cultural_protection_01",
+        "name": "文化保护性重建",
+        "description": "在重建过程中强调保护藏族传统文化和建筑风格，增强社区认同感与参与积极性。",
+        "measure_type": "重建策略",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.442056",
+        "source_docs": "2010年玉树地震"
+      },
+      "action": {
+        "id": "ca_action_cultural_protection_01",
+        "name": "文化保护性重建行动",
+        "description": "在重建过程中采取措施保护藏族传统文化与建筑风格，增强社区认同和参与。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "未说明",
+        "created_at": "2026-03-21T00:31:20.442075",
+        "source_docs": "2010年玉树地震"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_recovery",
+        "name": "恢复",
+        "name_en": "Recovery",
+        "description": "Post-earthquake restoration: 损失评估, 临时安置, 重建, 心理援助",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269933",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_reconstruction_standard_01",
+        "name": "重建标准提升-抗震专项设计",
+        "description": "灾后重建全面提升建设标准，所有重建房屋须通过抗震专项设计。",
+        "measure_type": "reconstruction_standard",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.442640",
+        "source_docs": "2022年泸定地震"
+      },
+      "action": {
+        "id": "ca_action_implement_seismic_design_reconstruction_01",
+        "name": "实施抗震专项设计与重建",
+        "description": "在灾后重建中实施抗震专项设计，提升建设标准并重建受损房屋。",
+        "difficulty_level": "difficult",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.442651",
+        "source_docs": "2022年泸定地震"
+      },
+      "steps": [],
+      "performers": [
+        "地方政府"
+      ],
+      "resources": [
+        "避难场所(None)",
+        "应急物资储备(None)"
+      ],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_recovery",
+        "name": "恢复",
+        "name_en": "Recovery",
+        "description": "Post-earthquake restoration: 损失评估, 临时安置, 重建, 心理援助",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269933",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_reconstruction_standard_upgrade_01",
+        "name": "重建抗震标准提升",
+        "description": "灾后重建提升建设标准，重建房屋须通过抗震专项设计，重点村庄配备避难场所和应急物资储备",
+        "measure_type": "reconstruction_standard",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.442819",
+        "source_docs": "2022年泸定地震"
+      },
+      "action": {
+        "id": "ca_action_reconstruction_design_01",
+        "name": "抗震专项设计与重建实施",
+        "description": "灾后重建中实施抗震专项设计，配备避难场所和应急物资储备以提升社区抵御能力",
+        "difficulty_level": "difficult",
+        "estimated_duration": "长期重建期",
+        "created_at": "2026-03-21T00:31:20.442856",
+        "source_docs": "2022年泸定地震"
+      },
+      "steps": [
+        "制定并实施抗震专项设计要求作为重建准则",
+        "在重点村庄建设或配备避难场所，并建立应急物资储备"
+      ],
+      "performers": [
+        "政府",
+        "村委会"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_recovery",
+        "name": "恢复",
+        "name_en": "Recovery",
+        "description": "Post-earthquake restoration: 损失评估, 临时安置, 重建, 心理援助",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269933",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_community_participation_reconstruction_01",
+        "name": "政府主导下的社区参与重建与对口援建机制",
+        "description": "采用政府主导、社区参与及对口援建机制加速灾后重建，提升重建标准并同步社区软件建设（包括志愿者队伍与应急预案）",
+        "measure_type": "reconstruction",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.443047",
+        "source_docs": "2008年汶川地震"
+      },
+      "action": {
+        "id": "ca_community_action_establish_emergency_plans_and_volunteers_01",
+        "name": "建立社区应急预案与志愿者队伍",
+        "description": "在重建过程中同步建立社区软件，包括应急预案和志愿者队伍，以提升社区应急和恢复能力（文本明确提及）",
+        "difficulty_level": "moderate",
+        "estimated_duration": "长期（纳入重建与常态化管理）",
+        "created_at": "2026-03-21T00:31:20.443063",
+        "source_docs": "2008年汶川地震"
+      },
+      "steps": [],
+      "performers": [
+        "村委会"
+      ],
+      "resources": [
+        "救援物资/生活物资(None)"
+      ],
+      "hops": 2
+    }
+  ],
+  "text_contexts": [],
+  "sources": [
+    "2010年玉树地震",
+    "2022年泸定地震",
+    "2008年汶川地震"
+  ],
+  "confidence": 0.8,
+  "mode": "graph_only",
+  "classification": {
+    "phases": [
+      "phase_recovery"
+    ],
+    "categories": [
+      "cat_recovery"
+    ],
+    "populations": [],
+    "buildings": [],
+    "query_type": "action_centric"
+  },
+  "latency_seconds": 24.83
+}

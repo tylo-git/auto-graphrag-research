@@ -1,0 +1,28 @@
+{
+  "formatted_id": "611f8d52a109",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\611f8d52a109.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "GovernanceMeasure"
+  ],
+  "metadata": {
+    "title": "建筑抗震设计规范",
+    "date": "2016-08-01",
+    "authority": "住房和城乡建设部",
+    "url": "https://www.mohurd.gov.cn/wjfb/201605/t20160501_227397.html",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "3.1 建筑抗震设防分类\n建筑按其使用功能的重要性分为甲、乙、丙、丁四个抗震设防类别：\n甲类建筑：重大建筑工程和地震时可能发生严重次生灾害的建筑；\n乙类建筑：地震时使用功能不能中断或需尽快恢复的建筑（如学校、医院）；\n丙类建筑：大量的一般建筑（居住建筑）；\n丁类建筑：次要建筑。\n\n4.1 场地选择\n建筑场地类别根据土层等效剪切波速和场地覆盖层厚度划分为Ⅰ、Ⅱ、Ⅲ、Ⅳ类。\n\n12.1 隔震设计一般规定\n房屋隔震设计应符合下列要求：\n（1）隔震层宜设置在结构第一层以下部位；\n（2）隔震支座应满足竖向承载力、水平变形、复位性能等要求；\n（3）隔震建筑应进行专项设计和审查。",
+    "scope": "本规范适用于抗震设防烈度为6、7、8和9度地区建筑工程的抗震设计及隔震、消能减震设计。建筑的抗震设计，除应符合本规范要求外，尚应符合国家现行有关标准的规定。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

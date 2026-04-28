@@ -1,0 +1,344 @@
+{
+  "answer": "【政策依据】\n- 检索到的治理措施表明：对学校、医院等重点公共建筑在高烈度设防地区应采用隔震、减震等技术，目标是“确保设防地震下正常使用”（来源：在高烈度地区重点建筑采用隔震减震技术）。  \n- 另外有明确要求对辖区内建筑定期开展抗震安全排查，重点关注老旧砖混建筑、改扩建后结构可能削弱的建筑以及学校、医院等公共设施，并记录上报隐患（来源：定期开展建筑抗震安全排查；开展辖区建筑安全排查；定期建筑安全排查行动）。  \n（以上为本回答所依据的检索结果）\n\n【治理措施】\n1. 重点公共设施的设防目标更高：检索结果明确指出，在高烈度设防地区对学校、医院等重点公共建筑应采用隔震、减震等技术措施，目的是在设防地震作用下仍能“正常使用”（来源：在高烈度地区重点建筑采用隔震减震技术）。  \n2. 定期安全排查与隐患治理：对公共设施应开展定期抗震安全排查，重点检查老旧砖混、改扩建后可能削弱的结构及有明显损坏的建筑，发现隐患要记录并上报（来源：定期开展建筑抗震安全排查；定期建筑安全排查行动；开展辖区建筑安全排查）。  \n3. 结构加固与技术措施：对受影响的办公楼等公共建筑实施结构加固（如支撑、夹层/加衣等）以提高抗震能力；在高烈度区优先采用隔震、减震技术（来源：实施办公楼结构加固；在高烈度地区重点建筑采用隔震减震技术）。  \n4. 应急与避难配套：设置避难场所清晰标识并明确容纳人数、设施情况，结合疏散演练（来源：设置避难场所清晰标识；学校避险与有序疏散行动）。\n\n【执行步骤（面向社区、可直接执行的建议）】\n1. 清点并分级：社区要建立公共设施台账并进行等级划分，优先识别学校、医院、托幼机构、社区服务中心、避难场所等重点对象（依据：开展辖区建筑安全排查）。  \n2. 开展定期抗震安全排查：按照“重点检查老旧砖混、改扩建后结构可能削弱、有明显损伤的建筑和公共设施”的要求组织检查，形成隐患清单并逐项登记与上报（依据：定期建筑安全排查行动；定期开展建筑抗震安全排查）。  \n3. 制定加固与技术改造计划：对列入隐患或为重点保障功能的建筑（如学校、医院）评估是否需采用隔震/减震或结构加固（支撑、夹层/加衣等）。按优先级分批实施（依据：在高烈度地区重点建筑采用隔震减震技术；实施办公楼结构加固）。  \n4. 完善避难与疏散体系：在避难场所设置清晰标识，公布容纳人数与设施情况；组织学校与公共场所开展就近避险与有序疏散演练，落实人员保护（如就座躲避、双手护头、教师组织疏散等）（依据：设置避难场所清晰标识；学校就近避险并有序撤离至操场；学校避险与有序疏散行动）。  \n5. 建立报告与跟踪机制：对排查发现的问题建立整改台账，明确责任单位与时限，整改后复查并归档（依据：定期建筑安全排查行动关于记录并上报隐患的要求）。\n\n【注意事项】\n- 关于“与普通住宅的具体差异”：检索到的资料明确提到公共设施（尤其学校、医院等重点建筑）在高烈度地区可采用隔震、减震技术，且目标为“设防地震下正常使用”（来源：在高烈度地区重点建筑采用隔震减震技术）。但是，检索结果中没有给出普通住宅的具体设防性能目标或明确的对比条文，因此无法在本回答中提供权威的技术对比数值或标准条款。  \n- 在实施隔震、减震或结构加固前，应由有资质的结构工程专业机构进行详细评估与设计，按相关规范施工并经监理验收（该类具体规范与资质要求未包含在检索结果中，建议向上级主管部门或查阅国家/行业抗震设计规范获取详细技术标准）。  \n- 社区层面应以排查、预防、应急为主，及时上报需专业加固处置的问题，不自行开展结构改造性的工程（依据：定期建筑安全排查行动与实施办公楼结构加固措施的分工逻辑）。\n\n引用来源（检索到的信息）：  \n- 在高烈度地区重点建筑采用隔震减震技术 — 在高烈度设防地区对学校、医院等重点公共建筑采用隔震、减震等技术措施，确保设防地震下正常使用。  \n- 定期开展建筑抗震安全排查 / 定期建筑安全排查行动 / 开展辖区建筑安全排查 — 关于对辖区内建筑定期检查、重点检查老旧砖混建筑、改扩建后结构可能削弱的建筑、学校、医院及记录上报隐患。  \n- 实施办公楼结构加固 — 对受影响的办公楼实施支撑与夹层/加衣等结构加固措施。  \n- 设置避难场所清晰标识；学校就近避险并有序撤离至操场；学校避险与有序疏散行动（关于避难场所标识与学校避险疏散要求）。",
+  "graph_paths": [
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_school_evacuation_01",
+        "name": "学校避险与有序疏散",
+        "description": "学校内就近避险（在座位上双手保护头部），教师发出信号后有序疏散至操场，不拥挤推搡，保持冷静。",
+        "measure_type": "学校疏散指引",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.444853",
+        "source_docs": "地震避险自救互救手册"
+      },
+      "action": {
+        "id": "ca_action_school_evacuation_01",
+        "name": "学校就近避险并有序撤离至操场",
+        "description": "学生在座位上就近躲避并用双手保护头部；教师发出信号后组织有序疏散至操场，保持秩序不拥挤推搡。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "数分钟（视学生数量和楼层而定）",
+        "created_at": "2026-03-21T00:31:20.444904",
+        "source_docs": "地震避险自救互救手册"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_school_evacuation_01",
+        "name": "学校避险与有序疏散",
+        "description": "学校内就近避险（在座位上双手保护头部），教师发出信号后有序疏散至操场，不拥挤推搡，保持冷静。",
+        "measure_type": "学校疏散指引",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.444853",
+        "source_docs": "地震避险自救互救手册"
+      },
+      "action": {
+        "id": "ca_action_school_evacuate_01",
+        "name": "学校避险与有序疏散行动",
+        "description": "学生在座位上就近躲避并保护头部；接到老师信号后有序疏散至操场，避免拥挤推搡。",
+        "difficulty_level": "easy",
+        "estimated_duration": "短时间内完成疏散（视人数与场地）",
+        "created_at": "2026-03-21T00:31:20.445216",
+        "source_docs": "地震避险自救互救手册"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_conduct_building_inspection_01",
+        "name": "定期建筑安全排查行动",
+        "description": "按照指南重点检查老旧砖混建筑、改扩建后结构可能削弱的建筑、有明显损坏迹象的建筑和公共设施，记录并上报隐患。",
+        "difficulty_level": "difficult",
+        "estimated_duration": "定期（周期由社区确定）",
+        "created_at": "2026-03-21T00:31:20.447321",
+        "source_docs": "社区防震减灾工作指南"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_building_safety_inspection_01",
+        "name": "定期开展建筑抗震安全排查",
+        "description": "按照排查重点对辖区内建筑进行定期检查并记录隐患，重点关注老旧房屋、改扩建及有明显损坏的建筑和公共设施。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "定期（如每年/按需）",
+        "created_at": "2026-03-21T00:31:20.447944",
+        "source_docs": "社区防震减灾工作指南"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_inspect_buildings_01",
+        "name": "开展辖区建筑安全排查",
+        "description": "对辖区内建筑开展安全排查，重点关注老旧建筑、学校、医院。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "周期性（不定）",
+        "created_at": "2026-03-21T00:31:20.461318",
+        "source_docs": "成都市地震应急预案"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_structural_improvements_office_building_01",
+        "name": "办公楼结构改进（支撑与夹层/加衣概念）",
+        "description": "对办公楼进行结构改进，采用支撑（bracing）与加衣（jacketing）概念以恢复与提高抗震性",
+        "measure_type": "工程措施",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.454582",
+        "source_docs": "Governance and Resilience: Unpacking Policy Decisions in Mamuju’s Earthquake Aftermath"
+      },
+      "action": {
+        "id": "ca_action_structural_improvement_office_01",
+        "name": "实施办公楼结构加固",
+        "description": "对受影响的办公楼实施支撑与夹层/加衣等结构加固措施",
+        "difficulty_level": "difficult",
+        "estimated_duration": "unspecified",
+        "created_at": "2026-03-21T00:31:20.454603",
+        "source_docs": "Governance and Resilience: Unpacking Policy Decisions in Mamuju’s Earthquake Aftermath"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_signage_01",
+        "name": "避难场所设置清晰标识",
+        "description": "避难场所应设置清晰标识，标明场所位置、容纳人数、设施情况。",
+        "measure_type": "",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.458799",
+        "source_docs": "地震应急避难场所——场址及配套设施"
+      },
+      "action": {
+        "id": "ca_action_set_clear_signage_01",
+        "name": "设置避难场所清晰标识",
+        "description": "在避难场所设置标识牌，标明场所位置、容纳人数、设施情况。",
+        "difficulty_level": "easy",
+        "estimated_duration": "",
+        "created_at": "2026-03-21T00:31:20.458816",
+        "source_docs": "地震应急避难场所——场址及配套设施"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_base_isolation_for_key_buildings_01",
+        "name": "高烈度地区重点建筑采用隔震减震等技术",
+        "description": "对位于高烈度设防地区和重点监视防御区的学校、医院等重点建筑，应按照国家规定采用隔震、减震等技术，保证设防地震下正常使用。",
+        "measure_type": "technical_requirement",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.462572",
+        "source_docs": "建设工程抗震管理条例"
+      },
+      "action": {
+        "id": "ca_action_apply_isolation_for_key_buildings_01",
+        "name": "在高烈度地区重点建筑采用隔震减震技术",
+        "description": "在高烈度设防地区对学校、医院等重点公共建筑采用隔震、减震等技术措施，确保设防地震下正常使用。",
+        "difficulty_level": "difficult",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.463324",
+        "source_docs": "建设工程抗震管理条例"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_retrofit_and_reconstruction_01",
+        "name": "对存在严重抗震安全隐患的建设工程实施抗震加固或改建",
+        "description": "对存在严重抗震安全隐患的建设工程采取抗震加固、改建等安全处置措施。",
+        "measure_type": "remediation",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.462578",
+        "source_docs": "建设工程抗震管理条例"
+      },
+      "action": {
+        "id": "ca_action_retrofit_or_reconstruct_hazardous_buildings_01",
+        "name": "对存在严重抗震隐患的建设工程实施加固或改建",
+        "description": "对被认定存在严重抗震安全隐患的建筑实施抗震加固、改建等安全处置措施。",
+        "difficulty_level": "difficult",
+        "estimated_duration": null,
+        "created_at": "2026-03-21T00:31:20.463330",
+        "source_docs": "建设工程抗震管理条例"
+      },
+      "hops": 2
+    },
+    {
+      "path_type": "building_to_action",
+      "building_type": {
+        "id": "bld_public_facility",
+        "name": "公共设施",
+        "name_en": "Public Facility (School/Hospital)",
+        "seismic_requirement": "重点设防类，标准高于一般建筑",
+        "label": "BuildingType",
+        "created_at": "2026-03-20T23:50:49.269964",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_establish_shelters_01",
+        "name": "设置地震应急避难场所（优先利用学校操场、公共广场等）",
+        "description": "各地根据实际情况设置应急避难场所，优先使用学校操场、公共广场等开阔地带（依据第二十条）。",
+        "measure_type": "场所设置",
+        "priority": "high",
+        "created_at": "2026-03-21T00:31:20.452478",
+        "source_docs": "泸定地震一周年：社区韧性重建与防震能力提升|青海省防震减灾条例",
+        "last_updated": "2026-03-21T00:31:20.465101"
+      },
+      "action": {
+        "id": "ca_action_set_up_shelters_01",
+        "name": "建设和设置标准化应急避难场所",
+        "description": "建设86处标准化应急避难场所，确保可容纳灾区全部居民临时避难。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "",
+        "created_at": "2026-03-21T00:31:20.452494",
+        "source_docs": "泸定地震一周年：社区韧性重建与防震能力提升"
+      },
+      "hops": 2
+    }
+  ],
+  "text_contexts": [],
+  "sources": [
+    "地震避险自救互救手册",
+    "社区防震减灾工作指南",
+    "成都市地震应急预案",
+    "Governance and Resilience: Unpacking Policy Decisions in Mamuju’s Earthquake Aftermath",
+    "地震应急避难场所——场址及配套设施",
+    "建设工程抗震管理条例",
+    "泸定地震一周年：社区韧性重建与防震能力提升",
+    "青海省防震减灾条例"
+  ],
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "classification": {
+    "phases": [],
+    "categories": [
+      "cat_building_seismic"
+    ],
+    "populations": [],
+    "buildings": [
+      "bld_public_facility"
+    ],
+    "query_type": "general"
+  },
+  "latency_seconds": 20.28
+}

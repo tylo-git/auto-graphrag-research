@@ -1,0 +1,31 @@
+{
+  "formatted_id": "9a475450abf9",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\policy\\emergency_plans\\9a475450abf9.json",
+  "source_type": "policy",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response",
+    "recovery"
+  ],
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "metadata": {
+    "title": "成都市地震应急预案",
+    "date": "2021-06-01",
+    "authority": "成都市人民政府",
+    "url": "https://www.chengdu.gov.cn/chengdu/c144282/2021-06/01/content_example.shtml",
+    "jurisdiction": "Chengdu",
+    "doc_type": "policy"
+  },
+  "content": {
+    "full_text": "成都市地震应急预案\n（2021年成都市人民政府修订）\n\n一、总则\n为提高成都市应对地震灾害的能力，规范地震应急工作，保障人民群众生命财产安全，根据有关法律法规，制定本预案。\n\n二、应急响应体系\n市级成立抗震救灾指挥部，区（市）县成立相应指挥机构，街道（乡镇）和社区为基层应急单元。\n\n三、社区地震应急措施\n（一）预防阶段\n开展辖区建筑安全排查，重点关注老旧建筑、学校、医院；开展防震减灾宣传，每年组织演练。\n\n（二）准备阶段\n制定完善社区地震应急预案；建立不少于10人的社区志愿救援队；配备应急物资；设置应急避难场所并向公众公示；对老年人、残障人员等特殊群体建立帮扶台账。\n\n（三）响应阶段\n地震发生后5分钟内启动预案；组织居民按预定路线疏散；重点保障特殊群体安全；30分钟内向上级报告初步灾情。\n\n（四）恢复阶段\n配合危房鉴定和修复；协助居民过渡安置；总结应急响应经验。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

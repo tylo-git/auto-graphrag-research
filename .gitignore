@@ -71,9 +71,9 @@ output_real/
 research_test/
 *_test_output/
 
-# Local example/test material (contains personal absolute paths)
-output_example/
-scripts_example/
+# (output_example/ and scripts_example/ are NOT ignored — they are reference
+#  material shipped with the repo. All personal paths and secrets have been
+#  redacted to <PROJECT_ROOT>, <REDACTED_*>, etc.)
 
 # Per-skill working caches
 .claude/skills/**/cache/

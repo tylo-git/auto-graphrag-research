@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_66cbadef4444",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "震后社区恢复重建中的社会资本作用研究——以芦山地震为例",
+    "date": "2020-03-15",
+    "authority": "苟天来, 何慧娟, 刘兵",
+    "url": "10.3969/j.issn.1006-0766.2020.02.010",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "四川大学学报（哲社版）",
+    "doi": "10.3969/j.issn.1006-0766.2020.02.010"
+  },
+  "content": {
+    "full_text": "以2013年芦山地震灾区为研究对象，通过问卷调查和深度访谈，分析了社会资本（社区信任、网络、规范）对震后社区恢复重建的影响机制。研究发现，高社会资本社区的恢复速度显著快于低社会资本社区，社区领袖的协调作用是关键。",
+    "scope": "社区, 震后恢复重建, 社会资本, 芦山地震",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

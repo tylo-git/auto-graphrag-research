@@ -1,0 +1,11 @@
+Metric,C2_vector_rag,C3_graph_rag,C4_hybrid
+PMA_Coverage_Score,1.0,0.85,1.0
+Structure_Completeness,1.0,0.85,1.0
+Avg_Confidence,0.55,0.672,0.85
+Avg_Answer_Length,2151.2,1578.6,2451.15
+Avg_Source_Count,5.0,3.75,7.7
+Avg_Step_Count,9.7,6.45,9.3
+Avg_Section_Count,8.35,5.35,9.35
+Avg_Latency_Sec,24.895,20.015,28.786
+Avg_Graph_Paths,0.0,5.25,5.25
+Avg_Vector_Results,5.0,0.0,5.0

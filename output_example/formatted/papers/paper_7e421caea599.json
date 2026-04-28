@@ -1,0 +1,33 @@
+{
+  "formatted_id": "paper_7e421caea599",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Community Earthquake Drills and Preparedness: Evidence from a Randomized Controlled Trial",
+    "date": "2022-07-01",
+    "authority": "Garcia, R., Thompson, J. L., Rodriguez, M.",
+    "url": "10.1111/disa.12509",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Disasters",
+    "doi": "10.1111/disa.12509"
+  },
+  "content": {
+    "full_text": "We present results from a randomized controlled trial assessing the impact of structured earthquake drills on community preparedness outcomes in rural Mexico. Communities assigned to intensive drill programs showed 35% higher evacuation efficiency and significantly improved self-efficacy scores compared to controls. Drill frequency and scenario realism were key moderating factors. Findings support scaling community earthquake drill programs with standardized protocols.",
+    "scope": "earthquake drills, community preparedness, randomized controlled trial, self-efficacy",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

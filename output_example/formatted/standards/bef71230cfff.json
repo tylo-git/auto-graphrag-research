@@ -1,0 +1,28 @@
+{
+  "formatted_id": "bef71230cfff",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\bef71230cfff.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "GovernanceMeasure"
+  ],
+  "metadata": {
+    "title": "建筑抗震鉴定标准",
+    "date": "2009-07-01",
+    "authority": "住房和城乡建设部",
+    "url": "https://www.mohurd.gov.cn/wjfb/200904/t20090401_190018.html",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "1.0.3 现有建筑的抗震鉴定，应按下列步骤进行：\n（1）搜集建筑的勘察报告、施工和竣工验收的相关原始资料；\n（2）调查建筑现状，包括建筑结构的布置与构件，结构和非结构构件的损伤状况等；\n（3）根据所搜集的资料，按本标准进行综合抗震能力分析。\n\n社区应用要点：\n（1）老旧住宅建筑须按本标准进行抗震鉴定，优先排查A类建筑（建于1981年前）；\n（2）对鉴定不达标的建筑，居委会应督促产权方进行加固改造；\n（3）抗震鉴定结果应作为社区风险档案的重要组成部分。",
+    "scope": "本标准适用于抗震设防烈度为6~9度地区的现有建筑的抗震鉴定，不适用于新建建筑的抗震设计和震损建筑的抗震鉴定。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

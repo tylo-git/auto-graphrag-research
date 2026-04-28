@@ -1,0 +1,206 @@
+{
+  "question": "社区如何应对地震引发的次生灾害？",
+  "answer": "【政策依据】\n- 地震发生后应迅速启动应急预案，组织居民有序疏散、开展自救互救并向上级报告，这是法律性要求（《中华人民共和国防震减灾法（修订草案）》第三十三条；措施：地震发生后的应急预案启动与组织疏散 / measure_emergency_activation_01）。  \n- 社区层面需协助开展震灾预防、宣传教育，并制定社区地震应急预案、组织自救互救训练与演练，为应对次生灾害提供制度保障（《中华人民共和国防震减灾法（修订草案）》第十五条；措施：制定地震应急预案（社区层面） / measure_village_plan_01）。\n\n【治理措施】\n（从制度与技术两方面总结可用于应对地震次生灾害的关键治理措施）\n- 建立与运行社区级地震应急预案与组织体系，明确启动程序、疏散路线与报告流程（措施：地震发生后的应急预案启动与组织疏散 / measure_emergency_activation_01；《防震减灾法（修订草案）》第十五、三十三条）。  \n- 将科学前瞻融入风险评估与监测，增强对断层带及可能引发的次生灾害（如滑坡、次生火灾等）风险识别能力（措施：将科学前瞻融入风险评估与监测 / measure_integrate_scientific_foresight_into_assessment_01）。  \n- 建设社区层面的信息管理与决策支持工具（例如社区地震应急知识图谱），用于整合人员、设施、避难点、危险点等信息，提升对次生灾害的态势感知与调度能力（措施：基于图数据库的社区地震应急知识图谱构建方法；成都市某社区案例 / measure_kg_construction_01；成都市某社区案例）。  \n- 在决策上采用脆弱性函数与社会脆弱性指标开展损失估计，以便优先保护高风险/高脆弱群体（在社区应用脆弱性函数与社会脆弱性指标进行损失估计；六个美国社区案例）。\n\n【社区行动】\n（社区可执行的具体应对方向，均以检索到的政策与案例为依据）\n- 事前准备：制定并定期更新社区地震应急预案，明确次生灾害（如火灾、滑坡、次生洪水）的重点防范区域与避难场所，并开展针对性宣传与演练（《防震减灾法（修订草案）》第十五条；措施：制定地震应急预案（社区层面） / measure_village_plan_01）。  \n- 组织与动员：地震发生时由村（居）委员会或基层政府迅速启动预案，组织有序疏散并开展自救互救，及时向上级报告灾情，优先转移受威胁人群（《防震减灾法（修订草案）》第三十三条；措施：地震发生后的应急预案启动与组织疏散 / measure_emergency_activation_01）。  \n- 信息与决策支持：在社区层面采用或参考已验证的方法（如社区地震应急知识图谱）来汇聚危险点、避难点、救援队伍与受灾信息，提升次生灾害发现与资源调配效率（措施：基于图数据库的社区地震应急知识图谱构建方法；成都市某社区案例 / measure_kg_construction_01）。  \n- 评估与优先保护：利用脆弱性函数与社会脆弱性指标对潜在损失进行快速估计，帮助确定救援与安置优先对象（案例：六个美国社区的损失估计实践）。  \n- 心理与社会支持：震后注意开展心理疏导与社区心理援助网络建设，减轻次生灾害（如长期流离、信息断裂）带来的心理创伤（相关实务案例：社区震后心理疏导实践——成都市某社区心理援助网络，见检索文本）。\n\n【执行步骤】\n（可操作的分步建议，按“预防—响应—恢复”链条组织；每步后标注对应依据）\n1. 制定/更新社区地震与次生灾害应急预案：明确次生灾害识别、疏散路线、避难场所、报告流程与职责分工（依据：《防震减灾法（修订草案）》第十五条；措施：制定地震应急预案（社区层面） / measure_village_plan_01）。  \n2. 开展风险排查与科学评估：结合科研前瞻与监测手段识别断层、易滑坡/易燃区域等次生灾害高风险点，形成社区风险清单（依据：将科学前瞻融入风险评估与监测 / measure_integrate_scientific_foresight_into_assessment_01）。  \n3. 建立信息管理与决策支持系统：尝试构建或接入社区地震应急知识图谱，整合楼栋、避难点、危险点、志愿队伍和实时上报信息，支持快速态势判断与调度（依据：基于图数据库的社区地震应急知识图谱构建方法；成都市某社区案例 / measure_kg_construction_01）。  \n4. 组织演练与志愿队伍建设：按法律要求定期开展自救互救训练与应急演练，组建并训练社区志愿救援队，明确在次生灾害情形下的分工与联动（依据：《防震减灾法（修订草案）》第十五条；措施：制定地震应急预案（社区层面） / measure_village_plan_01）。  \n5. 震后快速启动与分级响应：发生地震立即启动预案、组织有序疏散、自救互救并向上级报告；同时利用信息系统识别次生灾害威胁并优先转移受威胁人群（依据：《防震减灾法（修订草案）》第三十三条；措施：地震发生后的应急预案启动与组织疏散 / measure_emergency_activation_01）。  \n6. 快速损失估计与资源调配：采用脆弱性函数与社会脆弱性指标进行快速损失与受害者估算，以指导物资、安置与救援优先顺序（依据：六个美国社区—在社区应用脆弱性函数与社会脆弱性指标进行损失估计）。  \n7. 震后心理与社区恢复支持：组织心理援助网络，识别心理脆弱居民并提供情绪支持与转介服务，助力长期恢复（依据：社区震后心理疏导实践案例）。\n\n证据与限制说明\n- 本回答的政策依据与措施来自检索到的法律条款与社区层面措施（见上述引用）。检索到的实务案例包括成都市某社区构建知识图谱的示范和六个美国社区的损失估计实践（case）。  \n- 检索证据中并未找到针对每种具体次生灾害（如大规模火灾、化学品泄漏、坝体失稳等）的详细技术处置清单或专业作业流程，若需针对某类次生灾害的技术性处置（例如灭火、危险品隔离、滑坡工程加固等）建议补充专门的工程/应急技术规范与专家意见（检索证据不足，需补充专业文献或行业标准）。\n\n如需，我可以根据社区规模与地形（如山区/沿河/高密度城镇）把上述步骤细化为可执行的清单并标注优先级；若需要也可检索并整合针对某类次生灾害的技术规范。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震' OR m.description CONTAINS '地震' OR m.name CONTAINS '次生灾害' OR m.description CONTAINS '次生灾害' OR m.name CONTAINS '社区应急' OR m.description CONTAINS '社区应急' OR m.name CONTAINS '疏散避难' OR m.description CONTAINS '疏散避难' OR m.name CONTAINS '火灾' OR m.description CONTAINS '火灾') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_integrate_scientific_foresight_into_assessment_01",
+          "measure_name": "将科学前瞻融入风险评估与监测",
+          "measure_desc": "利用长期科学预见和对断层带地震风险的警示，增强风险评估与监测体系的科学依据。",
+          "priority": null,
+          "phase": "预防",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "预防",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "准备",
+          "category": "信息与通讯"
+        }
+      ],
+      "execution_time_ms": 17.0
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_activation_01\", \"measure_recovery_planning_01\", \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_village_plan_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_activation_01",
+          "measure_name": "地震发生后的应急预案启动与组织疏散",
+          "clause_id": "clause_33",
+          "clause_text": "地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。",
+          "clause_number": "第三十三条",
+          "doc_id": "policy_doc_fangzhen_01",
+          "doc_title": "中华人民共和国防震减灾法（修订草案）",
+          "doc_type": "law"
+        },
+        {
+          "measure_id": "measure_village_plan_01",
+          "measure_name": "制定地震应急预案（社区层面）",
+          "clause_id": "clause_15",
+          "clause_text": "村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。",
+          "clause_number": "第十五条",
+          "doc_id": "policy_doc_fangzhen_01",
+          "doc_title": "中华人民共和国防震减灾法（修订草案）",
+          "doc_type": "law"
+        }
+      ],
+      "execution_time_ms": 8.5
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "成都市某社区",
+          "date": null,
+          "demonstrated_actions": [
+            "构建社区地震应急知识图谱"
+          ]
+        },
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "六个美国社区",
+          "date": null,
+          "demonstrated_actions": [
+            "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+          ]
+        }
+      ],
+      "execution_time_ms": 10.7
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震' OR m.description CONTAINS '地震' OR m.name CONTAINS '次生灾害' OR m.description CONTAINS '次生灾害' OR m.name CONTAINS '社区应急' OR m.description CONTAINS '社区应急' OR m.name CONTAINS '疏散避难' OR m.description CONTAINS '疏散避难' OR m.name CONTAINS '火灾' OR m.description CONTAINS '火灾') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (17.0ms)\n  Sample 1: {\"measure_id\": \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_name\": \"将科学前瞻融入风险评估与监测\", \"measure_desc\": \"利用长期科学预见和对断层带地震风险的警示，增强风险评估与监测体系的科学依据。\", \"priority\": null, \"phase\": \"预防\",\n  Sample 2: {\"measure_id\": \"measure_kg_construction_01\", \"measure_name\": \"基于图数据库的社区地震应急知识图谱构建方法\", \"measure_desc\": \"提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。\", \"priority\": null, \"phase\": \"预防\", \"\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\", \"measure_emergency_activation_01\", \"measure_recovery_planning_01\", \"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_village_plan_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 2 records (8.5ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_activation_01\", \"measure_name\": \"地震发生后的应急预案启动与组织疏散\", \"clause_id\": \"clause_33\", \"clause_text\": \"地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。\", \"clause_numb\n  Sample 2: {\"measure_id\": \"measure_village_plan_01\", \"measure_name\": \"制定地震应急预案（社区层面）\", \"clause_id\": \"clause_15\", \"clause_text\": \"村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。\", \"clause_number\": \"第\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_integrate_scientific_foresight_into_assessment_01\", \"measure_kg_construction_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_community_loss_estimation_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 2 records (10.7ms)\n  Sample 1: {\"case_name\": null, \"magnitude\": null, \"location\": \"成都市某社区\", \"date\": null, \"demonstrated_actions\": [\"构建社区地震应急知识图谱\"]}\n  Sample 2: {\"case_name\": null, \"magnitude\": null, \"location\": \"六个美国社区\", \"date\": null, \"demonstrated_actions\": [\"在社区应用脆弱性函数与社会脆弱性指标进行损失估计\"]}",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_emergency_activation_01",
+        "name": "地震发生后的应急预案启动与组织疏散"
+      },
+      "clause": {
+        "id": "clause_33",
+        "text": "地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。",
+        "number": "第三十三条"
+      },
+      "document": {
+        "id": "policy_doc_fangzhen_01",
+        "title": "中华人民共和国防震减灾法（修订草案）",
+        "type": "law"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_village_plan_01",
+        "name": "制定地震应急预案（社区层面）"
+      },
+      "clause": {
+        "id": "clause_15",
+        "text": "村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。",
+        "number": "第十五条"
+      },
+      "document": {
+        "id": "policy_doc_fangzhen_01",
+        "title": "中华人民共和国防震减灾法（修订草案）",
+        "type": "law"
+      }
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "成都市某社区",
+      "actions": [
+        "构建社区地震应急知识图谱"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "六个美国社区",
+      "actions": [
+        "在社区应用脆弱性函数与社会脆弱性指标进行损失估计"
+      ]
+    }
+  ],
+  "text_contexts": [
+    {
+      "text": "地震造成的心理创伤同样需要关注和干预。近年来，越来越多的社区将心理援助纳入地震应急准备和灾后恢复工作体系，重视居民的心理健康和社区心理韧性建设。\n\n北京大学心理学教授李华介绍，地震造成的创伤后应激障碍（PTSD）发病率约为受灾人口的5%-15%，如不及时干预，可能影响社区长期恢复。\n\n成都市某社区率先建立了'社区心理援助网络'，由经过培训的心理志愿者组成，在震后阶段主动识别和关注心理脆弱居民，提供",
+      "title": "心理援助也是防震减灾：社区震后心理疏导实践",
+      "score": 0.6901232600212097
+    },
+    {
+      "text": "社区防震减灾工作指南\n（应急管理部 2020年印发）\n\n一、工作目标\n建立健全社区防震减灾工作体系，提高社区应对地震灾害的能力，减少人员伤亡和财产损失。\n\n二、组织建设\n（一）建立社区防震减灾工作领导小组\n由社区党支部书记或居委会主任担任组长，成员包括楼栋长、社区志愿者代表等。\n\n（二）组建社区志愿救援队\n每个社区应建立不少于20人的志愿救援队，定期参加培训和演练，掌握自救互救技能。\n\n三、风险评",
+      "title": "社区防震减灾工作指南",
+      "score": 0.668116569519043
+    },
+    {
+      "text": "汶川地震社区应急响应与灾后恢复重建综合评估报告\n\n一、地震概况\n2008年5月12日14时28分，四川省汶川县（北纬31.0度，东经103.4度）发生里氏8.0级特大地震。地震造成四川、甘肃、陕西、重庆等多省（市）受灾，直接死亡69227人，失踪17923人，受伤374643人，直接经济损失8451.4亿元。\n\n二、社区应急响应经验\n2.1 自救互救成效显著\n震后72小时内，在专业救援力量到达之前",
+      "title": "2008年汶川地震",
+      "score": 0.6663951873779297
+    },
+    {
+      "text": "鲁甸地震社区应急响应与恢复重建评估\n\n一、地震概况\n2014年8月3日16时30分，云南省昭通市鲁甸县（北纬27.1度，东经103.3度）发生6.5级地震，造成617人死亡、112人失踪、3143人受伤，直接经济损失约98.7亿元。\n\n二、社区应急响应特点\n2.1 山区社区面临特殊挑战\n鲁甸地震灾区多为山地地形，道路受损严重，部分村庄震后数日内外部救援无法进入，社区自救互救成为初期应急响应的主要方",
+      "title": "2014年鲁甸地震",
+      "score": 0.6387925148010254
+    },
+    {
+      "text": "积石山地震社区应急响应评估报告\n\n一、地震概况\n2023年12月18日23时59分，甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县（北纬35.7度，东经102.79度）发生6.2级地震，造成113人死亡、数百人受伤，大量农村房屋倒塌，直接经济损失超过百亿元。\n\n二、深夜地震的特殊挑战\n地震发生于深夜，居民熟睡，大量人员在房屋倒塌时来不及疏散。此次地震暴露了农村老旧土坯房抗震性能严重不足的问题—",
+      "title": "2023年积石山地震",
+      "score": 0.6324599981307983
+    }
+  ],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "地震",
+      "次生灾害",
+      "社区应急",
+      "疏散避难",
+      "火灾",
+      "燃气/化学品泄漏",
+      "滑坡/泥石流",
+      "临时避难所",
+      "应急物资"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match patterns: (Community)-[:EXPOSED_TO]->(SecondaryHazard)-[:MITIGATED_BY]->(Measure/Action)-[:IMPLEMENTED_BY]->(Actor). Include phase labels (preparedness/response/recovery) and resource nodes (shelters, supplies, utilities) with relations like TRIGGERS, REQUIRES, RESPONSIBLE_FOR."
+  },
+  "confidence": 0.88,
+  "mode": "hybrid",
+  "latency_seconds": 56.06
+}

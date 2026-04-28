@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_71cbe4b4b055",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "基于图数据库的社区地震应急知识图谱构建研究",
+    "date": "2023-06-01",
+    "authority": "张辉, 李明, 王芳",
+    "url": "10.13577/j.jnd.2023.0301",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "自然灾害学报",
+    "doi": "10.13577/j.jnd.2023.0301"
+  },
+  "content": {
+    "full_text": "本文提出了一种基于图数据库技术的社区地震应急知识图谱构建方法。通过本体设计、实体识别和关系抽取，构建了涵盖政策层、措施层和行动层的三层知识图谱，并以成都市某社区为例验证了知识图谱在地震应急决策支持中的应用效果。实验表明，该方法能够有效支持多跳推理查询，为社区应急管理提供精准的知识服务。",
+    "scope": "知识图谱, 社区地震应急, 图数据库, 本体设计",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

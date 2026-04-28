@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200">
+  <!-- Background -->
+  <rect width="2000" height="1200" fill="#FFFFFF"/>
+
+  <!-- Main Title -->
+  <text x="1000" y="40" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333333">P-M-A Knowledge Graph Entity and Relationship Distribution</text>
+
+  <!-- Panel A: Node Distribution -->
+  <g transform="translate(50, 80)">
+    <text x="450" y="30" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">(a) Node Distribution (N=2,156)</text>
+    
+    <!-- Grid Lines (X-axis) -->
+    <g transform="translate(200, 60)" stroke="#CCCCCC" stroke-dasharray="4,4" stroke-width="1">
+      <line x1="140" y1="0" x2="140" y2="900"/>
+      <line x1="280" y1="0" x2="280" y2="900"/>
+      <line x1="420" y1="0" x2="420" y2="900"/>
+      <line x1="560" y1="0" x2="560" y2="900"/>
+      <line x1="700" y1="0" x2="700" y2="900"/>
+    </g>
+
+    <!-- Bars and Labels -->
+    <g transform="translate(200, 80)" font-family="Helvetica, Arial, sans-serif" font-size="14">
+      <!-- CommunityAction (Action - Green) -->
+      <rect y="0" width="632.8" height="30" fill="#009E73"/>
+      <text x="-10" y="20" text-anchor="end" fill="#333333">CommunityAction</text>
+      <text x="642.8" y="20" fill="#333333">452</text>
+      <!-- GovernanceMeasure (Measure - Orange) -->
+      <rect y="50" width="627.2" height="30" fill="#E69F00"/>
+      <text x="-10" y="70" text-anchor="end" fill="#333333">GovernanceMeasure</text>
+      <text x="637.2" y="70" fill="#333333">448</text>
+      <!-- ExecutionStep (Action - Green) -->
+      <rect y="100" width="572.6" height="30" fill="#009E73"/>
+      <text x="-10" y="120" text-anchor="end" fill="#333333">ExecutionStep</text>
+      <text x="582.6" y="120" fill="#333333">409</text>
+      <!-- ResourceRequirement (Action - Green) -->
+      <rect y="150" width="337.4" height="30" fill="#009E73"/>
+      <text x="-10" y="170" text-anchor="end" fill="#333333">ResourceRequirement</text>
+      <text x="347.4" y="170" fill="#333333">241</text>
+      <!-- CommunityOrganization (Action - Green) -->
+      <rect y="200" width="287" height="30" fill="#009E73"/>
+      <text x="-10" y="220" text-anchor="end" fill="#333333">CommunityOrganization</text>
+      <text x="297" y="220" fill="#333333">205</text>
+      <!-- PolicyClause (Policy - Blue) -->
+      <rect y="250" width="264.6" height="30" fill="#1E3A5F"/>
+      <text x="-10" y="270" text-anchor="end" fill="#333333">PolicyClause</text>
+      <text x="274.6" y="270" fill="#333333">189</text>
+      <!-- DocumentSource (Supporting - Grey) -->
+      <rect y="300" width="165.2" height="30" fill="#888888"/>
+      <text x="-10" y="320" text-anchor="end" fill="#333333">DocumentSource</text>
+      <text x="175.2" y="320" fill="#333333">118</text>
+      <!-- CaseStudy (Supporting - Grey) -->
+      <rect y="350" width="51.8" height="30" fill="#888888"/>
+      <text x="-10" y="370" text-anchor="end" fill="#333333">CaseStudy</text>
+      <text x="61.8" y="370" fill="#333333">37</text>
+      <!-- PolicyDocument (Policy - Blue) -->
+      <rect y="400" width="30.8" height="30" fill="#1E3A5F"/>
+      <text x="-10" y="420" text-anchor="end" fill="#333333">PolicyDocument</text>
+      <text x="40.8" y="420" fill="#333333">22</text>
+      <!-- TechnicalStandard (Policy - Blue) -->
+      <rect y="450" width="11.2" height="30" fill="#1E3A5F"/>
+      <text x="-10" y="470" text-anchor="end" fill="#333333">TechnicalStandard</text>
+      <text x="21.2" y="470" fill="#333333">8</text>
+      <!-- MeasureCategory (Taxonomy - Light Grey) -->
+      <rect y="500" width="11.2" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="520" text-anchor="end" fill="#333333">MeasureCategory</text>
+      <text x="21.2" y="520" fill="#333333">8</text>
+      <!-- BuildingType (Taxonomy - Light Grey) -->
+      <rect y="550" width="8.4" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="570" text-anchor="end" fill="#333333">BuildingType</text>
+      <text x="18.4" y="570" fill="#333333">6</text>
+      <!-- PopulationGroup (Taxonomy - Light Grey) -->
+      <rect y="600" width="7" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="620" text-anchor="end" fill="#333333">PopulationGroup</text>
+      <text x="17" y="620" fill="#333333">5</text>
+      <!-- GovernancePhase (Taxonomy - Light Grey) -->
+      <rect y="650" width="5.6" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="670" text-anchor="end" fill="#333333">GovernancePhase</text>
+      <text x="15.6" y="670" fill="#333333">4</text>
+      <!-- EarthquakeScenario (Taxonomy - Light Grey) -->
+      <rect y="700" width="5.6" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="720" text-anchor="end" fill="#333333">EarthquakeScenario</text>
+      <text x="15.6" y="720" fill="#333333">4</text>
+    </g>
+
+    <!-- X-axis Labels -->
+    <g transform="translate(200, 830)" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333333">
+      <text x="0" y="20">0</text>
+      <text x="140" y="20">100</text>
+      <text x="280" y="20">200</text>
+      <text x="420" y="20">300</text>
+      <text x="560" y="20">400</text>
+      <text x="700" y="20">500</text>
+      <text x="350" y="50" font-weight="bold">Count</text>
+    </g>
+
+    <!-- Layer Grouping Brackets -->
+    <g transform="translate(920, 80)" stroke="#333333" stroke-width="2" fill="none">
+      <!-- Action -->
+      <path d="M -10,0 L 0,0 L 0,230 L -10,230"/>
+      <text x="10" y="115" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" text-anchor="start">Action</text>
+      <!-- Measure -->
+      <path d="M -10,50 L 0,50 L 0,80 L -10,80"/>
+      <text x="10" y="65" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" text-anchor="start">Measure</text>
+      <!-- Policy -->
+      <path d="M -10,250 L 0,250 L 0,480 L -10,480"/>
+      <text x="10" y="365" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" text-anchor="start">Policy</text>
+      <!-- Supporting -->
+      <path d="M -10,300 L 0,300 L 0,380 L -10,380"/>
+      <text x="10" y="340" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" text-anchor="start">Supporting</text>
+      <!-- Taxonomy -->
+      <path d="M -10,500 L 0,500 L 0,730 L -10,730"/>
+      <text x="10" y="615" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#333333" text-anchor="start">Taxonomy</text>
+    </g>
+  </g>
+
+  <!-- Panel B: Relationship Distribution -->
+  <g transform="translate(1050, 80)">
+    <text x="450" y="30" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">(b) Relationship Distribution (N=4,848)</text>
+
+    <!-- Grid Lines (X-axis) -->
+    <g transform="translate(250, 60)" stroke="#CCCCCC" stroke-dasharray="4,4" stroke-width="1">
+      <line x1="140" y1="0" x2="140" y2="900"/>
+      <line x1="280" y1="0" x2="280" y2="900"/>
+      <line x1="420" y1="0" x2="420" y2="900"/>
+      <line x1="560" y1="0" x2="560" y2="900"/>
+      <line x1="700" y1="0" x2="700" y2="900"/>
+    </g>
+
+    <!-- Bars and Labels -->
+    <g transform="translate(250, 80)" font-family="Helvetica, Arial, sans-serif" font-size="14">
+      <!-- DOCUMENTED_IN (Grey) -->
+      <rect y="0" width="697.9" height="30" fill="#888888"/>
+      <text x="-10" y="20" text-anchor="end" fill="#333333">DOCUMENTED_IN</text>
+      <text x="707.9" y="20" fill="#333333">997</text>
+      <!-- BELONGS_TO_PHASE (Orange) -->
+      <rect y="50" width="450.1" height="30" fill="#E69F00"/>
+      <text x="-10" y="70" text-anchor="end" fill="#333333">BELONGS_TO_PHASE</text>
+      <text x="460.1" y="70" fill="#333333">643</text>
+      <!-- PERFORMED_BY (Teal) -->
+      <rect y="100" width="429.8" height="30" fill="#009E73"/>
+      <text x="-10" y="120" text-anchor="end" fill="#333333">PERFORMED_BY</text>
+      <text x="439.8" y="120" fill="#333333">614</text>
+      <!-- OPERATIONALIZED_BY (Orange - Bold) -->
+      <rect y="150" width="356.3" height="30" fill="#E69F00" stroke="#333333" stroke-width="3"/>
+      <text x="-10" y="170" text-anchor="end" fill="#333333" font-weight="bold">OPERATIONALIZED_BY</text>
+      <text x="366.3" y="170" fill="#333333">509</text>
+      <!-- HAS_CATEGORY (Light Orange) -->
+      <rect y="200" width="316.4" height="30" fill="#E69F00" opacity="0.7"/>
+      <text x="-10" y="220" text-anchor="end" fill="#333333">HAS_CATEGORY</text>
+      <text x="326.4" y="220" fill="#333333">452</text>
+      <!-- HAS_STEP (Light Green) -->
+      <rect y="250" width="300.3" height="30" fill="#009E73" opacity="0.7"/>
+      <text x="-10" y="270" text-anchor="end" fill="#333333">HAS_STEP</text>
+      <text x="310.3" y="270" fill="#333333">429</text>
+      <!-- REQUIRES_RESOURCE (Light Green) -->
+      <rect y="300" width="223.3" height="30" fill="#009E73" opacity="0.7"/>
+      <text x="-10" y="320" text-anchor="end" fill="#333333">REQUIRES_RESOURCE</text>
+      <text x="233.3" y="320" fill="#333333">319</text>
+      <!-- MANDATES (Dark Blue - Bold) -->
+      <rect y="350" width="169.4" height="30" fill="#1E3A5F" stroke="#333333" stroke-width="3"/>
+      <text x="-10" y="370" text-anchor="end" fill="#333333" font-weight="bold">MANDATES</text>
+      <text x="179.4" y="370" fill="#333333">242</text>
+      <!-- TARGETS_POPULATION (Light Teal) -->
+      <rect y="400" width="144.9" height="30" fill="#009E73" opacity="0.7"/>
+      <text x="-10" y="420" text-anchor="end" fill="#333333">TARGETS_POPULATION</text>
+      <text x="154.9" y="420" fill="#333333">207</text>
+      <!-- CONTAINS (Medium Blue) -->
+      <rect y="450" width="135.8" height="30" fill="#4A90A4"/>
+      <text x="-10" y="470" text-anchor="end" fill="#333333">CONTAINS</text>
+      <text x="145.8" y="470" fill="#333333">194</text>
+      <!-- DEMONSTRATED_IN (Grey) -->
+      <rect y="500" width="77" height="30" fill="#888888"/>
+      <text x="-10" y="520" text-anchor="end" fill="#333333">DEMONSTRATED_IN</text>
+      <text x="87" y="520" fill="#333333">110</text>
+      <!-- COORDINATES_WITH (Teal) -->
+      <rect y="550" width="64.4" height="30" fill="#009E73"/>
+      <text x="-10" y="570" text-anchor="end" fill="#333333">COORDINATES_WITH</text>
+      <text x="74.4" y="570" fill="#333333">92</text>
+      <!-- APPLIES_TO_BUILDING (Light Orange) -->
+      <rect y="600" width="19.6" height="30" fill="#E69F00" opacity="0.7"/>
+      <text x="-10" y="620" text-anchor="end" fill="#333333">APPLIES_TO_BUILDING</text>
+      <text x="29.6" y="620" fill="#333333">28</text>
+      <!-- DEPENDS_ON (Dark Grey) -->
+      <rect y="650" width="6.3" height="30" fill="#555555"/>
+      <text x="-10" y="670" text-anchor="end" fill="#333333">DEPENDS_ON</text>
+      <text x="16.3" y="670" fill="#333333">9</text>
+      <!-- REFERENCES (Light Grey) -->
+      <rect y="700" width="2.1" height="30" fill="#CCCCCC"/>
+      <text x="-10" y="720" text-anchor="end" fill="#333333">REFERENCES</text>
+      <text x="12.1" y="720" fill="#333333">3</text>
+    </g>
+
+    <!-- X-axis Labels -->
+    <g transform="translate(250, 830)" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#333333">
+      <text x="0" y="20">0</text>
+      <text x="140" y="20">200</text>
+      <text x="280" y="20">400</text>
+      <text x="420" y="20">600</text>
+      <text x="560" y="20">800</text>
+      <text x="700" y="20">1000</text>
+      <text x="350" y="50" font-weight="bold">Count</text>
+    </g>
+  </g>
+
+  <!-- Shared Legend -->
+  <g transform="translate(1000, 1100)" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle">
+    <g transform="translate(-300, 0)">
+      <rect x="-20" y="-15" width="40" height="30" fill="#1E3A5F"/>
+      <text x="30" y="5" text-anchor="start" fill="#333333">Policy</text>
+    </g>
+    <g transform="translate(-150, 0)">
+      <rect x="-20" y="-15" width="40" height="30" fill="#E69F00"/>
+      <text x="30" y="5" text-anchor="start" fill="#333333">Measure</text>
+    </g>
+    <g transform="translate(0, 0)">
+      <rect x="-20" y="-15" width="40" height="30" fill="#009E73"/>
+      <text x="30" y="5" text-anchor="start" fill="#333333">Action</text>
+    </g>
+    <g transform="translate(150, 0)">
+      <rect x="-20" y="-15" width="40" height="30" fill="#888888"/>
+      <text x="30" y="5" text-anchor="start" fill="#333333">Supporting</text>
+    </g>
+    <g transform="translate(300, 0)">
+      <rect x="-20" y="-15" width="40" height="30" fill="#CCCCCC"/>
+      <text x="30" y="5" text-anchor="start" fill="#333333">Taxonomy</text>
+    </g>
+  </g>
+</svg>

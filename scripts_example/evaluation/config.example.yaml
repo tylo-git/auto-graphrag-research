@@ -1,0 +1,63 @@
+# ============================================================
+# Evaluation Configuration — SubAgent3 — TEMPLATE
+# Copy this to `config.yaml` and fill in your real values.
+# `config.yaml` is git-ignored.
+# ============================================================
+
+general:
+  output_dir: "output/subagent3_evaluation"
+  base_dir: "."                # Project root; override per-machine if needed
+  random_seed: 42
+  log_level: "INFO"
+
+# --- Input paths (from SubAgent2) ---
+inputs:
+  kg_statistics: "output/subagent2_kg_graphrag/kg/kg_statistics.json"
+  extraction_results: "output/subagent2_kg_graphrag/kg/extraction_results.json"
+  kg_graph: "output/subagent2_kg_graphrag/kg/kg_graph.pkl"
+  vector_store: "output/subagent2_kg_graphrag/kg/vector_store/vector_store.pkl"
+  query_results: "output/subagent2_kg_graphrag/rag/query_results/"
+  query_summary: "output/subagent2_kg_graphrag/rag/query_results/query_summary.json"
+  demo_queries: "output/subagent2_kg_graphrag/chatbot/demo_queries.json"
+  ontology: "output/ontology/ontology03.md"
+  kg_config: "scripts/kg_construction/config.yaml"
+
+# --- LLM (reuse from SubAgent2 config) ---
+llm:
+  provider: "openai"
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-5-mini"
+  temperature: 0.1
+  max_tokens: 4096
+  openai_base_url: "https://api.openai.com/v1"
+
+# --- Eval-1: Knowledge Extraction ---
+extraction_eval:
+  sample_size: 20
+  match_threshold: 0.6
+
+# --- Eval-2: KG Quality ---
+kg_quality_eval:
+  backend: "networkx"
+
+# --- Eval-3: RAG Retrieval ---
+rag_retrieval_eval:
+  top_k: 5
+  question_types:
+    - "causal_chain"
+    - "factual"
+    - "solution"
+    - "multi_hop"
+
+# --- Eval-4: QA Quality ---
+qa_quality_eval:
+  metrics: ["rouge1", "rouge2", "rougeL", "meteor"]
+  use_bertscore: false
+  use_llm_judge: true
+  llm_judge_scale: 5
+
+# --- Eval-5: LLM Comparison ---
+llm_comparison:
+  baseline_llm: "gpt-5-mini"
+  comparison_llms: []
+  sample_size: 10

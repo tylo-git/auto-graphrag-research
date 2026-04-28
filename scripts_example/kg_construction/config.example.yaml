@@ -1,0 +1,61 @@
+# ============================================================
+# KG Construction & Graph RAG Configuration — TEMPLATE
+# Copy this to `config.yaml` and fill in your real values.
+# `config.yaml` is git-ignored.
+# ============================================================
+
+# --- LLM Configuration ---
+llm:
+  provider: "openai"           # Options: openai, anthropic, deepseek
+  api_key: "${OPENAI_API_KEY}" # Loaded from .env (or replace with literal in your local copy)
+  model: "gpt-5-mini"          # openai: gpt-4o-mini | anthropic: claude-sonnet-4 | deepseek: deepseek-chat
+  temperature: 0.1
+  max_tokens: 400000
+  openai_base_url: "https://api.openai.com/v1"
+
+# --- Embedding Configuration ---
+embedding:
+  provider: "openai"           # Options: openai, tfidf
+  api_key: "${OPENAI_API_KEY}"
+  openai_base_url: "https://api.openai.com/v1"
+  model: "text-embedding-3-small"
+
+# --- Graph Database ---
+graph:
+  backend: "networkx"          # Options: networkx (recommended), neo4j
+  # Neo4j settings (only if backend=neo4j) — credentials via env vars
+  # neo4j_uri: "bolt://localhost:7687"
+  # neo4j_user: "neo4j"
+  # neo4j_password: "${NEO4J_PASSWORD}"
+
+# --- Data Paths (project-relative) ---
+paths:
+  base_dir: "."                # Project root; override per-machine if needed
+  formatted_data: "output/formatted/"
+  papers_dir: "output/subagent1_data_collection/papers/english/pdfs/"
+  papers_csv: "output/subagent1_data_collection/papers/english/papers_english.csv"
+  ontology: "output/ontology/ontology03.md"
+  kg_output: "output/subagent2_kg_graphrag/kg/"
+  rag_output: "output/subagent2_kg_graphrag/rag/"
+  chatbot_output: "output/subagent2_kg_graphrag/chatbot/"
+
+# --- Extraction Parameters ---
+extraction:
+  batch_size: 5
+  max_retries: 3
+  chunk_size: 2000
+  chunk_overlap: 200
+
+# --- Graph RAG Parameters ---
+rag:
+  retrieval_mode: "hybrid"     # Options: hybrid, graph_only, vector_only
+  max_hop_depth: 3
+  top_k_vector: 5
+  top_k_graph: 10
+  confidence_threshold: 0.5
+
+# --- Chatbot Parameters ---
+chatbot:
+  framework: "streamlit"       # Options: streamlit, gradio
+  port: 8501
+  language: "zh"

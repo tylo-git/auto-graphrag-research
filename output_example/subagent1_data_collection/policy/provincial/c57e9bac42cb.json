@@ -1,0 +1,22 @@
+{
+  "doc_title": "福建省防震减灾条例",
+  "doc_type": "regulation",
+  "jurisdiction": "Fujian Province",
+  "effective_date": "2018-05-01",
+  "issuing_authority": "福建省人民代表大会常务委员会",
+  "doc_url": "https://www.fujian.gov.cn/zwgk/zfxxgkzl/zcfg/dfxfg/201804/t20180412_3546781.htm",
+  "full_text": "福建省防震减灾条例\n（2018年3月30日福建省第十三届人民代表大会常务委员会第二次会议通过）\n\n第一条 为了防御和减轻地震灾害，保护人民生命财产安全，根据《中华人民共和国防震减灾法》等法律、法规，结合福建实际，制定本条例。\n\n第六条 各级人民政府应当建立健全防震减灾工作协调机制，将防震减灾工作纳入本级国民经济和社会发展规划，所需经费列入财政预算。\n\n第十四条 居委会、村委会应当做好本辖区防震减灾工作：\n开展防震减灾宣传教育，制定地震应急预案，组织应急演练，建立志愿者队伍，配备应急物资，设置和管理应急避难场所。\n\n第二十五条 县级以上人民政府应当在公园、广场等公共场所规划建设应急避难场所，配备相应设施，设置明显标识，并在公共媒体上向公众公布。\n\n第三十五条 地震发生后，居委会、村委会应立即组织居民疏散至应急避难场所，开展自救互救，维护秩序，配合专业救援力量工作，及时上报灾情。",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "doc_id": "c57e9bac42cb",
+  "collected_at": "2026-03-20",
+  "source_type": "policy"
+}

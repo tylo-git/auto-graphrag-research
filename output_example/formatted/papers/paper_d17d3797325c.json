@@ -1,0 +1,33 @@
+{
+  "formatted_id": "paper_d17d3797325c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness",
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "The mechanism of disaster capitalism and the failure to build community resilience: learning from the 2009 earthquake in L'Aquila, Italy",
+    "date": "2020-01-01",
+    "authority": "A. Imperiale, F. Vanclay",
+    "url": "10.1111/disa.12431",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Disasters. The Journal of Disaster Studies, Policy and Management",
+    "doi": "10.1111/disa.12431"
+  },
+  "content": {
+    "full_text": "This paper reflects on what materialised during recovery operations following the earthquake in L'Aquila, Italy, on 6 April 2009. Previous critiques have focused on the actions of the Government of Italy and the Department of Civil Protection (Protezione Civile), with little attention paid to the role of local authorities. This analysis sheds light on how the latter used emergency powers, the command‐and‐control approach, and top‐down planning to manage the disaster context, especially in terms of removal of rubble, implementing safety measures, and allocating temporary accommodation. It discusses how these arrangements constituted the mechanism via which ‘disaster capitalism’ took hold at the local and national level, and how it violated human rights, produced environmental and social impacts, hindered local communities from learning, transforming, and building resilience, and facilitated disaster capitalism and corruption. To make the disaster risk reduction and resilience paradigm more effective, a shift from centralised civil protection to decentralised, inclusive community empowerment systems is needed.",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

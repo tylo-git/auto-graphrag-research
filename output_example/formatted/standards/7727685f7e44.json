@@ -1,0 +1,30 @@
+{
+  "formatted_id": "7727685f7e44",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\7727685f7e44.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "GovernanceMeasure",
+    "CommunityAction"
+  ],
+  "metadata": {
+    "title": "社区应急避难场所建设规范",
+    "date": "2017-12-01",
+    "authority": "国家标准化管理委员会",
+    "url": "https://www.gb688.cn/bzgk/gb/newGbInfo?hcno=example",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "4 基本要求\n4.1 社区应急避难场所应满足所在社区的应急避难需求，能够容纳社区居民临时避难。\n4.2 场所应设置在安全区域，远离危险源，出入方便，适合人员临时居住。\n\n5 场所建设要求\n5.1 用地：利用公园、广场、学校操场、体育场等现有公共用地；\n5.2 面积：满足人均有效避难面积不少于1.5平方米；\n5.3 配套设施：供水点、临时卫生设施、照明设施、信息告知设施；\n5.4 标识：设置统一规格的应急避难场所指示标识。\n\n6 管理要求\n6.1 社区应指定专人负责避难场所日常管理；\n6.2 定期检查场所设施，确保完好可用；\n6.3 每年向公众告知避难场所位置和使用方法；\n6.4 结合社区演练，定期检验场所启用能力。",
+    "scope": "本标准规定了社区应急避难场所的建设要求，适用于城市社区应急避难场所的规划、建设和管理。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200">
+  <!-- Background -->
+  <rect x="0" y="0" width="2000" height="1200" fill="#FFFFFF" />
+
+  <!-- Main Container -->
+  <g transform="translate(50, 50)">
+    <!-- Left Sidebar (25% width) -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="475" height="1100" fill="#F0F2F6" stroke="#CCCCCC" stroke-width="1" rx="8" ry="8" />
+      
+      <!-- 1. KG Statistics Sidebar -->
+      <g transform="translate(20, 20)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E3A5F">知识图谱统计</text>
+        <g transform="translate(0, 40)">
+          <rect x="0" y="0" width="210" height="80" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="30" font-family="Arial, sans-serif" font-size="16" fill="#888888">节点数</text>
+          <text x="20" y="60" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4A90A4">2,156</text>
+          <rect x="225" y="0" width="210" height="80" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="245" y="30" font-family="Arial, sans-serif" font-size="16" fill="#888888">关系数</text>
+          <text x="245" y="60" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4A90A4">4,848</text>
+        </g>
+        <g transform="translate(0, 130)">
+          <rect x="0" y="0" width="210" height="80" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="30" font-family="Arial, sans-serif" font-size="16" fill="#888888">治理措施</text>
+          <text x="20" y="60" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4A90A4">448</text>
+          <rect x="225" y="0" width="210" height="80" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="245" y="30" font-family="Arial, sans-serif" font-size="16" fill="#888888">社区行动</text>
+          <text x="245" y="60" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4A90A4">452</text>
+        </g>
+      </g>
+
+      <!-- 2. Retrieval Mode Selector -->
+      <g transform="translate(20, 250)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A5F">检索模式</text>
+        <rect x="0" y="35" width="435" height="50" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+        <text x="20" y="65" font-family="Arial, sans-serif" font-size="18" fill="#333333">hybrid ▼</text>
+      </g>
+
+      <!-- 3. Phase Filter -->
+      <g transform="translate(20, 350)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A5F">治理阶段筛选</text>
+        <g transform="translate(0, 35)">
+          <rect x="0" y="0" width="90" height="40" fill="#E0E0E0" rx="20" ry="20" />
+          <text x="45" y="25" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">预防</text>
+          <rect x="100" y="0" width="90" height="40" fill="#E0E0E0" rx="20" ry="20" />
+          <text x="145" y="25" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">准备</text>
+          <rect x="200" y="0" width="90" height="40" fill="#E0E0E0" rx="20" ry="20" />
+          <text x="245" y="25" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">响应</text>
+          <rect x="300" y="0" width="90" height="40" fill="#E0E0E0" rx="20" ry="20" />
+          <text x="345" y="25" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle">恢复</text>
+        </g>
+      </g>
+
+      <!-- 4. Example Questions Panel -->
+      <g transform="translate(20, 450)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A5F">示例问题</text>
+        <g transform="translate(0, 35)">
+          <rect x="0" y="0" width="435" height="40" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="25" font-family="Arial, sans-serif" font-size="16" fill="#333333">老旧小区如何进行抗震加固？</text>
+          <rect x="0" y="50" width="435" height="40" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="75" font-family="Arial, sans-serif" font-size="16" fill="#333333">社区应急演练的具体步骤是什么？</text>
+          <rect x="0" y="100" width="435" height="40" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="125" font-family="Arial, sans-serif" font-size="16" fill="#333333">地震后如何组织紧急疏散？</text>
+          <rect x="0" y="150" width="435" height="40" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="175" font-family="Arial, sans-serif" font-size="16" fill="#333333">针对老年人的特殊应急措施有哪些？</text>
+          <rect x="0" y="200" width="435" height="40" fill="#FFFFFF" stroke="#CCCCCC" rx="8" ry="8" />
+          <text x="20" y="225" font-family="Arial, sans-serif" font-size="16" fill="#333333">积石山地震有哪些社区治理经验？</text>
+        </g>
+      </g>
+
+      <!-- 5. P-M-A Layer Visualization -->
+      <g transform="translate(20, 750)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A5F">P-M-A 知识图谱</text>
+        <g transform="translate(0, 35)">
+          <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#333333">政策层 (Policy)</text>
+          <rect x="0" y="30" width="435" height="20" fill="#E0E0E0" rx="10" ry="10" />
+          <rect x="0" y="30" width="180" height="20" fill="#4A90A4" rx="10" ry="10" />
+          <text x="435" y="20" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="end">PolicyDoc:22 | PolicyClause:189</text>
+
+          <text x="0" y="80" font-family="Arial, sans-serif" font-size="16" fill="#333333">措施层 (Measure)</text>
+          <rect x="0" y="90" width="435" height="20" fill="#E0E0E0" rx="10" ry="10" />
+          <rect x="0" y="90" width="320" height="20" fill="#E69F00" rx="10" ry="10" />
+          <text x="435" y="80" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="end">GovernanceMeasure:448</text>
+
+          <text x="0" y="140" font-family="Arial, sans-serif" font-size="16" fill="#333333">行动层 (Action)</text>
+          <rect x="0" y="150" width="435" height="20" fill="#E0E0E0" rx="10" ry="10" />
+          <rect x="0" y="150" width="360" height="20" fill="#009E73" rx="10" ry="10" />
+          <text x="435" y="140" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="end">CommunityAction:452</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Main Panel (75% width) -->
+    <g transform="translate(500, 0)">
+      <rect x="0" y="0" width="1400" height="1100" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="8" ry="8" />
+      
+      <!-- Header -->
+      <g transform="translate(40, 40)">
+        <text x="0" y="30" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#1E3A5F">社区地震治理 Graph RAG 智能问答系统</text>
+        <text x="0" y="70" font-family="Arial, sans-serif" font-size="20" fill="#333333">基于P-M-A（政策-措施-行动）知识图谱，提供结构化的社区地震治理决策支持</text>
+        <text x="0" y="110" font-family="Arial, sans-serif" font-size="16" fill="#888888">2,156 个节点 | 4,848 条关系 | 15 种实体类型 | 15 种关系类型</text>
+      </g>
+
+      <!-- Chat History -->
+      <g transform="translate(40, 150)">
+        <!-- User Bubble -->
+        <g transform="translate(1320, 0)">
+          <rect x="-600" y="0" width="600" height="60" fill="#4A90A4" rx="20" ry="20" />
+          <text x="-580" y="35" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">老旧住宅建筑抗震加固有哪些具体措施和政策依据？</text>
+        </g>
+
+        <!-- 6. Structured Response with Evidence -->
+        <g transform="translate(0, 80)">
+          <rect x="0" y="0" width="800" height="200" fill="#FFFFFF" stroke="#CCCCCC" rx="20" ry="20" />
+          <text x="30" y="40" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">【政策依据】</text>
+          <text x="30" y="80" font-family="Arial, sans-serif" font-size="18" fill="#333333">- 《建设工程抗震管理条例》...</text>
+          <text x="30" y="120" font-family="Arial, sans-serif" font-size="18" fill="#333333">- 《建筑抗震鉴定标准》...</text>
+          <text x="30" y="160" font-family="Arial, sans-serif" font-size="18" fill="#333333">- 国家推进农村房屋抗震改造政策...</text>
+        </g>
+
+        <!-- 7. Confidence Score with Color Coding -->
+        <g transform="translate(0, 300)">
+          <rect x="0" y="0" width="500" height="40" fill="#009E73" rx="20" ry="20" opacity="0.2" />
+          <text x="20" y="25" font-family="Arial, sans-serif" font-size="16" fill="#009E73" font-weight="bold">置信度: 95% | 图谱路径: 10 | 文本片段: 5 | 耗时: 18.1秒</text>
+        </g>
+
+        <!-- 8. Expandable Evidence Panel (Tabs) -->
+        <g transform="translate(0, 360)">
+          <text x="0" y="20" font-family="Arial, sans-serif" font-size="18" fill="#4A90A4" font-weight="bold">查看检索证据详情 ▼</text>
+          <g transform="translate(0, 40)">
+            <rect x="0" y="0" width="1320" height="400" fill="#F9F9F9" stroke="#CCCCCC" rx="8" ry="8" />
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="150" height="50" fill="#FFFFFF" stroke="#CCCCCC" />
+              <text x="75" y="30" font-family="Arial, sans-serif" font-size="18" fill="#4A90A4" font-weight="bold" text-anchor="middle">图谱路径</text>
+              <rect x="150" y="0" width="150" height="50" fill="#E0E0E0" stroke="#CCCCCC" />
+              <text x="225" y="30" font-family="Arial, sans-serif" font-size="18" fill="#888888" text-anchor="middle">文本来源</text>
+              <rect x="300" y="0" width="150" height="50" fill="#E0E0E0" stroke="#CCCCCC" />
+              <text x="375" y="30" font-family="Arial, sans-serif" font-size="18" fill="#888888" text-anchor="middle">查询分类</text>
+            </g>
+            
+            <!-- 9. Graph Path Display -->
+            <g transform="translate(30, 80)">
+              <text x="0" y="30" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">路径 1 (phase_to_action):</text>
+              <text x="0" y="70" font-family="Arial, sans-serif" font-size="18" fill="#333333">预防 → 老旧住宅建筑抗震加固 → 实施原地抗震加固</text>
+              <text x="0" y="120" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">路径 2 (phase_to_action):</text>
+              <text x="0" y="160" font-family="Arial, sans-serif" font-size="18" fill="#333333">预防 → 辖区建筑安全排查 → 定期建筑安全排查行动</text>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- 10. Chat Input -->
+      <g transform="translate(40, 980)">
+        <rect x="0" y="0" width="1320" height="60" fill="#FFFFFF" stroke="#CCCCCC" rx="30" ry="30" />
+        <text x="30" y="35" font-family="Arial, sans-serif" font-size="18" fill="#888888">请输入您关于社区地震治理的问题...</text>
+      </g>
+
+      <!-- Footer -->
+      <g transform="translate(40, 1060)">
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="16" fill="#888888">对话轮次: 3 | 数据来源: P-M-A知识图谱 + FAISS向量库</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Annotations -->
+  <g transform="translate(50, 50)">
+    <!-- 1. KG Statistics Sidebar -->
+    <circle cx="20" cy="20" r="15" fill="#D55E00" />
+    <text x="20" y="25" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">1</text>
+    <line x1="35" y1="20" x2="50" y2="20" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 2. Retrieval Mode Selector -->
+    <circle cx="20" cy="270" r="15" fill="#D55E00" />
+    <text x="20" y="275" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">2</text>
+    <line x1="35" y1="270" x2="50" y2="270" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 3. Phase Filter -->
+    <circle cx="20" cy="370" r="15" fill="#D55E00" />
+    <text x="20" y="375" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">3</text>
+    <line x1="35" y1="370" x2="50" y2="370" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 4. Example Questions Panel -->
+    <circle cx="20" cy="470" r="15" fill="#D55E00" />
+    <text x="20" y="475" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">4</text>
+    <line x1="35" y1="470" x2="50" y2="470" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 5. P-M-A Layer Visualization -->
+    <circle cx="20" cy="770" r="15" fill="#D55E00" />
+    <text x="20" y="775" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">5</text>
+    <line x1="35" y1="770" x2="50" y2="770" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 6. Structured Response with Evidence -->
+    <circle cx="540" cy="230" r="15" fill="#D55E00" />
+    <text x="540" y="235" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">6</text>
+    <line x1="525" y1="230" x2="500" y2="230" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 7. Confidence Score with Color Coding -->
+    <circle cx="540" cy="470" r="15" fill="#D55E00" />
+    <text x="540" y="475" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">7</text>
+    <line x1="525" y1="470" x2="500" y2="470" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 8. Expandable Evidence Panel (Tabs) -->
+    <circle cx="540" cy="550" r="15" fill="#D55E00" />
+    <text x="540" y="555" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">8</text>
+    <line x1="525" y1="550" x2="500" y2="550" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 9. Graph Path Display -->
+    <circle cx="570" cy="670" r="15" fill="#D55E00" />
+    <text x="570" y="675" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">9</text>
+    <line x1="555" y1="670" x2="530" y2="670" stroke="#D55E00" stroke-width="2" />
+
+    <!-- 10. Chat Input -->
+    <circle cx="540" cy="1010" r="15" fill="#D55E00" />
+    <text x="540" y="1015" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">10</text>
+    <line x1="525" y1="1010" x2="500" y2="1010" stroke="#D55E00" stroke-width="2" />
+  </g>
+</svg>

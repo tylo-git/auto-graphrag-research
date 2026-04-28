@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_d27352f08051",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "成都社区防震减灾演练：5000人有序疏散完成",
+    "date": "2023-05-12",
+    "authority": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/sh/2023/05-12/10007001.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "中国新闻网成都5月12日电 在第十五个全国防灾减灾日来临之际，成都市多个社区联合开展大规模地震应急疏散演练，共5000余名社区居民参与，演练全程历时约12分钟，所有人员有序疏散至指定避难场所。\n\n本次演练由街道办事处统一指挥，各社区居委会负责组织实施。演练内容包括：地震预警信号发出后居民就地避险、主震结束后按楼栋有序疏散、在避难场所进行点名确认、志愿救援队模拟搜救演练等环节。\n\n现场指挥人员介绍，本次演练重点针对老年人、残障人员等特殊群体，为其设置了专门的疏散通道和帮扶志愿者，确保特殊群体能够安全及时疏散。\n\n社区居委会负责人表示，演练结束后将对暴露的问题进行总结，并修订完善社区应急预案，以持续提高社区地震应急能力。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

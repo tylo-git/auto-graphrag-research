@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_c626b61c0e63",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "农村社区地震防灾能力现状与提升对策研究",
+    "date": "2022-06-01",
+    "authority": "高虹, 张明珠, 刘宏伟",
+    "url": "10.3969/j.issn.2095-3305.2022.06.003",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "农业灾害研究",
+    "doi": "10.3969/j.issn.2095-3305.2022.06.003"
+  },
+  "content": {
+    "full_text": "本文通过问卷调查和实地访谈，对西部地震高发省份（四川、云南、甘肃）农村社区地震防灾能力现状进行了调查评估。研究发现，农村社区普遍存在防灾意识薄弱、技能培训缺乏、建筑质量差等问题，提出了因地制宜的农村社区防震减灾能力提升对策。",
+    "scope": "农村社区, 地震防灾能力, 西部地区, 提升对策",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

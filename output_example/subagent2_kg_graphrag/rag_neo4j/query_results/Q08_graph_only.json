@@ -1,0 +1,149 @@
+{
+  "question": "社区如何开展震后初步搜救？",
+  "answer": "【政策依据】\n- 村（居）委员会有责任协助做好地震灾害预防、制定社区应急预案并组织居民开展自救互救训练和应急演练（中华人民共和国防震减灾法（修订草案） 第十五条）【中华人民共和国防震减灾法（修订草案） 第十五条】。\n\n【治理措施】\n- 制定并启用社区层面的地震应急预案，作为震后行动的组织基础（制定地震应急预案（社区层面））【制定地震应急预案（社区层面）】。  \n- 建立社区应急准备体系，提升社区资源与制度能力，用于支持震后初期响应（社区应急准备措施）【社区应急准备措施】。  \n- 在组织架构上推行以社区为核心的扁平化应急协调机制，便于快速决策与资源调度（汶川地震案例示范）【汶川地震 案例】。  \n- 定期评估和改进预案执行情况，确保震后搜救等措施能落地并持续优化（泸定地震案例示范）【泸定地震 案例】。\n\n【社区行动】\n基于上述政策与治理措施，社区在震后初步搜救中应当聚焦以下行为（均以现有证据为依据）：\n1. 立即按照已制定的社区地震应急预案开展组织与分工，启动社区响应（制定地震应急预案（社区层面））【制定地震应急预案（社区层面）】。  \n2. 组织已接受过自救互救训练的居民开展就近的自救与互救行动，优先实施能够在社区内部完成的初步搜救与救助（中华人民共和国防震减灾法（修订草案） 第十五条）【中华人民共和国防震减灾法（修订草案） 第十五条】。  \n3. 通过社区为核心的扁平化协调机制，快速与街道、应急管理部门和专业救援力量对接，做到信息、人员与物资的快速流转（汶川地震 案例示范）【汶川地震 案例】。  \n4. 在初期行动后尽快评估预案执行效果，并据此调整组织与行动（泸定地震 案例示范）【泸定地震 案例】。\n\n执行步骤（高层次、基于证据）\n- 步骤1：立即按社区应急预案启动响应，明确指挥点与联络人，动员预案中已训练的居民队伍展开就近互救（制定地震应急预案（社区层面）；中华人民共和国防震减灾法（修订草案） 第十五条）【制定地震应急预案（社区层面）】【中华人民共和国防震减灾法（修订草案） 第十五条】。  \n- 步骤2：利用社区为核心的扁平化协调机制，向上对接街道/区县应急体系并接收专业救援支援，向内协调邻里力量与可用物资（汶川地震 案例示范）【汶川地震 案例】。  \n- 步骤3：组织已训练人员进行现场自救互救行动（在确保自身安全的前提下），并对行动效果与存在问题进行简要记录与上报（中华人民共和国防震减灾法（修订草案） 第十五条；泸定地震 案例示范）【中华人民共和国防震减灾法（修订草案） 第十五条】【泸定地震 案例】。  \n- 步骤4：在条件允许时评估预案执行情况、总结教训并调整社区预案与训练计划，以提升下一次响应能力（泸定地震 案例示范；社区应急准备措施）【泸定地震 案例】【社区应急准备措施】。\n\n证据与适用范围说明\n- 以上建议严格依据知识图谱检索到的政策条款、治理措施与历史案例证据整理（见所引来源）。对于具体的战术层面操作（例如具体搜寻技术、专业伤员分类与抢救技术、危险区域排查与结构稳固方法、重物抬举与专业器械使用等），当前检索到的证据不足，无法在本回答中提供详细操作规范。建议在实施时结合专业救援机构的操作规范与技术手册，并听从应急管理和专业搜救队伍的指挥（证据不足—需专业技术资料）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '震后初步搜救' OR m.description CONTAINS '震后初步搜救' OR m.name CONTAINS '搜救队伍组建' OR m.description CONTAINS '搜救队伍组建' OR m.name CONTAINS '安全评估' OR m.description CONTAINS '安全评估' OR m.name CONTAINS '现场急救' OR m.description CONTAINS '现场急救') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_preparedness_01",
+          "measure_name": "社区应急准备措施",
+          "measure_desc": "框架整合了社区层面的准备措施以提升不同资源与制度能力社区的抗灾准备水平。",
+          "priority": null,
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_foster_long_term_dialogue_01",
+          "measure_name": "促进科学、政策与社区之间的长期对话",
+          "measure_desc": "强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。",
+          "priority": null,
+          "phase": "准备",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_village_plan_01",
+          "measure_name": "制定地震应急预案（社区层面）",
+          "measure_desc": "村（居）委员会制定地震应急预案。",
+          "priority": null,
+          "phase": "准备",
+          "category": "应急预案与演练"
+        }
+      ],
+      "execution_time_ms": 16.1
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_evacuation_layout_optimization_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 1,
+      "sample_results": [
+        {
+          "measure_id": "measure_village_plan_01",
+          "measure_name": "制定地震应急预案（社区层面）",
+          "clause_id": "clause_15",
+          "clause_text": "村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。",
+          "clause_number": "第十五条",
+          "doc_id": "policy_doc_fangzhen_01",
+          "doc_title": "中华人民共和国防震减灾法（修订草案）",
+          "doc_type": "law"
+        }
+      ],
+      "execution_time_ms": 13.4
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "case_name": "汶川地震",
+          "magnitude": null,
+          "location": "汶川",
+          "date": null,
+          "demonstrated_actions": [
+            "建立社区为核心的扁平化应急协调机制"
+          ]
+        },
+        {
+          "case_name": "泸定地震",
+          "magnitude": "M6.8",
+          "location": "泸定",
+          "date": "2022",
+          "demonstrated_actions": [
+            "评估社区防灾减灾预案执行情况"
+          ]
+        }
+      ],
+      "execution_time_ms": 6.5
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '震后初步搜救' OR m.description CONTAINS '震后初步搜救' OR m.name CONTAINS '搜救队伍组建' OR m.description CONTAINS '搜救队伍组建' OR m.name CONTAINS '安全评估' OR m.description CONTAINS '安全评估' OR m.name CONTAINS '现场急救' OR m.description CONTAINS '现场急救') AND ph.name IN ['准备', '响应']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (16.1ms)\n  Sample 1: {\"measure_id\": \"measure_preparedness_01\", \"measure_name\": \"社区应急准备措施\", \"measure_desc\": \"框架整合了社区层面的准备措施以提升不同资源与制度能力社区的抗灾准备水平。\", \"priority\": null, \"phase\": \"准备\", \"category\": \"应急预案与演练\"}\n  Sample 2: {\"measure_id\": \"measure_foster_long_term_dialogue_01\", \"measure_name\": \"促进科学、政策与社区之间的长期对话\", \"measure_desc\": \"强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。\", \"priority\": null, \"phase\": \"准备\", \"category\":\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\", \"measure_kg_construction_01\", \"measure_evacuation_distribution_assessment_01\", \"measure_evacuation_layout_optimization_01\", \"measure_community_loss_estimation_01\", \"measure_cbr_decision_support_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 1 records (13.4ms)\n  Sample 1: {\"measure_id\": \"measure_village_plan_01\", \"measure_name\": \"制定地震应急预案（社区层面）\", \"clause_id\": \"clause_15\", \"clause_text\": \"村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。\", \"clause_number\": \"第\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_preparedness_01\", \"measure_foster_long_term_dialogue_01\", \"measure_village_plan_01\", \"measure_evaluation_of_plan_execution_01\", \"measure_flatten_coordination_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 2 records (6.5ms)\n  Sample 1: {\"case_name\": \"汶川地震\", \"magnitude\": null, \"location\": \"汶川\", \"date\": null, \"demonstrated_actions\": [\"建立社区为核心的扁平化应急协调机制\"]}\n  Sample 2: {\"case_name\": \"泸定地震\", \"magnitude\": \"M6.8\", \"location\": \"泸定\", \"date\": \"2022\", \"demonstrated_actions\": [\"评估社区防灾减灾预案执行情况\"]}",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_village_plan_01",
+        "name": "制定地震应急预案（社区层面）"
+      },
+      "clause": {
+        "id": "clause_15",
+        "text": "村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。",
+        "number": "第十五条"
+      },
+      "document": {
+        "id": "policy_doc_fangzhen_01",
+        "title": "中华人民共和国防震减灾法（修订草案）",
+        "type": "law"
+      }
+    },
+    {
+      "type": "case_evidence",
+      "case": "汶川地震",
+      "magnitude": null,
+      "location": "汶川",
+      "actions": [
+        "建立社区为核心的扁平化应急协调机制"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "泸定地震",
+      "magnitude": "M6.8",
+      "location": "泸定",
+      "actions": [
+        "评估社区防灾减灾预案执行情况"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "preparedness",
+      "response"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "社区",
+      "震后初步搜救",
+      "搜救队伍组建",
+      "安全评估",
+      "现场急救",
+      "通讯联络",
+      "疏散引导",
+      "被困人员识别"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match Community nodes -> Response Measure nodes (安全评估, 人员组织, 通讯, 疏散, 伤员处置) -> Action nodes (现场搜索路径、清障、初级救护、转运、信息上报)。"
+  },
+  "confidence": 0.86,
+  "mode": "graph_only",
+  "latency_seconds": 33.54
+}

@@ -1,0 +1,200 @@
+{
+  "question": "老旧小区建筑抗震鉴定的流程是什么？",
+  "answer": "【政策依据】\n- 抗震鉴定应遵循国家标准和法律法规：建筑抗震鉴定按《建筑抗震鉴定标准》规定进行，并受《建设工程抗震管理条例》《地震安全性评价管理条例》等法规约束。（《建筑抗震鉴定标准》；《建设工程抗震管理条例》；《地震安全性评价管理条例》）\n\n【治理措施】\n- 已有面向老旧小区的技术体系与改造方案研究，为鉴定后处置（如加固改造）提供技术依据与经济适用方案支持（例如对北京、上海、成都典型小区的实地评估提出的方案）。（抗震加固改造技术体系与经济适用加固方案）\n\n【社区行动】\n- 鉴定结果应纳入社区风险档案；对鉴定不达标的建筑，居委会应督促产权方组织加固改造。社区在组织落实时可作为联系产权方、督促改造、维护档案的执行主体。 （《建筑抗震鉴定标准》）\n- 在地震发生时，社区组织（如村委会、居委会）承担组织居民紧急自救互救与上报工作，体现社区在防灾减灾中的动员与处置角色，但检索证据未显示社区在鉴定流程中的具体职责分工与操作表单。（一般居民: 村委会组织村民搜救并上报；群众自救与互救；知识图谱检索未返回具体社区操作步骤）\n\n【执行步骤】\n根据《建筑抗震鉴定标准》检索到的规定，可概括为三个主要步骤（证据依据明确的流程）：\n1. 收集原始资料：搜集建筑的勘察报告、施工和竣工验收等相关原始资料作为鉴定依据。（《建筑抗震鉴定标准》）\n2. 现场调查：调查建筑现状，包括结构布置与构件、结构与非结构构件的损伤状况等现场情况。（《建筑抗震鉴定标准》）\n3. 综合分析：根据所搜集的资料，按标准对建筑进行综合抗震能力分析，出具鉴定结论与处置建议。（《建筑抗震鉴定标准》）\n\n补充说明与证据不足提示：\n- 上述为检索证据中明确记录的鉴定流程与社区应用要点（见《建筑抗震鉴定标准》）。（《建筑抗震鉴定标准》）\n- 知识图谱中检索到的治理措施（如“抗震加固改造技术体系与经济适用加固方案”）表明存在针对老旧小区的评估与加固方案研究，但图谱检索未返回针对鉴定流程的逐步操作表、具体责任单位清单、鉴定表格或时间节点等实施细则，无法在此列出更细化的执行清单或表格样式。（抗震加固改造技术体系与经济适用加固方案；知识图谱检索结果未返回具体操作步骤）\n\n如果您需要更详细的执行清单（如鉴定表格样式、责任单位与审批流程、典型时间节点），我可以基于相关标准和条例为您检索或梳理该类细目（但需进一步检索更详尽的法规或实施细则）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧小区' OR m.description CONTAINS '老旧小区' OR m.name CONTAINS '建筑抗震鉴定' OR m.description CONTAINS '建筑抗震鉴定' OR m.name CONTAINS '鉴定流程' OR m.description CONTAINS '鉴定流程' OR m.name CONTAINS '抗震能力评估' OR m.description CONTAINS '抗震能力评估' OR m.name CONTAINS '鉴定结论与处置建议' OR m.description CONTAINS '鉴定结论与处置建议') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_retrofit_technical_system_01",
+          "measure_name": "抗震加固改造技术体系与经济适用加固方案",
+          "measure_desc": "提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。",
+          "priority": "high",
+          "phase": "预防",
+          "category": "建筑抗震设防"
+        },
+        {
+          "measure_id": "measure_retrofit_technical_system_01",
+          "measure_name": "抗震加固改造技术体系与经济适用加固方案",
+          "measure_desc": "提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "建筑抗震设防"
+        }
+      ],
+      "execution_time_ms": 29.5
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 180.2
+    },
+    {
+      "step_name": "Building-specific: measures for '老旧小区住宅楼'",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '老旧小区住宅楼'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 56.7
+    },
+    {
+      "step_name": "Building-specific: measures for '砖混结构'",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '砖混结构'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 15.7
+    },
+    {
+      "step_name": "Population-specific: actions for '居民'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 5,
+      "sample_results": [
+        {
+          "population": "一般居民",
+          "action_name": "村委会组织村民搜救并上报",
+          "action_desc": "地震发生后，村委会和村干部第一时间组织村民救援被埋人员，并向上级报告灾情",
+          "performers": [
+            "村委会",
+            "村干部"
+          ]
+        },
+        {
+          "population": "一般居民",
+          "action_name": "群众自救与互救",
+          "action_desc": "群众在专业救援到达前开展自救互救，成功救出大量被埋人员",
+          "performers": [
+            "社区居民委员会"
+          ]
+        },
+        {
+          "population": "一般居民",
+          "action_name": "宗教场所与宗教人士协助组织与动员",
+          "action_desc": "清真寺及宗教人士在应急响应中发挥组织凝聚作用，协助动员社区参与救援与安置",
+          "performers": [
+            "清真寺/宗教人士"
+          ]
+        }
+      ],
+      "execution_time_ms": 20.5
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 20.0
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '老旧小区' OR m.description CONTAINS '老旧小区' OR m.name CONTAINS '建筑抗震鉴定' OR m.description CONTAINS '建筑抗震鉴定' OR m.name CONTAINS '鉴定流程' OR m.description CONTAINS '鉴定流程' OR m.name CONTAINS '抗震能力评估' OR m.description CONTAINS '抗震能力评估' OR m.name CONTAINS '鉴定结论与处置建议' OR m.description CONTAINS '鉴定结论与处置建议') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 2 records (29.5ms)\n  Sample 1: {\"measure_id\": \"measure_retrofit_technical_system_01\", \"measure_name\": \"抗震加固改造技术体系与经济适用加固方案\", \"measure_desc\": \"提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。\", \"priority\": \"high\", \"phase\":\n  Sample 2: {\"measure_id\": \"measure_retrofit_technical_system_01\", \"measure_name\": \"抗震加固改造技术体系与经济适用加固方案\", \"measure_desc\": \"提出适合城市老旧小区的抗震加固改造技术体系，并基于北京、上海、成都三个典型小区的实地评估提出经济适用的加固改造方案。\", \"priority\": \"high\", \"phase\":\n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 0 records (180.2ms)\n\n──────────────────────────────────────────────────\nStep 3: Building-specific: measures for '老旧小区住宅楼'\nCypher: MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '老旧小区住宅楼'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5\nResults: 0 records (56.7ms)\n\n──────────────────────────────────────────────────\nStep 4: Building-specific: measures for '砖混结构'\nCypher: MATCH (m:GovernanceMeasure)-[:APPLIES_TO_BUILDING]->(b:BuildingType)\nWHERE b.name CONTAINS '砖混结构'\nOPTIONAL MATCH (m)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nRETURN b.name AS building, m.name AS measure_name, m.description AS measure_desc,\n       collect(DISTINCT a.name) AS actions\nLIMIT 5\nResults: 0 records (15.7ms)\n\n──────────────────────────────────────────────────\nStep 5: Population-specific: actions for '居民'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 5 records (20.5ms)\n  Sample 1: {\"population\": \"一般居民\", \"action_name\": \"村委会组织村民搜救并上报\", \"action_desc\": \"地震发生后，村委会和村干部第一时间组织村民救援被埋人员，并向上级报告灾情\", \"performers\": [\"村委会\", \"村干部\"]}\n  Sample 2: {\"population\": \"一般居民\", \"action_name\": \"群众自救与互救\", \"action_desc\": \"群众在专业救援到达前开展自救互救，成功救出大量被埋人员\", \"performers\": [\"社区居民委员会\"]}\n\n──────────────────────────────────────────────────\nStep 6: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_retrofit_technical_system_01\", \"measure_retrofit_technical_system_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (20.0ms)",
+  "evidence": [
+    {
+      "type": "population_specific",
+      "population": "一般居民",
+      "action": "村委会组织村民搜救并上报",
+      "description": "地震发生后，村委会和村干部第一时间组织村民救援被埋人员，并向上级报告灾情",
+      "performers": [
+        "村委会",
+        "村干部"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "一般居民",
+      "action": "群众自救与互救",
+      "description": "群众在专业救援到达前开展自救互救，成功救出大量被埋人员",
+      "performers": [
+        "社区居民委员会"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "一般居民",
+      "action": "宗教场所与宗教人士协助组织与动员",
+      "description": "清真寺及宗教人士在应急响应中发挥组织凝聚作用，协助动员社区参与救援与安置",
+      "performers": [
+        "清真寺/宗教人士"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "一般居民",
+      "action": "村委会与村民自救互救行动",
+      "description": "在专业救援到达前，村委会干部和村民组织开展废墟搜救，实施自救互救，成功搜救出幸存者。",
+      "performers": [
+        "村委会",
+        "志愿者组织"
+      ]
+    },
+    {
+      "type": "population_specific",
+      "population": "一般居民",
+      "action": "寺庙作为临时避难点",
+      "description": "藏区寺庙在地震应急中成为居民聚集和临时避难场所，发挥重要作用。",
+      "performers": [
+        "寺庙/宗教场所"
+      ]
+    }
+  ],
+  "text_contexts": [
+    {
+      "text": "1.0.3 现有建筑的抗震鉴定，应按下列步骤进行：\n（1）搜集建筑的勘察报告、施工和竣工验收的相关原始资料；\n（2）调查建筑现状，包括建筑结构的布置与构件，结构和非结构构件的损伤状况等；\n（3）根据所搜集的资料，按本标准进行综合抗震能力分析。\n\n社区应用要点：\n（1）老旧住宅建筑须按本标准进行抗震鉴定，优先排查A类建筑（建于1981年前）；\n（2）对鉴定不达标的建筑，居委会应督促产权方进行加固改造",
+      "title": "建筑抗震鉴定标准",
+      "score": 0.7070468664169312
+    },
+    {
+      "text": "针对中国大量建于1980年代以前的老旧住宅建筑，本文建立了系统的抗震性能评估方法，并提出了适合城市老旧小区的抗震加固改造技术体系。通过对北京、上海、成都三个城市典型老旧小区的实地评估，提出了经济适用的加固改造方案。",
+      "title": "老旧小区抗震性能评估与加固改造策略研究",
+      "score": 0.5699206590652466
+    },
+    {
+      "text": "3.1 建筑抗震设防分类\n建筑按其使用功能的重要性分为甲、乙、丙、丁四个抗震设防类别：\n甲类建筑：重大建筑工程和地震时可能发生严重次生灾害的建筑；\n乙类建筑：地震时使用功能不能中断或需尽快恢复的建筑（如学校、医院）；\n丙类建筑：大量的一般建筑（居住建筑）；\n丁类建筑：次要建筑。\n\n4.1 场地选择\n建筑场地类别根据土层等效剪切波速和场地覆盖层厚度划分为Ⅰ、Ⅱ、Ⅲ、Ⅳ类。\n\n12.1 隔震设计一般规",
+      "title": "建筑抗震设计规范",
+      "score": 0.5470955967903137
+    },
+    {
+      "text": "建设工程抗震管理条例\n（中华人民共和国国务院令第744号 2021年7月19日发布）\n\n第一章 总则\n第一条 为了提高建设工程抗震防灾能力，降低地震灾害风险，保障人民群众生命财产安全，根据《中华人民共和国防震减灾法》等有关法律，制定本条例。\n\n第二条 在中华人民共和国境内从事建设工程抗震勘察、设计、施工、鉴定、加固、维护等活动及其监督管理，适用本条例。\n\n第三条 建设工程抗震管理应当遵循以人为本、",
+      "title": "建设工程抗震管理条例",
+      "score": 0.4753965735435486
+    },
+    {
+      "text": "地震安全性评价管理条例\n（中华人民共和国国务院令第323号 2001年11月26日发布）\n\n第一条 为了加强对地震安全性评价工作的管理，防御与减轻地震灾害，保护人民生命和财产安全，制定本条例。\n\n第二条 在中华人民共和国境内从事地震安全性评价活动，必须遵守本条例。\n\n第三条 本条例所称地震安全性评价，是指对工程场地及其周围的地震活动与地震地质环境的调查分析、地震危险性分析、设计地震动参数确定以及地",
+      "title": "地震安全性评价管理条例",
+      "score": 0.4577387571334839
+    }
+  ],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "top_down",
+    "key_entities": [
+      "老旧小区",
+      "建筑抗震鉴定",
+      "鉴定流程",
+      "抗震能力评估",
+      "鉴定结论与处置建议"
+    ],
+    "building_types": [
+      "老旧小区住宅楼",
+      "砖混结构",
+      "框架结构"
+    ],
+    "population_groups": [
+      "居民"
+    ],
+    "cypher_hints": "查找从政策/规范节点（如抗震鉴定标准）到措施节点（调查、加固建议）再到具体行动节点（现场勘查、结构检测、评估报告、加固实施、验收）的路径；匹配节点序列：发起->初步调查->详查检测->抗震评估->出具鉴定结论->制定处置方案->实施加固/修复->竣工验收。"
+  },
+  "confidence": 0.45,
+  "mode": "hybrid",
+  "latency_seconds": 30.94
+}

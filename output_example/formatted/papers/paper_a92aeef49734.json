@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_a92aeef49734",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "城市社区地震应急预案质量评估研究",
+    "date": "2021-04-15",
+    "authority": "孙磊, 吴晓燕",
+    "url": "10.16265/j.cnki.issn1003-3033.2021.04.018",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "中国安全科学学报",
+    "doi": "10.16265/j.cnki.issn1003-3033.2021.04.018"
+  },
+  "content": {
+    "full_text": "本文建立了城市社区地震应急预案质量评估指标体系，从预案内容完整性、可操作性、动态更新机制等维度对100份城市社区地震应急预案进行了评估分析。研究发现，目前社区预案存在针对性不足、演练频率低、特殊群体考虑不充分等问题，并提出了改进建议。",
+    "scope": "社区, 地震应急预案, 质量评估, 特殊群体",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

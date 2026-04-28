@@ -1,0 +1,101 @@
+{
+  "question": "社区老年人和残障人员的应急准备措施？",
+  "answer": "总体说明：可用的知识图谱检索证据非常有限。检索返回了两条与“向社区转化的政策设计原则”和“社区层面韧性努力”相关的措施记录，但未检索到具体的政策条款、面向老年人/残障人员的社区行动或案例细节。因此无法基于证据给出具体、经检验的应急准备清单或操作表。以下回答严格基于检索到的证据并标注来源；对于证据不足之处也明确指出并提出后续检索建议。\n\n【政策依据】\n- 文献识别出“政策设计原则（提升政策向社区行动的转化）”，指出有三项可改善国家抗震准备政策向社区层面转化的政策设计原则，并指出“转化差距”在不同国家间显著差异，受治理分权等因素影响（措施：政策设计原则（提升政策向社区行动的转化））。（measure_policy_design_principles_translation_01）\n- 评审中将“社区层面韧性努力（community-based resilience efforts）”列为准备阶段的重要组成部分，表明在准备阶段应重视社区层面的举措和能力建设（措施：community-based resilience efforts）。（measure_community_based_resilience_01）\n- 检索未返回与上述措施直接对应的政策文件或条款（未找到PolicyDocument/PolicyClause记录，见Cypher查询 Step2 结果），因此不能引用具体政策文本作为依据。（Cypher查询结果 Step2）\n\n【治理措施】\n（基于检索到的措施名称与描述，限于高层次说明）\n- 将国家/上级政策通过明确的设计原则转化为社区可执行的措施（即“把政策设计原则用于向社区转化”），这是被文献识别出的路径之一（措施：政策设计原则（提升政策向社区行动的转化））。（measure_policy_design_principles_translation_01）\n- 在社区层面发展和支持面向整体社区的韧性建设工作，作为准备阶段的关键举措；该类工作为后续具体面向弱势群体（如老年人、残障人员）的准备工作提供框架与平台（措施：community-based resilience efforts）。（measure_community_based_resilience_01）\n- 检索未发现专门列明的、面向老年人或残障人员的具体治理措施条目或范例（未找到对应的CommunityAction或PolicyClause记录，见Cypher查询 Step3/Step4/Step2 结果），因此无法从治理措施层面列出经证据支持的具体条款或规范。（Cypher查询结果 Step3/Step4/Step2）\n\n【社区行动】\n- 检索未返回任何明确标注“面向老年人（elderly）”或“面向残障人员（people_with_disabilities）”的社区行动记录，故无法基于知识图谱证据列出社区层面已有的具体行动、组织执行者或成功案例。（Cypher查询结果 Step3/Step4/Step5）\n- 由于缺乏检索到的案例或行动示范，当前资料不足以证明哪些具体社区活动（如特殊撤离通道、陪同志愿者名单、无障碍避难点、定向通知系统等）在实践中已经实施或经评估有效。必须补充具体行动记录或案例研究，方能给出证据化的社区行动清单。（Cypher查询结果 Step3/Step4/Step5）\n\n【执行步骤】（基于现有措施的高层次导向，和为获得具体证据应采取的后续步骤）\n- 将政策向社区转化的工作具体化：依据“政策设计原则（提升政策向社区行动的转化）”的框架，开展政策梳理与下沉实施的工作（步骤需由政策制定/社区治理机构制定具体条款）（measure_policy_design_principles_translation_01）。——说明：当前知识图谱未提供这些具体条款，需补检或由主管单位制定（Cypher查询结果 Step2）。\n- 在社区层面建立或扩展“社区韧性”平台，用以汇聚资源、培训志愿者并作为后续制定面向老年人和残障人员具体措施的载体（依据：community-based resilience efforts）（measure_community_based_resilience_01）。\n- 补充并检索针对性证据：建议运行针对性Cypher查询以获取CommunityAction、PolicyClause、CaseStudy中明确针对“elderly”和“people_with_disabilities”的条目；示例检索目标包括（1）CommunityAction 标记为目标人群为老年人/残障人员，（2）PolicyDocument 中包含专门条款，（3）CaseStudy 显示已实施的具体措施。当前这些查询（Step3/Step4/Step5）未返回记录，因此需补充数据源或扩展检索范围。（Cypher查询结果 Step3/Step4/Step5）\n- 若需尽快制定社区层面的操作方案，建议开展本地调研以收集实地实践与组织名录（社区居委、社会工作站、残联、老龄办、志愿者组织等），并依据调研结果将上文“政策设计原则”和“社区韧性努力”具体化为面向老年人/残障人员的步骤（注意：这一实施性细化超出当前知识图谱已检索证据范围，需额外数据或调研支持）。（依据：检索结果中未找到相应行动或案例，需补充证据；见Cypher查询 Step3/Step4/Step5）\n\n结论（证据可得性声明）\n- 可引用的知识图谱证据仅支持两条高层次措施/概念：政策设计原则用于向社区转化，以及社区层面韧性努力（measure_policy_design_principles_translation_01；measure_community_based_resilience_01）。\n- 当前检索未返回针对老年人或残障人员的具体社区应急准备措施、政策条款或案例，因此无法在证据基础上直接给出具体的操作清单或步骤。若您希望获得可执行的、面向老年人和残障人员的具体准备措施，请授权我进行进一步的知识图谱检索（或提供更多数据源/本地政策文本）；我将基于新增检索结果提供按【政策依据】【治理措施】【社区行动】【执行步骤】分层的证据化建议。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS 'community' OR m.description CONTAINS 'community' OR m.name CONTAINS 'elderly' OR m.description CONTAINS 'elderly' OR m.name CONTAINS 'people_with_disabilities' OR m.description CONTAINS 'people_with_disabilities' OR m.name CONTAINS 'evacuation_plans' OR m.description CONTAINS 'evacuation_plans' OR m.name CONTAINS 'communication_systems' OR m.description CONTAINS 'communication_systems') AND ph.name IN ['准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 3,
+      "sample_results": [
+        {
+          "measure_id": "measure_policy_design_principles_translation_01",
+          "measure_name": "政策设计原则（提升政策向社区行动的转化）",
+          "measure_desc": "文献识别出三项可改善国家抗震准备政策向社区层面转化的政策设计原则；指出“转化差距”在不同国家间显著差异，受治理分权（governance decentralization）、社区能力（community capacity）和监测机制（monitoring mechanisms）影响。",
+          "priority": "medium",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_community_based_resilience_01",
+          "measure_name": "community-based resilience efforts",
+          "measure_desc": "Community-level resilience efforts referenced in the review as part of preparedness and mitigation strategies.",
+          "priority": "medium",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_earthquake_drill_program_01",
+          "measure_name": "Structured community earthquake drill program",
+          "measure_desc": "Randomized controlled trial evidence supports intensive, standardized earthquake drill programs that increased evacuation efficiency by 35% and improved self-efficacy; drill frequency and scenario realism were moderating factors; supports scaling with standardized protocols.",
+          "priority": "high",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        }
+      ],
+      "execution_time_ms": 99.9
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 16.7
+    },
+    {
+      "step_name": "Population-specific: actions for 'elderly'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS 'elderly'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 21.6
+    },
+    {
+      "step_name": "Population-specific: actions for 'people_with_disabilities'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS 'people_with_disabilities'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 64.0
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 24.5
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS 'community' OR m.description CONTAINS 'community' OR m.name CONTAINS 'elderly' OR m.description CONTAINS 'elderly' OR m.name CONTAINS 'people_with_disabilities' OR m.description CONTAINS 'people_with_disabilities' OR m.name CONTAINS 'evacuation_plans' OR m.description CONTAINS 'evacuation_plans' OR m.name CONTAINS 'communication_systems' OR m.description CONTAINS 'communication_systems') AND ph.name IN ['准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 3 records (99.9ms)\n  Sample 1: {\"measure_id\": \"measure_policy_design_principles_translation_01\", \"measure_name\": \"政策设计原则（提升政策向社区行动的转化）\", \"measure_desc\": \"文献识别出三项可改善国家抗震准备政策向社区层面转化的政策设计原则；指出“转化差距”在不同国家间显著差异，受治理分权（governance decentra\n  Sample 2: {\"measure_id\": \"measure_community_based_resilience_01\", \"measure_name\": \"community-based resilience efforts\", \"measure_desc\": \"Community-level resilience efforts referenced in the review as part of pr\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 0 records (16.7ms)\n\n──────────────────────────────────────────────────\nStep 3: Population-specific: actions for 'elderly'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS 'elderly'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (21.6ms)\n\n──────────────────────────────────────────────────\nStep 4: Population-specific: actions for 'people_with_disabilities'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS 'people_with_disabilities'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (64.0ms)\n\n──────────────────────────────────────────────────\nStep 5: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_policy_design_principles_translation_01\", \"measure_community_based_resilience_01\", \"measure_earthquake_drill_program_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (24.5ms)",
+  "evidence": [],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "preparedness"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "community",
+      "elderly",
+      "people_with_disabilities",
+      "evacuation_plans",
+      "communication_systems",
+      "medical_and_medication_support",
+      "assistive_devices",
+      "caregivers_and_volunteers",
+      "transportation_and_accessibility",
+      "shelter_accessibility"
+    ],
+    "building_types": [],
+    "population_groups": [
+      "elderly",
+      "people_with_disabilities"
+    ],
+    "cypher_hints": "Match patterns linking Community -> PopulationGroup (elderly/disabled) -> PreparednessMeasure nodes (communication, evacuation, meds, assistive devices, transport, shelters) with relationships like NEEDS, PROVIDED_BY, SUPPORTED_BY; return measures and responsible actors."
+  },
+  "confidence": 0.1,
+  "mode": "graph_only",
+  "latency_seconds": 35.78
+}

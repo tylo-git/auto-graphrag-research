@@ -1,0 +1,33 @@
+{
+  "formatted_id": "paper_7f2cdf3e41d5",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "地震预警信息社区传播机制与居民响应行为研究",
+    "date": "2023-07-15",
+    "authority": "贾帅, 史晓宇, 孔涛",
+    "url": "10.3969/j.issn.0253-3782.2023.03.007",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "地震",
+    "doi": "10.3969/j.issn.0253-3782.2023.03.007"
+  },
+  "content": {
+    "full_text": "本文通过情景模拟实验和问卷调查，研究了地震预警信息在社区层面的传播机制和居民响应行为特征。结果表明，预警信息的及时性、渠道多样性和居民培训水平是影响响应效果的关键因素，并提出了提高社区地震预警响应效率的具体措施。",
+    "scope": "地震预警, 社区传播, 居民响应行为",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

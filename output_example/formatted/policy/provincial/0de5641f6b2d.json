@@ -1,0 +1,30 @@
+{
+  "formatted_id": "0de5641f6b2d",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\policy\\provincial\\0de5641f6b2d.json",
+  "source_type": "policy",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "metadata": {
+    "title": "河北省防震减灾条例",
+    "date": "2017-12-01",
+    "authority": "河北省人民代表大会常务委员会",
+    "url": "https://www.hebei.gov.cn/hebei/11937442/10761139/10761148/index.html",
+    "jurisdiction": "Hebei Province",
+    "doc_type": "policy"
+  },
+  "content": {
+    "full_text": "河北省防震减灾条例\n（2017年9月29日河北省第十二届人民代表大会常务委员会第三十二次会议通过）\n\n第一条 为了防御和减轻地震灾害，保护人民生命和财产安全，根据《中华人民共和国防震减灾法》等法律、法规，结合河北省实际，制定本条例。\n\n第五条 县级以上人民政府应当加强防震减灾基础设施建设，完善地震应急避难场所体系，建立社区防震减灾工作机制。\n\n第十二条 城市社区和农村村委会应当：\n(一) 建立防震减灾工作台账，掌握辖区内建筑物抗震基本情况；\n(二) 制定社区（村）地震应急预案，每年组织一次演练；\n(三) 配备社区应急救灾物资，设置标准化应急避难场所；\n(四) 建立社区志愿救援队，开展培训；\n(五) 对辖区特殊群体（老年人、残障人员等）建立帮扶台账。\n\n第二十二条 城乡学校应当将防震减灾知识纳入教育计划，每学期开展地震应急疏散演练。\n\n第三十条 地震发生后，社区、村委会应立即启动应急预案，重点关注老年人、残障人员等特殊群体的疏散救助，做好灾情信息上报工作。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

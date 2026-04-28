@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_9ad1b3d425db",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "汶川地震十五周年：社区防震减灾能力显著提升",
+    "date": "2023-05-12",
+    "authority": "新华网",
+    "url": "https://www.xinhuanet.com/2023-05/12/c_1129611001.htm",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2008年汶川地震"
+  },
+  "content": {
+    "full_text": "新华网成都5月12日电（记者 王雷 李华）汶川地震15周年之际，四川省各地社区积极开展防震减灾知识宣传和应急演练活动，通过15年持续努力，社区防震减灾能力得到显著提升。\n\n成都市武侯区某社区居委会主任张梅表示，2008年地震后，社区建立了完善的应急预案，每年组织一次疏散演练，培养了一支30人的志愿救援队，社区居民普遍掌握了基本的避震知识和自救互救技能。\n\n四川省地震局相关负责人介绍，全省防震减灾示范社区数量已从2008年的不足100个增加到2023年的3000余个，应急预案覆盖率大幅提高，社区防震减灾基础设施建设持续推进。\n\n数据显示，四川省城市社区地震应急预案覆盖率已达95%以上，农村地区达70%以上。全省建设地震应急避难场所3000余处，可容纳2000余万人临时避难。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

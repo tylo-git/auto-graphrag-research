@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="1000" height="1400">
+  <!-- Background -->
+  <rect x="0" y="0" width="1000" height="1400" fill="#FFFFFF"/>
+
+  <!-- Phase Bands -->
+  <rect x="50" y="50" width="900" height="350" fill="#A8D5E2" opacity="0.3" rx="10" ry="10"/> <!-- Initialization (Blue) -->
+  <rect x="50" y="420" width="900" height="250" fill="#FFDB99" opacity="0.3" rx="10" ry="10"/> <!-- Extraction (Orange) -->
+  <rect x="50" y="690" width="900" height="400" fill="#A8E6CF" opacity="0.3" rx="10" ry="10"/> <!-- Construction (Green) -->
+  <rect x="50" y="1110" width="900" height="150" fill="#C5B0D5" opacity="0.3" rx="10" ry="10"/> <!-- Vector Store (Purple) -->
+
+  <!-- Phase Labels -->
+  <text x="70" y="80" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A5F">Phase 1: Initialization</text>
+  <text x="70" y="450" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#D55E00">Phase 2: Extraction</text>
+  <text x="70" y="720" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#009E73">Phase 3: Construction</text>
+  <text x="70" y="1140" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6A4C93">Phase 4: Vector Store</text>
+
+  <!-- Step 1: Schema Initialization -->
+  <g transform="translate(100, 100)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#4A90A4"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Schema Initialization</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Create graph structure (NetworkX MultiDiGraph)</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Define entity/relationship types, configure deduplication</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Result: Empty typed graph</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1-2 -->
+  <line x1="400" y1="180" x2="400" y2="210" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 2: Taxonomy Init — Category A -->
+  <g transform="translate(100, 210)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#4A90A4"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Taxonomy Init — Category A</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Create GovernancePhase (4), MeasureCategory (8) nodes</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Create BuildingType (6), PopulationGroup (5) nodes</text>
+  </g>
+
+  <!-- Arrow 2-3 -->
+  <line x1="400" y1="290" x2="400" y2="320" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 3: Taxonomy Init — Category B -->
+  <g transform="translate(100, 320)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#4A90A4"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Taxonomy Init — Category B</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Create EarthquakeScenario (4), DocumentSource scaffolding</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Result: 27 taxonomy nodes seeded</text>
+    </g>
+  </g>
+
+  <!-- Arrow 3-4 -->
+  <line x1="400" y1="400" x2="400" y2="470" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 4: Data Ingestion & Chunking -->
+  <g transform="translate(100, 470)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#E69F00" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#E69F00"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Data Ingestion & Chunking</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Load 113 documents, sentence-boundary-aware chunking</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Size=2000 chars, overlap=200 → chunks.jsonl</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Annotation: 112 chunks, 143 KB</text>
+    </g>
+  </g>
+
+  <!-- Arrow 4-5 -->
+  <line x1="400" y1="550" x2="400" y2="580" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 5: LLM Entity & Relation Extraction -->
+  <g transform="translate(100, 580)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#E69F00" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#E69F00"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">LLM Entity & Relation Extraction</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• GPT-5-mini, domain prompt, JSON output, retries</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Result: 121 extraction results</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Annotation: 100% success rate</text>
+    </g>
+  </g>
+
+  <!-- Arrow 5-6 -->
+  <line x1="400" y1="660" x2="400" y2="740" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 6: Graph Construction (MERGE + Dedup) -->
+  <g transform="translate(100, 740)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#009E73" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#009E73"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Graph Construction (MERGE + Dedup)</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Deterministic IDs, MERGE semantics (2,182 CREATE, 266 MERGE)</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Link to taxonomy, add provenance. Result: 2,156 nodes, 4,848 edges</text>
+  </g>
+
+  <!-- Arrow 6-Gate -->
+  <line x1="400" y1="820" x2="400" y2="850" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Quality Gate -->
+  <g transform="translate(300, 850)">
+    <polygon points="100,0 200,50 100,100 0,50" fill="#FFFFFF" stroke="#D55E00" stroke-width="2"/>
+    <text x="100" y="40" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333" text-anchor="middle">Chain Rule Validation</text>
+    <text x="100" y="60" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle">Check P-M-A connectivity</text>
+    <text x="100" y="75" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle">Remove orphans: 45 (2.09%)</text>
+    <text x="100" y="90" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#009E73" text-anchor="middle">Pass threshold: < 5% ✓</text>
+  </g>
+
+  <!-- Arrow Gate-7 -->
+  <line x1="400" y1="950" x2="400" y2="980" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 7: Structured Data Import -->
+  <g transform="translate(100, 980)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#009E73" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#009E73"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Structured Data Import</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Import CaseStudy, PolicyDocument, paper metadata</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Link to taxonomy categories</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Annotation: 37 case studies, 22 policy docs</text>
+    </g>
+  </g>
+
+  <!-- Arrow 7-8 -->
+  <line x1="400" y1="1060" x2="400" y2="1090" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 8: Semantic Cross-Layer Linking -->
+  <g transform="translate(100, 1090)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#009E73" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#009E73"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Semantic Cross-Layer Linking</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• LLM-assisted: GovernanceMeasure → PolicyClause (242)</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• LLM-assisted: GovernanceMeasure → CommunityAction (509)</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Annotation: 751 cross-layer links</text>
+    </g>
+  </g>
+
+  <!-- Arrow 8-9 -->
+  <line x1="400" y1="1170" x2="400" y2="1200" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 9: Vector Store Construction -->
+  <g transform="translate(100, 1200)">
+    <rect x="0" y="0" width="600" height="80" fill="#FFFFFF" stroke="#6A4C93" stroke-width="2" rx="8" ry="8"/>
+    <circle cx="40" cy="40" r="20" fill="#6A4C93"/>
+    <text x="40" y="46" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">9</text>
+    <text x="80" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Vector Store Construction</text>
+    <text x="80" y="50" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Embed 112 chunks (1536-dim), FAISS IndexFlatIP</text>
+    <text x="80" y="65" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333333">• Save: vector_store.pkl. Result: 112 vectors indexed</text>
+    <g transform="translate(620, 20)">
+      <rect x="0" y="0" width="180" height="40" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1" rx="4" ry="4"/>
+      <text x="10" y="25" font-family="Helvetica, Arial, sans-serif" font-size="9" font-style="italic" fill="#888888">Annotation: 4.8 seconds build time</text>
+    </g>
+  </g>
+
+  <!-- Arrow 9-Final -->
+  <line x1="400" y1="1280" x2="400" y2="1310" stroke="#555555" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Final Output Box -->
+  <g transform="translate(100, 1310)">
+    <rect x="0" y="0" width="600" height="60" fill="#F0F0F0" stroke="#333333" stroke-width="2" rx="8" ry="8"/>
+    <text x="300" y="35" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333" text-anchor="middle">Knowledge Graph: 2,156 nodes | 4,848 edges | 15 types | 2.09% orphan rate</text>
+  </g>
+
+  <!-- Arrowhead Definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555555"/>
+    </marker>
+  </defs>
+</svg>

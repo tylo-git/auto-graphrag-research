@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_4c5b358165da",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "智慧城市背景下社区地震预警系统应用研究",
+    "date": "2022-11-15",
+    "authority": "周浩, 李艳, 张国栋",
+    "url": "10.11939/jass.20210208",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "地震学报",
+    "doi": "10.11939/jass.20210208"
+  },
+  "content": {
+    "full_text": "本文研究了智慧城市背景下地震预警信息在社区层面的传递与响应机制。通过对成都市地震预警系统的实际测试，分析了预警信息到达社区的时效性和居民响应行为特征，提出了基于物联网和智能广播的社区预警信息传递优化方案。",
+    "scope": "地震预警, 社区, 智慧城市, 信息传递",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

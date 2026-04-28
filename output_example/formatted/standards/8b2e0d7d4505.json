@@ -1,0 +1,30 @@
+{
+  "formatted_id": "8b2e0d7d4505",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\8b2e0d7d4505.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "GovernanceMeasure",
+    "CommunityAction"
+  ],
+  "metadata": {
+    "title": "地震应急避难场所——场址及配套设施",
+    "date": "2008-11-01",
+    "authority": "国家标准化管理委员会",
+    "url": "https://www.gb688.cn/bzgk/gb/newGbInfo?hcno=AB66A7A34F00085A4F08D90CFAD4BABA",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "4 场址要求\n4.1 地震应急避难场所的场址，宜选在远离地震次生灾害危险源的开阔平坦的公共场所，如：公园、绿地、广场、学校操场、体育场等。\n4.2 场址距危险化学品、易燃易爆物品存放点、高压输电线路的防护距离不得少于200m。\n4.3 有效避难面积：I类(长期)≥20000平方米，II类(中期)≥4000平方米，III类(短期)≥2000平方米。\n\n5 配套设施\n5.1 必备设施：应急供水、应急供电、应急卫生（厕所）、应急广播、应急照明；\n5.2 基本设施：篷宿区、应急医疗救护点、垃圾储运设施；\n5.3 综合设施（长期）：应急供热供气、应急物资储备库、应急指挥管理区。\n\n社区实施要点：\n（1）社区应至少指定一处III类应急避难场所；\n（2）避难场所应设置清晰标识，标明场所位置、容纳人数、设施情况；\n（3）建立避难场所管理制度，定期检查设施维护状况；\n（4）每年组织一次避难场所启用演练。",
+    "scope": "本标准规定了地震应急避难场所的场址选择、面积规模、配套设施建设等要求，适用于城镇地震应急避难场所的规划、建设和管理。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

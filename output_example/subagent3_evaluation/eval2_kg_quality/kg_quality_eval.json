@@ -1,0 +1,242 @@
+{
+  "evaluation": "E.2 Knowledge Graph Quality",
+  "timestamp": "2026-03-21",
+  "kg_statistics": {
+    "total_nodes": 2156,
+    "total_edges": 4848,
+    "node_type_distribution": {
+      "GovernancePhase": 4,
+      "MeasureCategory": 8,
+      "BuildingType": 6,
+      "PopulationGroup": 5,
+      "EarthquakeScenario": 4,
+      "CommunityOrganization": 205,
+      "DocumentSource": 118,
+      "CaseStudy": 37,
+      "GovernanceMeasure": 448,
+      "CommunityAction": 452,
+      "ExecutionStep": 409,
+      "ResourceRequirement": 241,
+      "PolicyDocument": 22,
+      "PolicyClause": 189,
+      "TechnicalStandard": 8
+    },
+    "edge_type_distribution": {
+      "COORDINATES_WITH": 92,
+      "APPLIES_TO_BUILDING": 28,
+      "HAS_CATEGORY": 452,
+      "BELONGS_TO_PHASE": 643,
+      "OPERATIONALIZED_BY": 509,
+      "DOCUMENTED_IN": 997,
+      "PERFORMED_BY": 614,
+      "TARGETS_POPULATION": 207,
+      "HAS_STEP": 429,
+      "REQUIRES_RESOURCE": 319,
+      "DEMONSTRATED_IN": 110,
+      "DEPENDS_ON": 9,
+      "CONTAINS": 194,
+      "MANDATES": 242,
+      "REFERENCES": 3
+    },
+    "orphan_nodes": 45,
+    "orphan_rate_percent": 2.09,
+    "merge_operations": 266,
+    "create_operations": 2182
+  },
+  "schema_coverage": {
+    "entity_coverage_rate": 1.0,
+    "relation_coverage_rate": 0.9375,
+    "entity_covered": 15,
+    "entity_total": 15,
+    "relation_covered": 15,
+    "relation_total": 16
+  },
+  "taxonomy_distribution": {
+    "phase_distribution": {
+      "预防": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "准备": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "响应": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "恢复": {
+        "measure_count": 0,
+        "percentage": 0
+      }
+    },
+    "category_distribution": {
+      "风险评估与监测": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "建筑抗震设防": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "应急预案与演练": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "物资与资源管理": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "疏散与避难管理": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "搜救与医疗响应": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "信息与通讯": {
+        "measure_count": 0,
+        "percentage": 0
+      },
+      "灾后恢复与重建": {
+        "measure_count": 0,
+        "percentage": 0
+      }
+    },
+    "total_phase_links": 0,
+    "total_category_links": 0
+  },
+  "graph_connectivity": {
+    "total_nodes": 2156,
+    "total_orphan_nodes": 45,
+    "overall_orphan_rate": 0.0209,
+    "overall_orphan_rate_pct": 2.09,
+    "num_connected_components": 50,
+    "largest_component_size": 2097,
+    "largest_component_pct": 97.26,
+    "per_type": {
+      "PolicyDocument": {
+        "total_nodes": 22,
+        "orphan_count": 1,
+        "orphan_rate": 0.0455,
+        "avg_degree": 8.36,
+        "max_degree": 25
+      },
+      "PolicyClause": {
+        "total_nodes": 189,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 2.31,
+        "max_degree": 9
+      },
+      "TechnicalStandard": {
+        "total_nodes": 8,
+        "orphan_count": 3,
+        "orphan_rate": 0.375,
+        "avg_degree": 2.0,
+        "max_degree": 11
+      },
+      "GovernanceMeasure": {
+        "total_nodes": 448,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 5.35,
+        "max_degree": 20
+      },
+      "MeasureCategory": {
+        "total_nodes": 8,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 56.5,
+        "max_degree": 106
+      },
+      "GovernancePhase": {
+        "total_nodes": 4,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 160.75,
+        "max_degree": 222
+      },
+      "CommunityAction": {
+        "total_nodes": 452,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 5.93,
+        "max_degree": 25
+      },
+      "ExecutionStep": {
+        "total_nodes": 409,
+        "orphan_count": 3,
+        "orphan_rate": 0.0073,
+        "avg_degree": 1.05,
+        "max_degree": 4
+      },
+      "ResourceRequirement": {
+        "total_nodes": 241,
+        "orphan_count": 11,
+        "orphan_rate": 0.0456,
+        "avg_degree": 1.32,
+        "max_degree": 9
+      },
+      "CommunityOrganization": {
+        "total_nodes": 205,
+        "orphan_count": 19,
+        "orphan_rate": 0.0927,
+        "avg_degree": 3.89,
+        "max_degree": 62
+      },
+      "EarthquakeScenario": {
+        "total_nodes": 4,
+        "orphan_count": 4,
+        "orphan_rate": 1.0,
+        "avg_degree": 0.0,
+        "max_degree": 0
+      },
+      "CaseStudy": {
+        "total_nodes": 37,
+        "orphan_count": 1,
+        "orphan_rate": 0.027,
+        "avg_degree": 3.0,
+        "max_degree": 9
+      },
+      "BuildingType": {
+        "total_nodes": 6,
+        "orphan_count": 3,
+        "orphan_rate": 0.5,
+        "avg_degree": 4.67,
+        "max_degree": 16
+      },
+      "PopulationGroup": {
+        "total_nodes": 5,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 41.4,
+        "max_degree": 129
+      },
+      "DocumentSource": {
+        "total_nodes": 118,
+        "orphan_count": 0,
+        "orphan_rate": 0.0,
+        "avg_degree": 8.45,
+        "max_degree": 31
+      }
+    }
+  },
+  "deduplication": {
+    "merge_operations": 266,
+    "create_operations": 2182,
+    "dedup_rate_pct": 10.87
+  },
+  "provenance_completeness": {
+    "core_entities_checked": 1498,
+    "entities_with_source_docs": 1498,
+    "provenance_rate": 1.0,
+    "provenance_rate_pct": 100.0,
+    "documented_in_edges": 0
+  },
+  "cross_layer_links": {
+    "policy_to_measure": 241,
+    "measure_to_action": 509
+  }
+}

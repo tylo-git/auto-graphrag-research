@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_de51553bfa8f",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "泸定地震一周年：社区韧性重建与防震能力提升",
+    "date": "2023-09-05",
+    "authority": "新华网",
+    "url": "https://www.xinhuanet.com/2023-09/05/c_1129864501.htm",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2022年泸定地震"
+  },
+  "content": {
+    "full_text": "新华网成都9月5日电 2022年9月5日泸定6.8级地震一周年之际，记者走访灾区社区发现，经过一年恢复重建，灾区社区面貌焕然一新，社区韧性和防震减灾能力得到系统提升。\n\n泸定县湾东村村委会主任介绍，在政府支持下，全村完成了所有房屋重建，所有新建房屋均按照抗震设防标准设计施工，村里设置了标准化应急避难场所，建立了15人的志愿救援队，并制定了完善的地震应急预案。\n\n四川省住建厅数据显示，泸定地震灾区受损房屋100%完成修缮或重建，重建房屋100%达到抗震设防标准，灾区建设各类应急避难场所86处，可容纳灾区全部居民临时避难。\n\n当地官员表示，此次重建将防灾减灾能力提升作为核心目标，不仅重建物质家园，更全面提升了社区应对地震的软硬件水平。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

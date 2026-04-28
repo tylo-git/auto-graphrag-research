@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_21b960b65c23",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Evidence-Based Community Resilience Indicators for Earthquake Hazards",
+    "date": "2020-09-15",
+    "authority": "Cutter, S. L., Ash, K. D., Emrich, C. T.",
+    "url": "10.1007/s11069-020-04132-5",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Natural Hazards",
+    "doi": "10.1007/s11069-020-04132-5"
+  },
+  "content": {
+    "full_text": "We develop and validate an evidence-based indicator framework for measuring community resilience to earthquake hazards. Drawing on data from 500 U.S. communities affected by earthquakes, we identify 45 composite indicators across social, economic, housing, infrastructure, institutional, and community competence domains. The framework enables benchmarking and targeted investment for resilience improvement.",
+    "scope": "community resilience indicators, earthquake hazards, evidence-based, framework",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

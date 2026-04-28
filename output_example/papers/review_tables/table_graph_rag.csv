@@ -1,0 +1,9 @@
+Ref,Authors,Year,RAG Type,Retrieval Strategy,KG Used,LLM,Application Domain,Innovation,Performance,Limitations
+[5],Ma K et al.,2026,Multimodal Graph RAG,KG-guided + multimodal,Yes (geological KG),LLM (not specified),Geological map understanding,KG-enhanced multimodal retrieval,Improved over vector RAG,Geoscience domain; no governance hierarchy
+[6],Yang Y et al.,2025,Multi-agent Graph RAG,Graph traversal + agents,Yes (hydraulic KG),LLM-based agents,Hydraulic engineering O&M,Multi-agent coordination with GraphRAG,Improved decision accuracy,Engineering domain; no disaster governance
+[7],da Cruz T et al.,2025,RAG with ontology,Ontology-enhanced retrieval,Yes (ontology-derived),Multiple LLMs tested,General (comparison study),Ontology quality impact on RAG,Richer ontologies improve RAG,No domain application; comparison only
+[9],Lewis P et al.,2020,Traditional RAG,Dense vector (DPR + FAISS),No,BART,General NLP tasks,Foundational RAG architecture,SOTA on knowledge-intensive NLP,No graph structure; no multi-hop
+[10],Edge D et al.,2024,Graph RAG (local-to-global),Community summaries + entity,Yes (auto-constructed),GPT-4,General text corpora,Hierarchical community detection,Outperforms vector RAG on synthesis,No domain ontology; flat communities
+[11],Peng Y et al.,2024,Graph RAG survey,Various (taxonomy),Various,Various,Survey,Systematic taxonomy of Graph RAG,N/A (survey),Survey; no implementation
+[21],Han et al.,2025,Graph RAG survey,"Subgraph, path, hybrid",Various,Various,Survey,Complementary Graph RAG analysis,N/A (survey),Survey; no domain-specific application
+[22],Gao Y et al.,2024,RAG survey,"Vector, reranking, iterative",No (survey),Various,Survey,Three-generation RAG taxonomy,N/A (survey),Survey; identifies graph gap

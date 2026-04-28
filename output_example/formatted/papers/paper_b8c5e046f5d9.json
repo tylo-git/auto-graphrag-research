@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_b8c5e046f5d9",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "基于GIS的城市社区地震避难场所空间分布评价",
+    "date": "2020-11-25",
+    "authority": "梁爽, 焦岩, 刘勇",
+    "url": "10.11819/cpr20201105a",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "城市规划",
+    "doi": "10.11819/cpr20201105a"
+  },
+  "content": {
+    "full_text": "利用GIS空间分析技术，对北京市主城区社区级地震应急避难场所的空间分布合理性进行了评价。研究表明，现有避难场所存在空间分布不均衡、覆盖率不足等问题，通过服务范围分析和可达性评价，提出了避难场所优化布局方案。",
+    "scope": "GIS, 城市社区, 地震避难场所, 空间分布",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

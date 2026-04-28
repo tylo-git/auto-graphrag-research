@@ -1,0 +1,51 @@
+{
+  "project": "Graph RAG-Enhanced Community Earthquake Governance",
+  "evaluation_date": "2026-03-21",
+  "pipeline": {
+    "kg_nodes": 2156,
+    "kg_edges": 4848,
+    "llm_model": "gpt-5-mini",
+    "graph_backend": "NetworkX",
+    "vector_store": "FAISS"
+  },
+  "eval1_extraction": {
+    "total_chunks": 121,
+    "total_extracted_entities": 3242,
+    "entity_type_coverage_rate": 1.0,
+    "relation_type_coverage_rate": 1.0,
+    "chain_compliance_rate": 1.0,
+    "dedup_rate_pct": 10.87,
+    "orphan_rate_pct": 2.09
+  },
+  "eval2_kg_quality": {
+    "entity_coverage_rate": 1.0,
+    "relation_coverage_rate": 0.9375,
+    "orphan_rate_pct": 2.09,
+    "dedup_rate_pct": 10.87,
+    "provenance_rate_pct": 100.0,
+    "pm_links": 241,
+    "ma_links": 509
+  },
+  "eval3_rag_retrieval": {
+    "total_questions": 20,
+    "hybrid_avg_confidence": 0.85,
+    "graph_avg_confidence": 0.6725,
+    "vector_avg_confidence": 0.55,
+    "hybrid_avg_latency": 28.786
+  },
+  "eval4_qa_quality": {
+    "total_questions": 20,
+    "C1_rouge1": 0.0,
+    "C2_rouge1": 0.2128,
+    "C3_rouge1": 1.0,
+    "C1_faithfulness": 3.5,
+    "C2_faithfulness": 4.0,
+    "C3_faithfulness": 4.7715
+  },
+  "eval5_comparison": {
+    "hybrid_pma_score": 1.0,
+    "vector_pma_score": 1.0,
+    "graph_pma_score": 0.85,
+    "hybrid_vs_vector_improvement": 0.0
+  }
+}

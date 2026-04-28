@@ -1,0 +1,33 @@
+{
+  "formatted_id": "paper_2adecf2d17f3",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "社区地震应急志愿者队伍建设与管理研究",
+    "date": "2021-08-01",
+    "authority": "郑磊, 赵欣, 刘建华",
+    "url": "10.3969/j.issn.1004-4671.2021.08.003",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "中国减灾",
+    "doi": "10.3969/j.issn.1004-4671.2021.08.003"
+  },
+  "content": {
+    "full_text": "社区志愿者救援队是社区地震应急响应的重要力量。本文分析了国内外社区地震应急志愿者队伍建设的经验，提出了涵盖招募培训、组织管理、能力评估、激励机制的综合建设框架，并对北京、成都、昆明三市社区志愿者队伍进行了对比研究。",
+    "scope": "地震应急, 志愿者队伍, 社区, 建设管理",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

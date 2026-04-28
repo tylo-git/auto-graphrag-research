@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_cbda481058fa",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Community-Based Earthquake Risk Reduction: Governance Frameworks and Lessons Learned",
+    "date": "2021-08-20",
+    "authority": "Nakamura, K., Mori, J., Yamaguchi, T.",
+    "url": "10.5194/nhess-21-2557-2021",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "doi": "10.5194/nhess-21-2557-2021"
+  },
+  "content": {
+    "full_text": "This paper examines community-based earthquake risk reduction programs across Japan, Taiwan, and China, identifying effective governance frameworks and transferable lessons. Three success factors emerge: strong community leadership, standardized action protocols, and sustained government-community partnerships. The study provides a comparative analysis of policy-to-action translation mechanisms at the community scale.",
+    "scope": "community earthquake risk reduction, governance, comparative analysis, policy",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

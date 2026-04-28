@@ -1,0 +1,20 @@
+{
+  "standard_code": "GB/T 29639-2013",
+  "standard_title": "生产经营单位生产安全事故应急预案编制导则",
+  "version": "2013年版（参照适用于社区）",
+  "effective_date": "2013-08-01",
+  "issuing_body": "国家标准化管理委员会",
+  "standard_url": "https://www.gb688.cn/bzgk/gb/newGbInfo?hcno=example4",
+  "scope": "规定应急预案编制的基本框架和要求（参照适用于社区地震应急预案编制）。",
+  "key_provisions": "5 应急预案编制要素\n5.1 总则：编制目的、适用范围、术语定义、工作原则；\n5.2 风险分析：主要危险源识别与风险评估；\n5.3 组织体系：组织架构和职责；\n5.4 预防与预警：监测预警机制；\n5.5 应急响应：分级响应和处置程序；\n5.6 应急保障：人员、物资、装备保障；\n5.7 后期处置：善后处理和恢复重建；\n5.8 培训与演练：年度培训和演练计划；\n5.9 附则：修订和实施说明。\n\n参照社区应用：社区地震应急预案应包含以上要素，结合社区实际情况制定。",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "TechnicalStandard"
+  ],
+  "standard_id": "0d2d0546b869",
+  "collected_at": "2026-03-20",
+  "source_type": "standard"
+}

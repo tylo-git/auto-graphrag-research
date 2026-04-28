@@ -1,0 +1,5 @@
+Ref,Authors,Year,LLM Application,Domain,Method,KG Integration,Evaluation,Key Findings,Limitations
+[12],Lei et al.,2025,Survey: LLMs across disaster lifecycle,General disaster management,Systematic survey,Identified as grounding need,Literature analysis,Hallucination is critical risk; RAG grounding essential,Survey; no system implementation
+[15],Chen et al.,2024,Emergency decision support,Emergency management,KG + LLM reasoning,KG-based evidence retrieval,Decision accuracy,KG + LLM integration improves decision accuracy and interpretability,City-level; no community governance; no hierarchical ontology
+[19],Ma et al.,2025,LLM + KG for QA synthesis,General KGQA,LLM-as-reasoner over KG,LLM navigates KG structure,Benchmark QA metrics,LLMs serve as flexible KG reasoning engines,No governance domain; no hierarchical traversal
+[20],Jiang et al.,2023,Multi-hop KGQA,General KG benchmarks,Unified retrieval + reasoning,Unified entity retrieval + path reasoning,"MetaQA, WebQSP",Joint retrieval-reasoning improves multi-hop QA,Pre-LLM era; no domain adaptation; no governance

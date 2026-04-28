@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_c9f23ce6d662",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "地震应急避难场所建设：社区如何管理与运营",
+    "date": "2022-11-01",
+    "authority": "应急管理部官网",
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202211/t20221101_example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "应急管理部近期对全国地震应急避难场所建设与管理情况进行了专项调研，发现部分社区避难场所在日常管理和紧急启用方面存在不足，并提出了改进要求。\n\n调研发现的主要问题：\n（1）部分避难场所长期被占用（停车场、临时市场等），无法及时启用；\n（2）设施维护不到位，部分配套设施损坏未修复；\n（3）标识不清晰，居民对避难场所位置不熟悉；\n（4）没有定期开展避难场所启用演练。\n\n针对以上问题，应急管理部提出明确要求：\n社区须定期检查避难场所可用状态，每季度开展一次设施自查；\n每年至少结合地震应急演练，开展一次避难场所实际启用演练；\n加强避难场所标识，确保每位居民知道最近的避难场所位置；\n严禁将避难场所用于商业用途或长期占用。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

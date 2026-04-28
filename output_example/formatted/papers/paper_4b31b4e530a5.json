@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_4b31b4e530a5",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Self-Supervised Graph Transformers for Knowledge Graph Completion",
+    "date": "2022-02-22",
+    "authority": "Zhang, Z., Han, X., Liu, Z., Jiang, X., et al.",
+    "url": "10.1609/aaai.v36i4.20358",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Proceedings of AAAI",
+    "doi": "10.1609/aaai.v36i4.20358"
+  },
+  "content": {
+    "full_text": "We propose a self-supervised graph transformer framework for knowledge graph completion that captures both local structural context and global semantic information. The model achieves state-of-the-art results on standard KG benchmarks while demonstrating robustness to noisy or incomplete graph structures—a common challenge in domain-specific knowledge graphs constructed from heterogeneous document sources.",
+    "scope": "knowledge graph completion, graph transformers, self-supervised learning",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

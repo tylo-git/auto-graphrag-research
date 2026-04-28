@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_61a50a92e468",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "昆明社区地震应急志愿服务队：从'乌合之众'到'精英队伍'",
+    "date": "2023-09-16",
+    "authority": "人民网云南",
+    "url": "https://yn.people.com.cn/n2/2023/0916/example.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "昆明市盘龙区某社区的地震应急志愿服务队成立三年来，从最初招募的20名'热心居民'发展成为一支经过系统培训的30人专业志愿救援队，在多次演练和实际应急中展现出较强战斗力。\n\n队长李明介绍，队伍成立之初面临技能不足、组织松散等问题，通过与应急管理部门合作，系统接受了地震搜救、急救、通讯、指挥协调等专项培训，并购置了对讲机、急救箱、简易破拆工具等基本装备。\n\n在组织建设上，队伍建立了完善的分工机制：搜救组（10人）负责废墟搜索；急救组（8人）负责伤员处置；信息组（5人）负责灾情信息收集与上报；后勤组（7人）负责物资保障。每个功能小组有明确的行动手册。\n\n目前，该队伍每月组织训练，每年参与全区联合演练，并建立了与消防、医疗等专业救援力量的协作机制，实现了社区和专业力量的有效衔接。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

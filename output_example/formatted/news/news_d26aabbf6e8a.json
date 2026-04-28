@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_d26aabbf6e8a",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "地震应急物资配备标准发布：社区应怎么做",
+    "date": "2022-02-15",
+    "authority": "应急管理部官网",
+    "url": "https://www.mem.gov.cn/gk/zcfg/202202/t20220201_example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "应急管理部、国家减灾委员会办公室近期发布《城乡社区地震应急物资储备指导标准》，对城乡社区应急物资的种类、数量、管理要求等作出明确规定，为各地社区防灾减灾物资配备提供规范指导。\n\n标准规定城市社区（以500户为基准）基本应急物资配备要求：\n帐篷：25顶（5%）；毛毯/睡袋：50套（10%）；应急食品：满足500人3天需求；饮用水：瓶装水，满足500人3天需求；急救箱：5套；应急手电：50支；对讲机：5对；简易救援工具（铁铲、斧头、绳索）：各10件。\n\n农村社区参照城市标准适当调整，户均储备量可更大，因地制宜增加适合农村实际的物资。\n\n物资管理要求：建立物资台账，定期检查（每季度至少一次），确保食品饮用水等在有效期内，损坏或过期物资及时更换，做好台账记录。每次演练后检查物资实际使用情况。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

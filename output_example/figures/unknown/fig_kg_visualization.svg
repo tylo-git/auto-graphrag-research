@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <!-- Background and Border -->
+  <rect x="0" y="0" width="1200" height="1200" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+
+  <!-- Definitions for Arrowheads and Styles -->
+  <defs>
+    <marker id="arrow-orange-dashed" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#E69F00" />
+    </marker>
+    <marker id="arrow-orange-solid" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#E69F00" />
+    </marker>
+    <marker id="arrow-green-thin" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#009E73" />
+    </marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4A90A4" />
+    </marker>
+    <marker id="arrow-dark-blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1E3A5F" />
+    </marker>
+    <marker id="arrow-blue-orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#E69F00" />
+    </marker>
+    <marker id="arrow-grey-thin" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#888888" />
+    </marker>
+    <style type="text/css">
+      .node-label { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; fill: #333333; text-anchor: middle; }
+      .node-type { font-family: Arial, Helvetica, sans-serif; font-size: 8pt; fill: #555555; text-anchor: middle; font-weight: bold; }
+      .edge-label { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; fill: #555555; text-anchor: middle; background-color: #FFFFFF; }
+      .annotation-text { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; fill: #333333; }
+      .annotation-box { fill: #F0F0F0; stroke: #CCCCCC; stroke-width: 1; }
+      .legend-title { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; font-weight: bold; fill: #1E3A5F; }
+      .legend-item { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; fill: #333333; }
+    </style>
+  </defs>
+
+  <!-- Main Graph Area -->
+  <g transform="translate(50, 50)">
+    <!-- Edges -->
+    <!-- Policy Branch -->
+    <path d="M900,100 L900,200" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arrow-dark-blue)"/>
+    <text x="900" y="150" class="edge-label" dy="-5">CONTAINS</text>
+    <path d="M900,250 L600,400" stroke="#E69F00" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrow-blue-orange)"/>
+    <text x="750" y="325" class="edge-label" dy="-5" transform="rotate(-26.5 750 325)">MANDATES</text>
+
+    <!-- Central Path -->
+    <path d="M200,200 L600,400" stroke="#E69F00" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-orange-dashed)"/>
+    <text x="400" y="300" class="edge-label" dy="-5" transform="rotate(26.5 400 300)">BELONGS_TO_PHASE</text>
+    <text x="400" y="280" class="annotation-text" fill="#E69F00" font-weight="bold">Hop 1</text>
+
+    <path d="M600,400 L400,650" stroke="#E69F00" stroke-width="3" marker-end="url(#arrow-orange-solid)"/>
+    <text x="500" y="525" class="edge-label" dy="-5" transform="rotate(51 500 525)">OPERATIONALIZED_BY</text>
+    <text x="480" y="500" class="annotation-text" fill="#E69F00" font-weight="bold">Hop 2</text>
+
+    <path d="M600,400 L800,650" stroke="#E69F00" stroke-width="3" marker-end="url(#arrow-orange-solid)"/>
+    <text x="700" y="525" class="edge-label" dy="-5" transform="rotate(-51 700 525)">OPERATIONALIZED_BY</text>
+
+    <!-- Action 1 Radiating -->
+    <path d="M400,650 L250,850" stroke="#009E73" stroke-width="1.5" marker-end="url(#arrow-green-thin)"/>
+    <text x="325" y="750" class="edge-label" dy="-5" transform="rotate(53 325 750)">HAS_STEP</text>
+    <text x="310" y="730" class="annotation-text" fill="#009E73" font-weight="bold">Hop 3</text>
+    <path d="M400,650 L350,850" stroke="#009E73" stroke-width="1.5" marker-end="url(#arrow-green-thin)"/>
+    <path d="M400,650 L450,850" stroke="#009E73" stroke-width="1.5" marker-end="url(#arrow-green-thin)"/>
+    <path d="M400,650 L550,850" stroke="#009E73" stroke-width="1.5" marker-end="url(#arrow-green-thin)"/>
+    <path d="M400,650 L300,1000" stroke="#4A90A4" stroke-width="2" marker-end="url(#arrow-teal)"/>
+    <text x="350" y="825" class="edge-label" dy="-5" transform="rotate(71.5 350 825)">PERFORMED_BY</text>
+    <path d="M400,650 L500,1000" stroke="#4A90A4" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+    <!-- Action 2 Radiating -->
+    <path d="M800,650 L750,850" stroke="#009E73" stroke-width="1.5" marker-end="url(#arrow-green-thin)"/>
+    <text x="775" y="750" class="edge-label" dy="-5" transform="rotate(-76 775 750)">HAS_STEP</text>
+    <path d="M800,650 L900,1000" stroke="#4A90A4" stroke-width="2" marker-end="url(#arrow-teal)"/>
+    <text x="850" y="825" class="edge-label" dy="-5" transform="rotate(74 850 825)">PERFORMED_BY</text>
+
+    <!-- Case Evidence -->
+    <path d="M400,650 L150,650" stroke="#888888" stroke-width="1.5" marker-end="url(#arrow-grey-thin)"/>
+    <text x="275" y="645" class="edge-label">DOCUMENTED_IN</text>
+
+    <!-- Nodes -->
+    <!-- GovernancePhase -->
+    <g transform="translate(200, 200)">
+      <polygon points="0,-50 60,0 0,50 -60,0" fill="#A8D5E2" stroke="#4A90A4" stroke-width="2"/>
+      <text y="-15" class="node-type">GovernancePhase</text>
+      <text y="10" class="node-label">"预防 (Prevention)"</text>
+    </g>
+
+    <!-- PolicyDocument -->
+    <g transform="translate(900, 100)">
+      <rect x="-80" y="-30" width="160" height="60" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="2"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">PolicyDocument</text>
+      <text y="15" class="node-label" fill="#FFFFFF">"社区防震减灾工作指南"</text>
+    </g>
+
+    <!-- PolicyClause -->
+    <g transform="translate(900, 250)">
+      <rect x="-70" y="-25" width="140" height="50" rx="10" ry="10" fill="#4A90A4" stroke="#1E3A5F" stroke-width="2"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">PolicyClause</text>
+      <text y="15" class="node-label" fill="#FFFFFF">"建筑安全排查要求"</text>
+    </g>
+
+    <!-- GovernanceMeasure (Hub) -->
+    <g transform="translate(600, 400)">
+      <circle r="70" fill="#E69F00" stroke="#D55E00" stroke-width="3"/>
+      <text y="-15" class="node-type" fill="#FFFFFF">GovernanceMeasure</text>
+      <text y="10" class="node-label" fill="#FFFFFF">"辖区建筑安全排查"</text>
+    </g>
+
+    <!-- CommunityAction 1 -->
+    <g transform="translate(400, 650)">
+      <circle r="55" fill="#009E73" stroke="#005F45" stroke-width="2"/>
+      <text y="-15" class="node-type" fill="#FFFFFF">CommunityAction</text>
+      <text y="5" class="node-label" fill="#FFFFFF">"定期建筑安全<tspan x="0" dy="1.2em">排查行动"</tspan></text>
+    </g>
+
+    <!-- CommunityAction 2 -->
+    <g transform="translate(800, 650)">
+      <circle r="55" fill="#009E73" stroke="#005F45" stroke-width="2"/>
+      <text y="-15" class="node-type" fill="#FFFFFF">CommunityAction</text>
+      <text y="5" class="node-label" fill="#FFFFFF">"建立并维护社区<tspan x="0" dy="1.2em">地震风险档案"</tspan></text>
+    </g>
+
+    <!-- ExecutionSteps for Action 1 -->
+    <g transform="translate(250, 850)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text y="-5" class="node-type">ExecutionStep</text>
+      <text y="10" class="node-label" font-size="8pt">"检查建造年代较早..."</text>
+    </g>
+    <g transform="translate(350, 850)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text y="-5" class="node-type">ExecutionStep</text>
+      <text y="10" class="node-label" font-size="8pt">"检查改扩建后结构..."</text>
+    </g>
+    <g transform="translate(450, 850)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text y="-5" class="node-type">ExecutionStep</text>
+      <text y="10" class="node-label" font-size="8pt">"检查有明显损坏..."</text>
+    </g>
+    <g transform="translate(550, 850)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text y="-5" class="node-type">ExecutionStep</text>
+      <text y="10" class="node-label" font-size="8pt">"检查公共设施建筑"</text>
+    </g>
+
+    <!-- ExecutionStep for Action 2 -->
+    <g transform="translate(750, 850)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text y="-5" class="node-type">ExecutionStep</text>
+      <text y="10" class="node-label" font-size="8pt">"记录辖区建筑基本..."</text>
+    </g>
+
+    <!-- CommunityOrganizations -->
+    <g transform="translate(300, 1000)">
+      <polygon points="0,-30 28,-10 18,25 -18,25 -28,-10" fill="#4A90A4" stroke="#1E3A5F" stroke-width="2"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">CommunityOrg</text>
+      <text y="15" class="node-label" fill="#FFFFFF" font-size="8pt">"社区居民委员会"</text>
+    </g>
+    <g transform="translate(500, 1000)">
+      <polygon points="0,-30 28,-10 18,25 -18,25 -28,-10" fill="#4A90A4" stroke="#1E3A5F" stroke-width="2"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">CommunityOrg</text>
+      <text y="15" class="node-label" fill="#FFFFFF" font-size="8pt">"楼栋长"</text>
+    </g>
+    <g transform="translate(900, 1000)">
+      <polygon points="0,-30 28,-10 18,25 -18,25 -28,-10" fill="#4A90A4" stroke="#1E3A5F" stroke-width="2"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">CommunityOrg</text>
+      <text y="15" class="node-label" fill="#FFFFFF" font-size="8pt">"社区居民委员会"</text>
+    </g>
+
+    <!-- DocumentSource -->
+    <g transform="translate(150, 650)">
+      <rect x="-60" y="-20" width="120" height="40" fill="#888888" stroke="#555555" stroke-width="1"/>
+      <text y="-5" class="node-type" fill="#FFFFFF">DocumentSource</text>
+      <text y="10" class="node-label" fill="#FFFFFF" font-size="8pt">"社区防震减灾..."</text>
+    </g>
+  </g>
+
+  <!-- Annotation Box -->
+  <g transform="translate(50, 1050)">
+    <rect x="0" y="0" width="450" height="60" class="annotation-box"/>
+    <text x="20" y="25" class="annotation-text" font-weight="bold">3-hop P-M-A traversal:</text>
+    <text x="20" y="45" class="annotation-text">Prevention → 辖区建筑安全排查 → 定期建筑安全排查行动</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(850, 850)">
+    <rect x="0" y="0" width="300" height="300" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+    <text x="20" y="30" class="legend-title">Legend</text>
+
+    <!-- Node Types -->
+    <g transform="translate(20, 60)">
+      <polygon points="0,-10 12,0 0,10 -12,0" fill="#A8D5E2" stroke="#4A90A4" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">GovernancePhase</text>
+    </g>
+    <g transform="translate(20, 90)">
+      <circle r="10" fill="#E69F00" stroke="#D55E00" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">GovernanceMeasure</text>
+    </g>
+    <g transform="translate(20, 120)">
+      <circle r="8" fill="#009E73" stroke="#005F45" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">CommunityAction</text>
+    </g>
+    <g transform="translate(20, 150)">
+      <rect x="-10" y="-6" width="20" height="12" fill="#A8D5E2" stroke="#009E73" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">ExecutionStep</text>
+    </g>
+    <g transform="translate(160, 60)">
+      <polygon points="0,-10 9,-3 6,8 -6,8 -9,-3" fill="#4A90A4" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">CommunityOrg</text>
+    </g>
+    <g transform="translate(160, 90)">
+      <rect x="-10" y="-6" width="20" height="12" fill="#1E3A5F" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">PolicyDocument</text>
+    </g>
+    <g transform="translate(160, 120)">
+      <rect x="-10" y="-6" width="20" height="12" rx="3" ry="3" fill="#4A90A4" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">PolicyClause</text>
+    </g>
+    <g transform="translate(160, 150)">
+      <rect x="-10" y="-6" width="20" height="12" fill="#888888" stroke="#555555" stroke-width="1"/>
+      <text x="25" y="5" class="legend-item">DocumentSource</text>
+    </g>
+
+    <!-- Edge Types -->
+    <g transform="translate(20, 190)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#E69F00" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="40" y="5" class="legend-item">BELONGS_TO_PHASE</text>
+    </g>
+    <g transform="translate(20, 215)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#E69F00" stroke-width="3"/>
+      <text x="40" y="5" class="legend-item">OPERATIONALIZED_BY</text>
+    </g>
+    <g transform="translate(20, 240)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#009E73" stroke-width="1.5"/>
+      <text x="40" y="5" class="legend-item">HAS_STEP</text>
+    </g>
+    <g transform="translate(160, 190)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#4A90A4" stroke-width="2"/>
+      <text x="40" y="5" class="legend-item">PERFORMED_BY</text>
+    </g>
+    <g transform="translate(160, 215)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#1E3A5F" stroke-width="2"/>
+      <text x="40" y="5" class="legend-item">CONTAINS</text>
+    </g>
+    <g transform="translate(160, 240)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#E69F00" stroke-width="3" stroke-dasharray="4,2"/>
+      <text x="40" y="5" class="legend-item">MANDATES</text>
+    </g>
+    <g transform="translate(20, 265)">
+      <line x1="0" y1="0" x2="30" y2="0" stroke="#888888" stroke-width="1.5"/>
+      <text x="40" y="5" class="legend-item">DOCUMENTED_IN</text>
+    </g>
+  </g>
+</svg>

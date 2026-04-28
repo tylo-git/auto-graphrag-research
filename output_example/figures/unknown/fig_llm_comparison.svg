@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2550" height="2100" viewBox="0 0 2550 2100">
+  <defs>
+    <style>
+      .title { font-family: 'Times New Roman', serif; font-size: 42px; font-weight: bold; fill: #333333; }
+      .panel-title { font-family: 'Times New Roman', serif; font-size: 36px; font-weight: bold; fill: #333333; }
+      .axis-label { font-family: 'Times New Roman', serif; font-size: 30px; fill: #333333; }
+      .tick-label { font-family: 'Times New Roman', serif; font-size: 28px; fill: #333333; }
+      .value-label { font-family: 'Times New Roman', serif; font-size: 24px; fill: #333333; text-anchor: middle; }
+      .legend-label { font-family: 'Times New Roman', serif; font-size: 28px; fill: #333333; }
+      .annotation { font-family: 'Times New Roman', serif; font-size: 26px; fill: #333333; }
+      .caption { font-family: 'Times New Roman', serif; font-size: 28px; fill: #333333; }
+      .grid-line { stroke: #CCCCCC; stroke-width: 1; }
+      .bar-vector { fill: #ED7D31; }
+      .bar-graph { fill: #4472C4; }
+      .bar-hybrid { fill: #70AD47; }
+    </style>
+  </defs>
+
+  <!-- Main Title -->
+  <text x="1275" y="60" class="title" text-anchor="middle">Figure X. Ablation study: performance comparison of three retrieval configurations across governance phases and key quality metrics.</text>
+
+  <!-- Panel A: Overall Configuration Comparison -->
+  <g transform="translate(100, 150)">
+    <text x="600" y="0" class="panel-title" text-anchor="middle">(a) Overall Configuration Comparison</text>
+
+    <!-- Y-Axis -->
+    <line x1="100" y1="100" x2="100" y2="1100" stroke="#333333" stroke-width="2"/>
+    <text x="80" y="600" class="axis-label" transform="rotate(-90, 80, 600)" text-anchor="middle">Score</text>
+    <g class="grid-lines">
+      <line x1="100" y1="1100" x2="1150" y2="1100" class="grid-line"/>
+      <line x1="100" y1="900" x2="1150" y2="900" class="grid-line"/>
+      <line x1="100" y1="700" x2="1150" y2="700" class="grid-line"/>
+      <line x1="100" y1="500" x2="1150" y2="500" class="grid-line"/>
+      <line x1="100" y1="300" x2="1150" y2="300" class="grid-line"/>
+      <line x1="100" y1="100" x2="1150" y2="100" class="grid-line"/>
+    </g>
+    <g class="tick-labels">
+      <text x="90" y="1100" class="tick-label" text-anchor="end" dy="10">0.0</text>
+      <text x="90" y="900" class="tick-label" text-anchor="end" dy="10">0.2</text>
+      <text x="90" y="700" class="tick-label" text-anchor="end" dy="10">0.4</text>
+      <text x="90" y="500" class="tick-label" text-anchor="end" dy="10">0.6</text>
+      <text x="90" y="300" class="tick-label" text-anchor="end" dy="10">0.8</text>
+      <text x="90" y="100" class="tick-label" text-anchor="end" dy="10">1.0</text>
+    </g>
+
+    <!-- X-Axis -->
+    <line x1="100" y1="1100" x2="1150" y2="1100" stroke="#333333" stroke-width="2"/>
+    <g class="tick-labels">
+      <text x="231.25" y="1140" class="tick-label" text-anchor="middle">PMA Coverage</text>
+      <text x="493.75" y="1140" class="tick-label" text-anchor="middle">Avg Confidence</text>
+      <text x="756.25" y="1140" class="tick-label" text-anchor="middle">Structure Comp.</text>
+      <text x="1018.75" y="1140" class="tick-label" text-anchor="middle">Avg Source Count</text>
+    </g>
+
+    <!-- Bars -->
+    <g transform="translate(100, 1100) scale(1, -1)">
+      <!-- PMA Coverage -->
+      <rect x="131.25" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="193.75" y="0" width="50" height="850" class="bar-graph"/>
+      <rect x="256.25" y="0" width="50" height="1000" class="bar-hybrid"/>
+      <!-- Avg Confidence -->
+      <rect x="393.75" y="0" width="50" height="550" class="bar-vector"/>
+      <rect x="456.25" y="0" width="50" height="672" class="bar-graph"/>
+      <rect x="518.75" y="0" width="50" height="850" class="bar-hybrid"/>
+      <!-- Structure Completeness -->
+      <rect x="656.25" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="718.75" y="0" width="50" height="850" class="bar-graph"/>
+      <rect x="781.25" y="0" width="50" height="1000" class="bar-hybrid"/>
+      <!-- Avg Source Count -->
+      <rect x="918.75" y="0" width="50" height="500" class="bar-vector"/>
+      <rect x="981.25" y="0" width="50" height="380" class="bar-graph"/>
+      <rect x="1043.75" y="0" width="50" height="770" class="bar-hybrid"/>
+    </g>
+
+    <!-- Value Labels -->
+    <g class="value-labels">
+      <text x="231.25" y="80" class="value-label">1.00</text>
+      <text x="293.75" y="230" class="value-label">0.85</text>
+      <text x="356.25" y="80" class="value-label">1.00</text>
+      <text x="493.75" y="530" class="value-label">0.55</text>
+      <text x="556.25" y="408" class="value-label">0.67</text>
+      <text x="618.75" y="230" class="value-label">0.85</text>
+      <text x="756.25" y="80" class="value-label">1.00</text>
+      <text x="818.75" y="230" class="value-label">0.85</text>
+      <text x="881.25" y="80" class="value-label">1.00</text>
+      <text x="1018.75" y="580" class="value-label">0.50</text>
+      <text x="1081.25" y="700" class="value-label">0.38</text>
+      <text x="1143.75" y="310" class="value-label">0.77</text>
+    </g>
+
+    <!-- Annotations -->
+    <text x="356.25" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="618.75" y="200" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="881.25" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="1143.75" y="280" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+
+    <line x1="518.75" y1="550" x2="618.75" y2="250" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="568.75" y="400" class="annotation" text-anchor="middle" dy="-10">+54.5%</text>
+  </g>
+
+  <!-- Panel B: PMA Coverage by Governance Phase -->
+  <g transform="translate(1350, 150)">
+    <text x="600" y="0" class="panel-title" text-anchor="middle">(b) PMA Coverage by Governance Phase</text>
+
+    <!-- Y-Axis -->
+    <line x1="100" y1="100" x2="100" y2="1100" stroke="#333333" stroke-width="2"/>
+    <text x="80" y="600" class="axis-label" transform="rotate(-90, 80, 600)" text-anchor="middle">PMA Coverage Score</text>
+    <g class="grid-lines">
+      <line x1="100" y1="1100" x2="1150" y2="1100" class="grid-line"/>
+      <line x1="100" y1="900" x2="1150" y2="900" class="grid-line"/>
+      <line x1="100" y1="700" x2="1150" y2="700" class="grid-line"/>
+      <line x1="100" y1="500" x2="1150" y2="500" class="grid-line"/>
+      <line x1="100" y1="300" x2="1150" y2="300" class="grid-line"/>
+      <line x1="100" y1="100" x2="1150" y2="100" class="grid-line"/>
+    </g>
+    <g class="tick-labels">
+      <text x="90" y="1100" class="tick-label" text-anchor="end" dy="10">0.0</text>
+      <text x="90" y="900" class="tick-label" text-anchor="end" dy="10">0.2</text>
+      <text x="90" y="700" class="tick-label" text-anchor="end" dy="10">0.4</text>
+      <text x="90" y="500" class="tick-label" text-anchor="end" dy="10">0.6</text>
+      <text x="90" y="300" class="tick-label" text-anchor="end" dy="10">0.8</text>
+      <text x="90" y="100" class="tick-label" text-anchor="end" dy="10">1.0</text>
+    </g>
+
+    <!-- X-Axis -->
+    <line x1="100" y1="1100" x2="1150" y2="1100" stroke="#333333" stroke-width="2"/>
+    <g class="tick-labels">
+      <text x="231.25" y="1140" class="tick-label" text-anchor="middle">Prevention</text>
+      <text x="493.75" y="1140" class="tick-label" text-anchor="middle">Preparedness</text>
+      <text x="756.25" y="1140" class="tick-label" text-anchor="middle">Response</text>
+      <text x="1018.75" y="1140" class="tick-label" text-anchor="middle">Recovery</text>
+    </g>
+
+    <!-- Bars -->
+    <g transform="translate(100, 1100) scale(1, -1)">
+      <!-- Prevention -->
+      <rect x="131.25" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="193.75" y="0" width="50" height="800" class="bar-graph"/>
+      <rect x="256.25" y="0" width="50" height="1000" class="bar-hybrid"/>
+      <!-- Preparedness -->
+      <rect x="393.75" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="456.25" y="0" width="50" height="800" class="bar-graph"/>
+      <rect x="518.75" y="0" width="50" height="1000" class="bar-hybrid"/>
+      <!-- Response -->
+      <rect x="656.25" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="718.75" y="0" width="50" height="1000" class="bar-graph"/>
+      <rect x="781.25" y="0" width="50" height="1000" class="bar-hybrid"/>
+      <!-- Recovery -->
+      <rect x="918.75" y="0" width="50" height="1000" class="bar-vector"/>
+      <rect x="981.25" y="0" width="50" height="800" class="bar-graph"/>
+      <rect x="1043.75" y="0" width="50" height="1000" class="bar-hybrid"/>
+    </g>
+
+    <!-- Value Labels -->
+    <g class="value-labels">
+      <text x="231.25" y="80" class="value-label">1.00</text>
+      <text x="293.75" y="280" class="value-label">0.80</text>
+      <text x="356.25" y="80" class="value-label">1.00</text>
+      <text x="493.75" y="80" class="value-label">1.00</text>
+      <text x="556.25" y="280" class="value-label">0.80</text>
+      <text x="618.75" y="80" class="value-label">1.00</text>
+      <text x="756.25" y="80" class="value-label">1.00</text>
+      <text x="818.75" y="80" class="value-label">1.00</text>
+      <text x="881.25" y="80" class="value-label">1.00</text>
+      <text x="1018.75" y="80" class="value-label">1.00</text>
+      <text x="1081.25" y="280" class="value-label">0.80</text>
+      <text x="1143.75" y="80" class="value-label">1.00</text>
+    </g>
+
+    <!-- Annotations -->
+    <text x="356.25" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="618.75" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="881.25" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+    <text x="1143.75" y="50" class="annotation" text-anchor="middle" font-weight="bold">Proposed System</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(850, 1350)">
+    <rect x="0" y="0" width="40" height="40" class="bar-vector"/>
+    <text x="50" y="30" class="legend-label">Vector RAG</text>
+    <rect x="250" y="0" width="40" height="40" class="bar-graph"/>
+    <text x="300" y="30" class="legend-label">Graph RAG</text>
+    <rect x="500" y="0" width="40" height="40" class="bar-hybrid"/>
+    <text x="550" y="30" class="legend-label">Hybrid (Proposed)</text>
+  </g>
+
+  <!-- Caption -->
+  <text x="1275" y="1500" class="caption" text-anchor="middle">Performance comparison of retrieval configurations. (a) Overall quality metrics across 20 questions. (b) P-M-A coverage by governance phase. All configurations use the same LLM (gpt-5-mini).</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333333" />
+    </marker>
+  </defs>
+</svg>

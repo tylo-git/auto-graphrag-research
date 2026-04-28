@@ -1,0 +1,57 @@
+{
+  "question": "社区应急预案应包含哪些核心内容？",
+  "answer": "【政策依据】\n- 根据提供的知识图谱检索结果，未能检索到与“应急预案核心内容”直接相关的政策文件或治理措施记录，因此无法基于图谱列出具体的政策依据或文件名。（Cypher查询 Step1、Step2 结果：未检索到相关治理措施）\n\n【治理措施】\n- 当前证据不足，知识图谱中没有返回关于“应急组织与职责、风险与资源评估、预警与信息发布、应急响应程序/触发条件、人员分工与联络方式”等关键条目的治理措施条目，因此无法从图谱中直接列出或引用具体治理措施内容。（Cypher查询 Step1、Step2 结果：未检索到相关治理措施）\n\n【社区行动】\n- 由于检索结果为空，不能从现有证据中提取或引用社区层面应包含的具体行动清单或案例说明。任何关于“社区应急预案应包含哪些核心内容”的具体建议，若要作为正式依据，需先检索/补全相应的政策或治理措施来源后才能提供。（Cypher查询 Step1、Step2 结果：未检索到相关治理措施）\n\n【执行步骤】\n为获得可引用的、基于知识图谱的正式答案，建议按下列步骤补检证据并再咨询；下列步骤均基于当前检索未获结果的事实：\n1. 扩展/调整知识图谱检索关键词（并再次查询），例如针对“预案”、“应急预案”、“应急处置预案”、“社区预案”等通用词进行全文匹配查询，以覆盖可能的命名差异。（参考：当前Cypher查询返回为空，需更广泛检索；Cypher查询 Step1、Step2 结果）\n   - 建议示例查询（供操作，不作为内容结论）：MATCH (m:GovernanceMeasure) WHERE m.name CONTAINS '预案' OR m.description CONTAINS '应急' RETURN m LIMIT 50\n2. 检索其他相关节点类型：如 PolicyDocument、CaseStudy、CommunityPlan、Regulation 等节点，并关联查找其包含的条款或措施条目，确保不漏检政策文件或案例库中的条目。（依据：当前查询仅针对 GovernanceMeasure，未返回记录；Cypher查询 Step1、Step2 结果）\n   - 建议示例查询：MATCH (p:PolicyDocument) WHERE p.title CONTAINS '应急' RETURN p LIMIT 50\n3. 若图谱中确实缺失，应联系知识图谱维护方补录权威来源（如国家/省/市应急管理部门发布的社区应急预案模板、相关行业标准或典型案例），并在图谱中建立与 GovernanceMeasure 的关联后再检索。（依据：当前检索无结果）\n4. 在获取到具体政策/措施条目后，可按照“政策依据→治理措施→社区行动”层级提炼并输出可操作的核心内容，同时在每一条陈述后标注对应的政策文件名或措施名称以满足可追溯性。（依据：当前检索结果未提供可追溯条目）\n5. 如需我代为执行第二轮检索，请提供额外的关键词、可能的文件名或允许我使用更广泛的标签/节点来查询；在取得检索结果后，我将基于检索到的证据按指定格式（【政策依据】【治理措施】【社区行动】【执行步骤】）给出具体内容并逐条标注来源。（依据：当前Cypher查询 Step1、Step2 结果）\n\n说明：当前回答严格基于提供的知识图谱检索证据；因检索未返回相关治理措施条目，无法在此列出“社区应急预案的核心内容”。若您同意，我可以按上述“执行步骤”进行二次检索或指导填补图谱证据后再生成完整答案。 （Cypher查询 Step1、Step2 结果）",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '应急组织与职责' OR m.description CONTAINS '应急组织与职责' OR m.name CONTAINS '风险与资源评估' OR m.description CONTAINS '风险与资源评估' OR m.name CONTAINS '预警与信息发布' OR m.description CONTAINS '预警与信息发布' OR m.name CONTAINS '应急响应程序/触发条件' OR m.description CONTAINS '应急响应程序/触发条件' OR m.name CONTAINS '人员分工与联络方式' OR m.description CONTAINS '人员分工与联络方式') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 129.9
+    },
+    {
+      "step_name": "Fallback: broader keyword search",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE m.name CONTAINS '应急组织与职责' OR m.description CONTAINS '应急组织与职责'\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nLIMIT 10",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 94.5
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '应急组织与职责' OR m.description CONTAINS '应急组织与职责' OR m.name CONTAINS '风险与资源评估' OR m.description CONTAINS '风险与资源评估' OR m.name CONTAINS '预警与信息发布' OR m.description CONTAINS '预警与信息发布' OR m.name CONTAINS '应急响应程序/触发条件' OR m.description CONTAINS '应急响应程序/触发条件' OR m.name CONTAINS '人员分工与联络方式' OR m.description CONTAINS '人员分工与联络方式') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 0 records (129.9ms)\n\n──────────────────────────────────────────────────\nStep 2: Fallback: broader keyword search\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE m.name CONTAINS '应急组织与职责' OR m.description CONTAINS '应急组织与职责'\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nLIMIT 10\nResults: 0 records (94.5ms)",
+  "evidence": [],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "top_down",
+    "key_entities": [
+      "应急组织与职责",
+      "风险与资源评估",
+      "预警与信息发布",
+      "应急响应程序/触发条件",
+      "人员分工与联络方式",
+      "疏散与避难方案",
+      "物资与后勤保障",
+      "医疗救护与心理疏导",
+      "演练与培训计划",
+      "恢复重建与善后处置",
+      "法律依据与管理制度"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "匹配标注为“社区应急预案”的Policy节点，向下关联包含的Measure节点（如风险评估、组织机构、预警、疏散、物资保障等），再展开到Action节点（具体触发条件、步骤、责任人、联系方式、资源清单、演练计划）"
+  },
+  "confidence": 0.1,
+  "mode": "graph_only",
+  "latency_seconds": 33.32
+}

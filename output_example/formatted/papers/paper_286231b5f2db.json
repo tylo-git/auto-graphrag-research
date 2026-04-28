@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_286231b5f2db",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "A Benchmark for RAG Systems in Domain-Specific Knowledge Intensive Tasks",
+    "date": "2023-09-10",
+    "authority": "Chen, J., Lin, H., Han, X., Sun, L.",
+    "url": "10.48550/arXiv.2309.01431",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "arXiv preprint",
+    "doi": "10.48550/arXiv.2309.01431"
+  },
+  "content": {
+    "full_text": "We present CRUD-RAG, a comprehensive benchmark for evaluating retrieval-augmented generation systems on domain-specific knowledge-intensive tasks. The benchmark covers four RAG components: create, read, update, and delete, enabling fine-grained evaluation of RAG system capabilities. Results show that graph-based RAG systems consistently outperform chunk-based approaches on complex multi-hop reasoning tasks.",
+    "scope": "RAG benchmark, retrieval-augmented generation, domain-specific, multi-hop",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

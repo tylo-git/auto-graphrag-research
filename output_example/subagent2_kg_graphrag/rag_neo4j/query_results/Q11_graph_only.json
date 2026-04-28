@@ -1,0 +1,53 @@
+{
+  "question": "社区震后损失评估如何开展？",
+  "answer": "【政策依据】\n- 无可用政策依据：根据对知识图谱的检索，针对“社区震后损失评估/快速初步评估/详细损失与损毁评估/建筑物损毁/人员伤亡与伤情评估”等关键词，在“响应”和“恢复”阶段未检索到任何政策或措施条目（Cypher查询步骤1、步骤2 均返回0条记录）【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n\n【治理措施】\n- 无已登记治理措施：知识图谱中未找到与“社区震后损失评估”相关的治理措施条目，因此无法列举具体的治理措施、类别或优先级信息【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n\n【社区行动】\n- 无社区实践记录：检索未返回任何社区层面已实施的案例或行动记录，不能据此提供社区已采取的具体行动或经验总结【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n\n【执行步骤】\n- 证据不足，无法基于知识图谱直接给出执行步骤或操作流程：当前检索未获得对应条目，故无法提供经引用的、来源可核的操作性步骤【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n- 建议获取或补充证据以便生成可操作步骤（基于当前检索结果的建议）：\n  1. 在知识图谱中补录或链接相关政策/指南/案例（例如政府或应急管理部门关于震后损失评估的规范文件、快速评估表格、详细损失评估方法论、社区案例报告等），以便后续检索能产出依据【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n  2. 重试或扩展检索关键词（例如“快速评估”“损失评估”“震后评估表格”“建筑物损毁评估”等），或放宽阶段过滤条件，再次运行Cypher查询以查找可能存在但未被当前关键词覆盖的条目【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n  3. 如需，我可以提供可直接运行的Cypher查询模板，帮助检索更广泛的相关条目并返回可引用的证据（当前回答未执行这些扩展查询）【来源：知识图谱Cypher查询结果（步骤1、步骤2）】。\n\n说明：以上结论严格基于所给的知识图谱检索结果；如您能提供具体的政策文件名称、措施名称或允许我对知识图谱执行更广泛的查询，我可在有证据的前提下，按【政策依据】【治理措施】【社区行动】【执行步骤】格式给出详尽、可引用的指导。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区震后损失评估' OR m.description CONTAINS '社区震后损失评估' OR m.name CONTAINS '快速初步评估' OR m.description CONTAINS '快速初步评估' OR m.name CONTAINS '详细损失与损毁评估' OR m.description CONTAINS '详细损失与损毁评估' OR m.name CONTAINS '建筑物损毁' OR m.description CONTAINS '建筑物损毁' OR m.name CONTAINS '人员伤亡与伤情评估' OR m.description CONTAINS '人员伤亡与伤情评估') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 16.0
+    },
+    {
+      "step_name": "Fallback: broader keyword search",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE m.name CONTAINS '社区震后损失评估' OR m.description CONTAINS '社区震后损失评估'\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nLIMIT 10",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 9.1
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '社区震后损失评估' OR m.description CONTAINS '社区震后损失评估' OR m.name CONTAINS '快速初步评估' OR m.description CONTAINS '快速初步评估' OR m.name CONTAINS '详细损失与损毁评估' OR m.description CONTAINS '详细损失与损毁评估' OR m.name CONTAINS '建筑物损毁' OR m.description CONTAINS '建筑物损毁' OR m.name CONTAINS '人员伤亡与伤情评估' OR m.description CONTAINS '人员伤亡与伤情评估') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 0 records (16.0ms)\n\n──────────────────────────────────────────────────\nStep 2: Fallback: broader keyword search\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE m.name CONTAINS '社区震后损失评估' OR m.description CONTAINS '社区震后损失评估'\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nLIMIT 10\nResults: 0 records (9.1ms)",
+  "evidence": [],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "社区震后损失评估",
+      "快速初步评估",
+      "详细损失与损毁评估",
+      "建筑物损毁",
+      "人员伤亡与伤情评估",
+      "基础设施与公共服务损失",
+      "经济损失估算",
+      "数据采集（实地调查、遥感/无人机、行政数据）",
+      "GIS与信息管理",
+      "多部门协同与报告"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match Community node -> AssessmentType nodes (rapid, detailed) -> DataSource nodes (field teams, remote sensing, administrative records) -> Method nodes (surveys, GIS analysis, modelling) -> Output nodes (damage report, casualty list, infrastructure status, economic loss estimate) with edges indicating performed_by (actors: local government, emergency services, NGOs) and produces/uses relationships."
+  },
+  "confidence": 0.1,
+  "mode": "graph_only",
+  "latency_seconds": 30.23
+}

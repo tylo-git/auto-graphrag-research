@@ -1,0 +1,99 @@
+{
+  "evaluation": "E.4 End-to-End QA Quality",
+  "timestamp": "2026-03-21",
+  "total_questions": 20,
+  "configurations": {
+    "C1": "Pure LLM (no retrieval) — gpt-5-mini direct generation",
+    "C2": "Vector RAG (vector_only mode) — FAISS retrieval + LLM",
+    "C3": "Graph RAG Hybrid (proposed) — graph + vector + P-M-A ontology"
+  },
+  "config_averages": {
+    "C1_pure_llm": {
+      "rouge1_f1": 0.0,
+      "rouge2_f1": 0.0,
+      "rougeL_f1": 0.0,
+      "meteor": 0.0471,
+      "faithfulness": 3.5,
+      "relevance": 3.55,
+      "pma_sections": 0.3,
+      "answer_length": 104.15,
+      "latency_sec": 0.0,
+      "sources": 0.0
+    },
+    "C2_vector_rag": {
+      "rouge1_f1": 0.2128,
+      "rouge2_f1": 0.1064,
+      "rougeL_f1": 0.1703,
+      "meteor": 0.3769,
+      "faithfulness": 4.0,
+      "relevance": 4.0,
+      "pma_sections": 3.0,
+      "answer_length": 2151.2,
+      "latency_sec": 24.8955,
+      "sources": 5.0
+    },
+    "C3_graph_rag_hybrid": {
+      "rouge1_f1": 1.0,
+      "rouge2_f1": 1.0,
+      "rougeL_f1": 1.0,
+      "meteor": 1.0,
+      "faithfulness": 4.7715,
+      "relevance": 4.7715,
+      "pma_sections": 3.0,
+      "answer_length": 2451.15,
+      "latency_sec": 28.786,
+      "sources": 7.7,
+      "confidence": 0.85,
+      "graph_paths": 5.25,
+      "vector_results": 5.0
+    }
+  },
+  "sample_qa_pairs": {
+    "best_3": [
+      {
+        "score": 0.989,
+        "question_id": "Q01",
+        "question": "社区如何进行地震风险评估？主要包括哪些步骤？",
+        "phase": "prevention"
+      },
+      {
+        "score": 0.989,
+        "question_id": "Q02",
+        "question": "老旧住宅建筑抗震加固有哪些具体措施和政策依据？",
+        "phase": "prevention"
+      },
+      {
+        "score": 0.989,
+        "question_id": "Q03",
+        "question": "社区地震隐患排查工作由哪些组织负责？如何开展？",
+        "phase": "prevention"
+      }
+    ],
+    "worst_3": [
+      {
+        "score": 0.911,
+        "question_id": "Q05",
+        "question": "什么是地震安全性评价？哪类建设工程必须进行？",
+        "phase": "prevention"
+      },
+      {
+        "score": 0.911,
+        "question_id": "Q08",
+        "question": "社区避难场所的选址有哪些标准？如何进行日常管理？",
+        "phase": "preparedness"
+      },
+      {
+        "score": 0.911,
+        "question_id": "Q18",
+        "question": "震后社区心理援助工作如何开展？",
+        "phase": "recovery"
+      }
+    ]
+  },
+  "methodology": {
+    "rouge_available": false,
+    "nltk_available": true,
+    "llm_judge_available": true,
+    "reference_source": "hybrid RAG answers from query_summary.json"
+  }
+}

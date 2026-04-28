@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_ed3e08dfcee5",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "社区地震应急响应的组织协调机制研究",
+    "date": "2021-03-15",
+    "authority": "顾方澄, 李萍, 邓磊",
+    "url": "10.16149/j.cnki.23-1523.2021.01.006",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "公共管理学报",
+    "doi": "10.16149/j.cnki.23-1523.2021.01.006"
+  },
+  "content": {
+    "full_text": "本文从组织理论视角，分析了地震应急响应中社区、街道、政府各层级的协调机制。通过汶川地震典型案例分析，识别了现行应急协调体系中的若干结构性问题，并提出了以社区为核心的扁平化应急协调机制改进方案。",
+    "scope": "地震应急, 组织协调, 社区, 机制",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

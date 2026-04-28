@@ -1,0 +1,8 @@
+Ref,Authors,Year,Domain,KG Scale,Construction Method,Entity Types,Graph DB,LLM Used,Evaluation,Limitations
+[1],Yao L et al.,2025,Earthquake emergency,Emergency-scale,KG construction + RAG pipeline,"Events, agencies, resources",Not specified,Yes (RAG generation),QA accuracy,Flat ontology; macro-level; no community governance
+[2],Zhou W et al.,2025,Earthquake emergency information,Domain-scale,LLM-based entity/relation extraction,"Emergency entities, relations",Not specified,Yes (extraction + QA),89-90% QA accuracy,Flat schema; no cross-level reasoning
+[3],Liu S et al.,2025,Earthquake emergency rescue,Spatiotemporal,Multimodal deep learning,"Spatiotemporal entities, events",Not specified,No (deep learning),Extraction F1,Macro-level focus; no governance hierarchy
+[4],"Chen M, Cao X",2025,Disaster early warning,Multi-source,NER + multi-source fusion,"Warning entities, sensors, events",Not specified,No,Warning accuracy,No governance entities; early warning only
+[8],Zhao Y et al.,2025,Mineral resources,Domain-scale,LLM-driven rapid construction,"Geological entities, mineral types",Not specified,Yes (extraction),Extraction accuracy,Different domain; no disaster governance
+[13],Li et al.,2025,Earthquake news,Event-scale,LLM extraction from news text,"Events, locations, casualties",Not specified,Yes (extraction),Extraction F1,News data only; no policy or governance layer
+[14],Mu et al.,2024,Emergency resources,Resource-focused,Schema-based extraction,"Resources, locations, supply chains",Not specified,No,Resource allocation efficiency,Resource-centric only; no governance process modeling

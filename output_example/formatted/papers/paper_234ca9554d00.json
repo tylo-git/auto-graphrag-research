@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_234ca9554d00",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Impact of left-behind duration on depression and anxiety in rural adolescents from mountainous areas and the moderating role of community resilience post-earthquake",
+    "date": "2025-01-01",
+    "authority": "Yong Xiang, Hao Yin, Jiaocan Yang, Donghu Chen, Jingjing Zhang",
+    "url": "10.3389/fpsyt.2025.1606762",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Frontiers in Psychiatry",
+    "doi": "10.3389/fpsyt.2025.1606762"
+  },
+  "content": {
+    "full_text": "Introduction Adolescents in the mountainous regions of western Sichuan, China, are frequently exposed to earthquake disasters and often experience prolonged separation from parents due to labor migration. Previous studies have shown that both earthquake exposure and left-behind experiences negatively impact adolescent mental health, but the moderating role of community resilience remains underexplored. Methods This study conducted a cross-sectional survey in 2023 among 541 rural adolescents (aged 12–18) affected by the 2022 Luding earthquake. Standardized instruments — the Kutcher Adolescent Depression Scale (KADS-6), the Generalized Anxiety Disorder Scale (GAD-7), and the 10-item Conjoint Community Resiliency Assessment Measure (CCRAM-10) — were used to measure depression, anxiety, and perceived community resilience, respectively. Moderation analysis was conducted using Hayes' PROCESS macro (Model 1), with simple slopes and Johnson-Neyman techniques applied. Results The duration of left-behind status was significantly and positively associated with depressive and anxiety symptoms. Perceived community resilience was negatively associated with these outcomes and moderated the relationship between left-behind duration and mental health. Specifically, higher levels of community resilience attenuated—but did not eliminate—the adverse effects of prolonged parental absence. Discussion Findings highlight the dual burden of disaster exposure and family separation on adolescent mental health in rural mountainous settings. Community resilience, encompassing leadership, preparedness, trust, and social cohesion, offers partial buffering effects. The results underscore the need for targeted psychological interventions and community-based resilience building to protect vulnerable youth in disaster-affected areas.",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1400" width="2000" height="1400">
+  <rect width="2000" height="1400" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#333333">
+    <text x="1000" y="50" font-size="24" font-weight="bold">PRISMA 2020 Flow Diagram</text>
+  </g>
+  <g transform="translate(50, 100)" font-family="Arial, Helvetica, sans-serif">
+    <!-- Identification Phase -->
+    <g transform="translate(0, 0)">
+      <rect x="50" y="0" width="400" height="180" rx="8" ry="8" fill="#A8D5E2" stroke="#4A90A4" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Identification</text>
+      <text x="70" y="60" font-size="12" fill="#333333" text-anchor="start">Records identified from:</text>
+      <text x="70" y="85" font-size="12" fill="#333333" text-anchor="start">Databases (n = 732)</text>
+      <text x="90" y="110" font-size="10" fill="#555555" text-anchor="start">- Semantic Scholar (n = 328)</text>
+      <text x="90" y="130" font-size="10" fill="#555555" text-anchor="start">- arXiv (n = 152)</text>
+      <text x="90" y="150" font-size="10" fill="#555555" text-anchor="start">- Google Scholar (n = 221)</text>
+      <text x="90" y="170" font-size="10" fill="#555555" text-anchor="start">- IEEE Xplore (n = 31)</text>
+    </g>
+    <g transform="translate(500, 0)">
+      <rect x="50" y="0" width="400" height="180" rx="8" ry="8" fill="#A8D5E2" stroke="#4A90A4" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">Identification</text>
+      <text x="250" y="70" font-size="12" fill="#333333" text-anchor="middle">Records identified from:</text>
+      <text x="250" y="100" font-size="12" fill="#333333" text-anchor="middle">Zotero Baseline (n = 8)</text>
+    </g>
+    <line x1="250" y1="180" x2="250" y2="230" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="750" y1="180" x2="750" y2="230" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="250" y1="230" x2="750" y2="230" stroke="#555555" stroke-width="2"/>
+    <line x1="500" y1="230" x2="500" y2="280" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Screening Phase -->
+    <g transform="translate(250, 280)">
+      <rect x="50" y="0" width="400" height="100" rx="8" ry="8" fill="#FFE0B2" stroke="#E69F00" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="middle">Screening</text>
+      <text x="250" y="60" font-size="12" fill="#333333" text-anchor="middle">Records after duplicates removed</text>
+      <text x="250" y="85" font-size="12" fill="#333333" text-anchor="middle">(n = 614)</text>
+    </g>
+    <line x1="700" y1="330" x2="800" y2="330" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(800, 280)">
+      <rect x="0" y="0" width="300" height="100" rx="8" ry="8" fill="#FFCDD2" stroke="#D55E00" stroke-width="2"/>
+      <text x="150" y="40" font-size="12" fill="#333333" text-anchor="middle">Duplicate records removed</text>
+      <text x="150" y="70" font-size="12" fill="#333333" text-anchor="middle">(n = 126)</text>
+    </g>
+    <line x1="500" y1="380" x2="500" y2="430" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <g transform="translate(250, 430)">
+      <rect x="50" y="0" width="400" height="100" rx="8" ry="8" fill="#FFE0B2" stroke="#E69F00" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="middle">Screening</text>
+      <text x="250" y="60" font-size="12" fill="#333333" text-anchor="middle">Records screened (Title/Abstract)</text>
+      <text x="250" y="85" font-size="12" fill="#333333" text-anchor="middle">(n = 614)</text>
+    </g>
+    <line x1="700" y1="480" x2="800" y2="480" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(800, 430)">
+      <rect x="0" y="0" width="300" height="100" rx="8" ry="8" fill="#FFCDD2" stroke="#D55E00" stroke-width="2"/>
+      <text x="150" y="40" font-size="12" fill="#333333" text-anchor="middle">Records excluded</text>
+      <text x="150" y="70" font-size="12" fill="#333333" text-anchor="middle">(n = 528)</text>
+    </g>
+    <line x1="500" y1="530" x2="500" y2="580" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Eligibility Phase -->
+    <g transform="translate(250, 580)">
+      <rect x="50" y="0" width="400" height="100" rx="8" ry="8" fill="#FFE0B2" stroke="#E69F00" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="middle">Eligibility</text>
+      <text x="250" y="60" font-size="12" fill="#333333" text-anchor="middle">Full-text articles assessed for eligibility</text>
+      <text x="250" y="85" font-size="12" fill="#333333" text-anchor="middle">(n = 86)</text>
+    </g>
+    <line x1="700" y1="630" x2="800" y2="630" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(800, 580)">
+      <rect x="0" y="0" width="350" height="160" rx="8" ry="8" fill="#FFCDD2" stroke="#D55E00" stroke-width="2"/>
+      <text x="175" y="30" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">Full-text articles excluded (n = 64)</text>
+      <text x="20" y="60" font-size="11" fill="#333333" text-anchor="start">- No full text (n = 8)</text>
+      <text x="20" y="85" font-size="11" fill="#333333" text-anchor="start">- Purely theoretical (n = 18)</text>
+      <text x="20" y="110" font-size="11" fill="#333333" text-anchor="start">- Out of scope (n = 28)</text>
+      <text x="20" y="135" font-size="11" fill="#333333" text-anchor="start">- Non-English (n = 10)</text>
+    </g>
+    <line x1="500" y1="680" x2="500" y2="780" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Included Phase -->
+    <g transform="translate(250, 780)">
+      <rect x="50" y="0" width="400" height="100" rx="8" ry="8" fill="#C8E6C9" stroke="#009E73" stroke-width="2"/>
+      <text x="250" y="30" font-size="14" font-weight="bold" fill="#009E73" text-anchor="middle">Included</text>
+      <text x="250" y="60" font-size="12" fill="#333333" text-anchor="middle">Studies included in review</text>
+      <text x="250" y="85" font-size="12" fill="#333333" text-anchor="middle">(n = 22)</text>
+    </g>
+    <line x1="500" y1="880" x2="500" y2="930" stroke="#555555" stroke-width="2"/>
+    <line x1="200" y1="930" x2="800" y2="930" stroke="#555555" stroke-width="2"/>
+    <line x1="200" y1="930" x2="200" y2="980" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="400" y1="930" x2="400" y2="980" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="600" y1="930" x2="600" y2="980" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="800" y1="930" x2="800" y2="980" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <g transform="translate(50, 980)">
+      <rect x="0" y="0" width="250" height="100" rx="8" ry="8" fill="#C8E6C9" stroke="#009E73" stroke-width="2"/>
+      <text x="125" y="40" font-size="11" fill="#333333" text-anchor="middle">Sec 3: Community Governance & DRR</text>
+      <text x="125" y="70" font-size="11" fill="#333333" text-anchor="middle">(n = 3)</text>
+    </g>
+    <g transform="translate(325, 980)">
+      <rect x="0" y="0" width="250" height="100" rx="8" ry="8" fill="#C8E6C9" stroke="#009E73" stroke-width="2"/>
+      <text x="125" y="40" font-size="11" fill="#333333" text-anchor="middle">Sec 4: KG in Disaster Management</text>
+      <text x="125" y="70" font-size="11" fill="#333333" text-anchor="middle">(n = 7)</text>
+    </g>
+    <g transform="translate(600, 980)">
+      <rect x="0" y="0" width="250" height="100" rx="8" ry="8" fill="#C8E6C9" stroke="#009E73" stroke-width="2"/>
+      <text x="125" y="40" font-size="11" fill="#333333" text-anchor="middle">Sec 5: RAG & Graph RAG</text>
+      <text x="125" y="70" font-size="11" fill="#333333" text-anchor="middle">(n = 8)</text>
+    </g>
+    <g transform="translate(875, 980)">
+      <rect x="0" y="0" width="250" height="100" rx="8" ry="8" fill="#C8E6C9" stroke="#009E73" stroke-width="2"/>
+      <text x="125" y="40" font-size="11" fill="#333333" text-anchor="middle">Sec 6: LLMs & KGQA</text>
+      <text x="125" y="70" font-size="11" fill="#333333" text-anchor="middle">(n = 4)</text>
+    </g>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555555"/>
+    </marker>
+  </defs>
+</svg>

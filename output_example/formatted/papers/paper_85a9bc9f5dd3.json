@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_85a9bc9f5dd3",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Earthquake Recovery Governance: Community Agency and Institutional Support",
+    "date": "2022-01-01",
+    "authority": "Tierney, K., Oliver-Smith, A.",
+    "url": "10.1080/24694452.2021.1952044",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Annals of the American Association of Geographers",
+    "doi": "10.1080/24694452.2021.1952044"
+  },
+  "content": {
+    "full_text": "Drawing on recovery research from multiple earthquake disasters, this paper theorizes the relationship between community agency and institutional support in earthquake recovery governance. We argue that effective recovery requires a hybrid governance model that enables community self-organization while providing targeted institutional resources and coordination. Case studies from Haiti (2010), Nepal (2015), and Japan (2011) illustrate the framework.",
+    "scope": "earthquake recovery, governance, community agency, institutional support",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

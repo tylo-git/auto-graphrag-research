@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_56325fe5e245",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "应急预案演练让社区居民'真感受'地震应急",
+    "date": "2024-05-12",
+    "authority": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/sh/2024/05-12/example3.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "中国新闻网5月12日电 全国防灾减灾日当天，各地社区掀起应急演练热潮，在形式和内容上不断创新，让社区居民真正感受到地震应急的实战氛围。\n\n上海市徐汇区某社区创新采用'实景+沉浸式'演练模式，模拟夜间地震情景，在黑暗环境中组织居民疏散，充分暴露了普通居民在夜间紧急情况下的心理和行动障碍，针对性地提高了演练效果。\n\n杭州市某社区则在演练中加入了'真实伤情'模拟环节，由经过培训的社区志愿者扮演伤员，检验医救小组的急救技能，演练结束后进行专业点评和技能补充培训。\n\n专家指出，地震应急演练效果的关键在于'真实感'，演练情景越接近实际，居民在真实灾害中的行为越可能接近训练结果。应鼓励各社区因地制宜创新演练方式，避免流于形式。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

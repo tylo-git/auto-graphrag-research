@@ -1,0 +1,33 @@
+{
+  "formatted_id": "paper_d32297c30943",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "prevention",
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "防震减灾示范社区建设效果评估研究",
+    "date": "2021-10-20",
+    "authority": "钱汇, 吴小虎, 程芳",
+    "url": "10.19987/j.dzkxjz.2021.10.006",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "地震科学进展",
+    "doi": "10.19987/j.dzkxjz.2021.10.006"
+  },
+  "content": {
+    "full_text": "本文对全国100个'防震减灾示范社区'建设效果进行了系统评估，建立了包含组织建设、宣传教育、预案演练、物资准备、特殊群体保障等维度的评估指标体系，分析了东中西部地区示范社区建设的差异，并提出了进一步提升建设质量的建议。",
+    "scope": "防震减灾示范社区, 建设效果, 评估指标体系",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

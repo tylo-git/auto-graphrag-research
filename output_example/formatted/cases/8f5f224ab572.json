@@ -1,0 +1,40 @@
+{
+  "formatted_id": "8f5f224ab572",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\cases\\8f5f224ab572.json",
+  "source_type": "case_report",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "CaseStudy",
+    "CommunityAction",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "2017年九寨沟地震",
+    "date": "2017-08-08",
+    "authority": "",
+    "url": "https://www.cea.gov.cn/cea/xwzx/gzdt/2018/jiuzhaigou_assessment.html",
+    "jurisdiction": "",
+    "doc_type": "case_report"
+  },
+  "content": {
+    "full_text": "九寨沟地震社区与景区应急响应评估报告\n\n一、地震概况\n2017年8月8日21时19分，四川省阿坝藏族羌族自治州九寨沟县（北纬33.2度，东经103.8度）发生7.0级地震，造成25人死亡、525人受伤，直接经济损失80.4亿元。\n\n二、特殊性：社区—景区双重应急响应\n九寨沟是国家5A级景区，地震发生时有大量游客在景区内。应急响应同时面对：\n本地社区居民（约2.2万人）和景区游客（约4万人）两类群体的安置需求。\n\n三、社区应急响应经验\n3.1 社区预案启动迅速\n九寨沟县各社区在2008年汶川地震后建立了完善的应急预案，地震发生后30分钟内，县城社区基本完成了居民的初步疏散，预案执行效果良好。\n\n3.2 社区志愿者协助游客安置\n社区志愿者队伍在政府统一指挥下，协助旅游管理部门引导游客有序撤离，避免了大规模踩踏等次生事故。\n\n3.3 多语言应急广播发挥重要作用\n景区和县城的多语言应急广播（中英日韩等）及时传达避险指令，有效引导了游客疏散。\n\n四、主要经验教训\n（1）旅游型社区需要同时考虑本地居民和游客的应急需求；\n（2）多语言信息发布能力是旅游型社区的必备能力；\n（3）平时旅游服务体系可转化为应急响应资源；\n（4）景区与社区应急预案需要有效衔接。",
+    "scope": "",
+    "lessons_learned": [
+      "旅游型社区需兼顾居民和游客需求",
+      "多语言应急能力是必备条件",
+      "旅游设施可转化为应急资源",
+      "景区与社区预案需有效衔接"
+    ],
+    "community_actions": [
+      "30分钟内完成社区居民初步疏散",
+      "志愿者协助游客有序撤离",
+      "多语言应急广播指引疏散",
+      "县城设置游客临时安置点",
+      "社区配合景区恢复评估工作"
+    ]
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

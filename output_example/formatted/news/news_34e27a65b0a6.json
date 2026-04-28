@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_34e27a65b0a6",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "定日地震应对：基层应急治理体系的关键作用",
+    "date": "2025-01-15",
+    "authority": "新华网",
+    "url": "https://www.xinhuanet.com/2025-01/15/c_example.htm",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2025年定日地震"
+  },
+  "content": {
+    "full_text": "新华网拉萨1月15日电 2025年1月7日西藏定日6.8级地震发生后，灾区基层应急治理体系经受了检验。记者采访发现，在专业救援力量到达之前，灾区村委会、村干部和村民自发组织的自救互救行动，为抢救生命争取了宝贵时间。\n\n定日县某村党支部书记介绍，地震发生后，他立即组织村里年轻力壮的村民分组行动，一组从废墟中救出被埋老人，另一组负责照顾伤员和联络，第三组保障寺庙（临时避难聚集点）的秩序和伤员安置。这种分工是平时应急预案培训的结果。\n\n西藏自治区应急管理厅官员表示，此次定日地震的应急响应表明，提升农牧区村级应急能力迫在眉睫，下一步将把西藏农牧区村级应急能力建设作为重要工程，推进应急预案全覆盖、志愿队伍建设和物资储备配置。\n\n专家指出，高原偏远农村社区的特殊性决定了必须更加强调社区自主应急能力，不能依赖外部救援力量的快速到达。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_557ebf412799",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "心理援助也是防震减灾：社区震后心理疏导实践",
+    "date": "2023-09-16",
+    "authority": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/sh/2023/09-16/example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "地震造成的心理创伤同样需要关注和干预。近年来，越来越多的社区将心理援助纳入地震应急准备和灾后恢复工作体系，重视居民的心理健康和社区心理韧性建设。\n\n北京大学心理学教授李华介绍，地震造成的创伤后应激障碍（PTSD）发病率约为受灾人口的5%-15%，如不及时干预，可能影响社区长期恢复。\n\n成都市某社区率先建立了'社区心理援助网络'，由经过培训的心理志愿者组成，在震后阶段主动识别和关注心理脆弱居民，提供情绪支持和心理疏导，并与专业心理机构建立了转介合作机制。\n\n该社区在2023年一次模拟演练中发现，超过30%的居民对地震存在明显焦虑，针对这一情况，社区开展了专项心理教育活动，帮助居民认知和管理地震相关焦虑。\n\n专家建议，社区地震应急预案应明确包含心理援助内容，培训至少2-3名具备基本心理援助技能的志愿者，并建立与专业心理机构的转介渠道。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

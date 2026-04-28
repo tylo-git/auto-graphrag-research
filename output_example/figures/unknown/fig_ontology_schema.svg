@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3**Coding SVG Structures**
+
+Now I'm creating the SVG code, starting with the `<svg>` tag. Then, defining arrow markers, and the background bands. I'm focusing on drawing all the entity and taxonomy boxes and populating them with text content. Also, I am currently adding the relationships and their labels. The legend box and its contents are next on the list.
+
+
+.org/2000/svg" viewBox="0 0 2000 1400" style="font-family: Helvetica, Arial, sans-serif; background-color: #FFFFFF;">
+    <!-- Definitions for arrow markers -->
+    <defs>
+        <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#4A90A4" />
+        </marker>
+        <marker id="arrowhead-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#E69F00" />
+        </marker>
+        <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#009E73" />
+        </marker>
+        <marker id="arrowhead-grey" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#888888" />
+        </marker>
+    </defs>
+
+    <!-- Layer Backgrounds -->
+    <rect x="50" y="50" width="1900" height="350" fill="#A8D5E2" opacity="0.3" rx="15" ry="15"/>
+    <rect x="50" y="420" width="1900" height="450" fill="#FFE0B2" opacity="0.3" rx="15" ry="15"/>
+    <rect x="50" y="890" width="1900" height="460" fill="#C8E6C9" opacity="0.3" rx="15" ry="15"/>
+
+    <!-- Layer Labels -->
+    <text x="70" y="80" font-size="18" font-weight="bold" fill="#1E3A5F">Policy Layer</text>
+    <text x="70" y="450" font-size="18" font-weight="bold" fill="#D55E00">Measure Layer</text>
+    <text x="70" y="920" font-size="18" font-weight="bold" fill="#00695C">Action Layer</text>
+
+    <!-- Policy Layer Entities -->
+    <g transform="translate(150, 120)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">PolicyDocument</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#4A90A4" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- title</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- jurisdiction</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- issue_date</text>
+        <text x="20" y="145" font-size="12" fill="#333333">- doc_type</text>
+    </g>
+
+    <g transform="translate(550, 120)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">PolicyClause</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#4A90A4" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- clause_id</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- clause_text</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- mandate_type</text>
+        <text x="20" y="145" font-size="12" fill="#333333">- enforcement_level</text>
+    </g>
+
+    <g transform="translate(950, 120)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#4A90A4" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#1E3A5F" text-anchor="middle">TechnicalStandard</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#4A90A4" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- standard_code</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- version</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- issuing_body</text>
+    </g>
+
+    <!-- Policy Layer Relationships -->
+    <g>
+        <path d="M 400 210 L 550 210" stroke="#4A90A4" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+        <text x="475" y="200" font-size="12" fill="#4A90A4" text-anchor="middle">CONTAINS</text>
+        <text x="410" y="230" font-size="12" fill="#4A90A4">1</text>
+        <text x="530" y="230" font-size="12" fill="#4A90A4">N</text>
+    </g>
+
+    <!-- Measure Layer Entities -->
+    <g transform="translate(750, 500)">
+        <rect x="0" y="0" width="300" height="200" rx="8" ry="8" fill="#FFFFFF" stroke="#E69F00" stroke-width="3"/>
+        <text x="150" y="30" font-size="16" font-weight="bold" fill="#D55E00" text-anchor="middle">GovernanceMeasure</text>
+        <line x1="10" y1="45" x2="290" y2="45" stroke="#E69F00" stroke-width="2"/>
+        <text x="20" y="75" font-size="14" fill="#333333">- name</text>
+        <text x="20" y="105" font-size="14" fill="#333333">- measure_type</text>
+        <text x="20" y="135" font-size="14" fill="#333333">- priority</text>
+        <text x="20" y="165" font-size="14" fill="#333333">- description</text>
+    </g>
+
+    <!-- Taxonomy Entities (Measure Layer) -->
+    <g transform="translate(200, 550)">
+        <polygon points="125,0 250,75 125,150 0,75" fill="#F0F0F0" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="80" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">GovernancePhase</text>
+        <text x="125" y="170" font-size="10" fill="#555555" text-anchor="middle">Prevention | Preparedness</text>
+        <text x="125" y="185" font-size="10" fill="#555555" text-anchor="middle">Response | Recovery</text>
+    </g>
+
+    <g transform="translate(1350, 480)">
+        <polygon points="125,0 250,75 125,150 0,75" fill="#F0F0F0" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="80" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">MeasureCategory</text>
+        <text x="125" y="170" font-size="10" fill="#555555" text-anchor="middle">Risk Assessment | Building Seismic</text>
+        <text x="125" y="185" font-size="10" fill="#555555" text-anchor="middle">Emergency Planning | Resource Supply</text>
+        <text x="125" y="200" font-size="10" fill="#555555" text-anchor="middle">Evacuation | Rescue Medical</text>
+        <text x="125" y="215" font-size="10" fill="#555555" text-anchor="middle">Information | Recovery</text>
+    </g>
+
+    <g transform="translate(1350, 700)">
+        <polygon points="125,0 250,75 125,150 0,75" fill="#F0F0F0" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="80" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">BuildingType</text>
+        <text x="125" y="170" font-size="10" fill="#555555" text-anchor="middle">Old Residential | Modern Highrise</text>
+        <text x="125" y="185" font-size="10" fill="#555555" text-anchor="middle">Public Facility | Commercial</text>
+        <text x="125" y="200" font-size="10" fill="#555555" text-anchor="middle">Industrial | Historical</text>
+    </g>
+
+    <!-- Cross-Layer Relationship (Policy to Measure) -->
+    <g>
+        <path d="M 675 300 L 750 500" stroke="#4A90A4" stroke-width="4" stroke-dasharray="10,5" marker-end="url(#arrowhead-blue)"/>
+        <text x="710" y="400" font-size="12" fill="#4A90A4" text-anchor="middle" transform="rotate(68 710 400)">MANDATES</text>
+        <text x="685" y="320" font-size="12" fill="#4A90A4">N</text>
+        <text x="760" y="490" font-size="12" fill="#4A90A4">M</text>
+        <text x="780" y="400" font-size="10" fill="#4A90A4" font-style="italic">242 instances</text>
+    </g>
+
+    <!-- Measure Layer Relationships -->
+    <g>
+        <path d="M 750 600 L 450 625" stroke="#E69F00" stroke-width="2" marker-end="url(#arrowhead-orange)"/>
+        <text x="600" y="605" font-size="12" fill="#E69F00" text-anchor="middle">BELONGS_TO_PHASE</text>
+        <text x="600" y="635" font-size="10" fill="#E69F00" font-style="italic">643 instances</text>
+    </g>
+    <g>
+        <path d="M 1050 550 L 1350 555" stroke="#E69F00" stroke-width="2" marker-end="url(#arrowhead-orange)"/>
+        <text x="1200" y="545" font-size="12" fill="#E69F00" text-anchor="middle">HAS_CATEGORY</text>
+    </g>
+    <g>
+        <path d="M 1050 650 L 1350 775" stroke="#E69F00" stroke-width="2" marker-end="url(#arrowhead-orange)"/>
+        <text x="1200" y="705" font-size="12" fill="#E69F00" text-anchor="middle" transform="rotate(20 1200 705)">APPLIES_TO_BUILDING</text>
+    </g>
+    <g>
+        <path d="M 900 500 C 850 450, 950 450, 900 500" stroke="#E69F00" stroke-width="2" marker-end="url(#arrowhead-orange)" fill="none"/>
+        <text x="900" y="440" font-size="12" fill="#E69F00" text-anchor="middle">DEPENDS_ON</text>
+        <text x="860" y="470" font-size="12" fill="#E69F00">N</text>
+        <text x="940" y="470" font-size="12" fill="#E69F00">M</text>
+    </g>
+
+    <!-- Action Layer Entities -->
+    <g transform="translate(750, 950)">
+        <rect x="0" y="0" width="300" height="200" rx="8" ry="8" fill="#FFFFFF" stroke="#009E73" stroke-width="3"/>
+        <text x="150" y="30" font-size="16" font-weight="bold" fill="#00695C" text-anchor="middle">CommunityAction</text>
+        <line x1="10" y1="45" x2="290" y2="45" stroke="#009E73" stroke-width="2"/>
+        <text x="20" y="75" font-size="14" fill="#333333">- name</text>
+        <text x="20" y="105" font-size="14" fill="#333333">- difficulty_level</text>
+        <text x="20" y="135" font-size="14" fill="#333333">- estimated_duration</text>
+        <text x="20" y="165" font-size="14" fill="#333333">- description</text>
+    </g>
+
+    <g transform="translate(150, 950)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#00695C" text-anchor="middle">ExecutionStep</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#009E73" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- description</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- step_order</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- step_type</text>
+    </g>
+
+    <g transform="translate(450, 1180)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#00695C" text-anchor="middle">ResourceRequirement</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#009E73" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- resource_name</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- quantity</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- resource_type</text>
+        <text x="20" y="145" font-size="12" fill="#333333">- unit</text>
+    </g>
+
+    <g transform="translate(1100, 1180)">
+        <rect x="0" y="0" width="250" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#009E73" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#00695C" text-anchor="middle">CommunityOrganization</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#009E73" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- name</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- org_type</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- admin_level</text>
+    </g>
+
+    <!-- Taxonomy Entity (Action Layer) -->
+    <g transform="translate(1100, 950)">
+        <polygon points="125,0 250,75 125,150 0,75" fill="#F0F0F0" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="80" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">PopulationGroup</text>
+        <text x="125" y="170" font-size="10" fill="#555555" text-anchor="middle">Elderly | Children | Disabled</text>
+        <text x="125" y="185" font-size="10" fill="#555555" text-anchor="middle">Pregnant | General</text>
+    </g>
+
+    <!-- Cross-Layer Relationship (Measure to Action) -->
+    <g>
+        <path d="M 900 700 L 900 950" stroke="#E69F00" stroke-width="4" marker-end="url(#arrowhead-orange)"/>
+        <text x="910" y="825" font-size="12" fill="#E69F00" text-anchor="start">OPERATIONALIZED_BY</text>
+        <text x="880" y="720" font-size="12" fill="#E69F00">1</text>
+        <text x="880" y="940" font-size="12" fill="#E69F00">N</text>
+        <text x="910" y="845" font-size="10" fill="#E69F00" font-style="italic">509 instances</text>
+    </g>
+
+    <!-- Action Layer Relationships -->
+    <g>
+        <path d="M 750 1050 L 400 1050" stroke="#009E73" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+        <text x="575" y="1040" font-size="12" fill="#009E73" text-anchor="middle">HAS_STEP</text>
+        <text x="730" y="1040" font-size="12" fill="#009E73">1</text>
+        <text x="420" y="1040" font-size="12" fill="#009E73">N</text>
+        <text x="575" y="1065" font-size="10" fill="#009E73" font-style="italic">429 instances</text>
+    </g>
+    <g>
+        <path d="M 850 1150 L 650 1250" stroke="#009E73" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+        <text x="750" y="1190" font-size="12" fill="#009E73" text-anchor="middle" transform="rotate(25 750 1190)">REQUIRES_RESOURCE</text>
+        <text x="830" y="1160" font-size="12" fill="#009E73">1</text>
+        <text x="670" y="1240" font-size="12" fill="#009E73">N</text>
+    </g>
+    <g>
+        <path d="M 950 1150 L 1150 1250" stroke="#009E73" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+        <text x="1050" y="1190" font-size="12" fill="#009E73" text-anchor="middle" transform="rotate(-25 1050 1190)">PERFORMED_BY</text>
+        <text x="970" y="1160" font-size="12" fill="#009E73">N</text>
+        <text x="1130" y="1240" font-size="12" fill="#009E73">M</text>
+        <text x="1050" y="1215" font-size="10" fill="#009E73" font-style="italic">614 instances</text>
+    </g>
+    <g>
+        <path d="M 1050 1050 L 1100 1050" stroke="#009E73" stroke-width="2" marker-end="url(#arrowhead-green)"/>
+        <text x="1075" y="1040" font-size="12" fill="#009E73" text-anchor="middle">TARGETS_POPULATION</text>
+        <text x="1060" y="1065" font-size="12" fill="#009E73">N</text>
+        <text x="1090" y="1065" font-size="12" fill="#009E73">M</text>
+    </g>
+    <g>
+        <path d="M 1350 1270 C 1400 1220, 1400 1320, 1350 1270" stroke="#009E73" stroke-width="2" marker-end="url(#arrowhead-green)" fill="none"/>
+        <text x="1410" y="1270" font-size="12" fill="#009E73" text-anchor="start">COORDINATES_WITH</text>
+        <text x="1370" y="1240" font-size="12" fill="#009E73">N</text>
+        <text x="1370" y="1300" font-size="12" fill="#009E73">M</text>
+    </g>
+
+    <!-- Supporting Entities -->
+    <rect x="1450" y="950" width="500" height="400" fill="#F0F0F0" opacity="0.5" rx="15" ry="15"/>
+    <g transform="translate(1500, 1000)">
+        <rect x="0" y="0" width="250" height="150" rx="8" ry="8" fill="#FFFFFF" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">CaseStudy</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#888888" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- earthquake_name</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- magnitude</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- location</text>
+        <text x="20" y="145" font-size="12" fill="#333333">- date</text>
+    </g>
+
+    <g transform="translate(1500, 1200)">
+        <rect x="0" y="0" width="250" height="120" rx="8" ry="8" fill="#FFFFFF" stroke="#888888" stroke-width="2"/>
+        <text x="125" y="30" font-size="14" font-weight="bold" fill="#555555" text-anchor="middle">DocumentSource</text>
+        <line x1="10" y1="45" x2="240" y2="45" stroke="#888888" stroke-width="1"/>
+        <text x="20" y="70" font-size="12" fill="#333333">- title</text>
+        <text x="20" y="95" font-size="12" fill="#333333">- source_type</text>
+        <text x="20" y="120" font-size="12" fill="#333333">- url</text>
+    </g>
+
+    <!-- Supporting Relationships -->
+    <g>
+        <path d="M 1050 1100 L 1500 1075" stroke="#888888" stroke-width="2" marker-end="url(#arrowhead-grey)"/>
+        <text x="1275" y="1080" font-size="12" fill="#888888" text-anchor="middle">DEMONSTRATED_IN</text>
+        <text x="1070" y="1090" font-size="12" fill="#888888">N</text>
+        <text x="1480" y="1065" font-size="12" fill="#888888">M</text>
+    </g>
+    <g>
+        <path d="M 1750 1150 L 1750 1200" stroke="#888888" stroke-width="1" marker-end="url(#arrowhead-grey)"/>
+        <text x="1760" y="1175" font-size="12" fill="#888888" text-anchor="start">DOCUMENTED_IN</text>
+        <text x="1740" y="1160" font-size="12" fill="#888888">N</text>
+        <text x="1740" y="1190" font-size="12" fill="#888888">1</text>
+        <text x="1760" y="1190" font-size="10" fill="#888888" font-style="italic">997 instances</text>
+    </g>
+
+    <!-- Legend -->
+    <g transform="translate(50, 1250)">
+        <rect x="0" y="0" width="350" height="140" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="8" ry="8"/>
+        <text x="10" y="20" font-size="12" font-weight="bold" fill="#333333">Legend</text>
+        
+        <rect x="10" y="35" width="15" height="15" fill="#A8D5E2" stroke="#4A90A4"/>
+        <text x="30" y="47" font-size="10" fill="#333333">Policy Layer</text>
+        
+        <rect x="10" y="55" width="15" height="15" fill="#FFE0B2" stroke="#E69F00"/>
+        <text x="30" y="67" font-size="10" fill="#333333">Measure Layer</text>
+        
+        <rect x="10" y="75" width="15" height="15" fill="#C8E6C9" stroke="#009E73"/>
+        <text x="30" y="87" font-size="10" fill="#333333">Action Layer</text>
+        
+        <polygon points="17.5,95 25,102.5 17.5,110 10,102.5" fill="#F0F0F0" stroke="#888888"/>
+        <text x="30" y="107" font-size="10" fill="#333333">Taxonomy Node</text>
+        
+        <rect x="10" y="115" width="15" height="15" fill="#FFFFFF" stroke="#888888"/>
+        <text x="30" y="127" font-size="10" fill="#333333">Supporting Entity</text>
+
+        <line x1="150" y1="42" x2="180" y2="42" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead-grey)"/>
+        <text x="190" y="47" font-size="10" fill="#333333">Mandatory relationship</text>
+
+        <line x1="150" y1="62" x2="180" y2="62" stroke="#333333" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arrowhead-grey)"/>
+        <text x="190" y="67" font-size="10" fill="#333333">Optional relationship</text>
+
+        <text x="150" y="87" font-size="10" fill="#333333">1:N / N:M</text>
+        <text x="190" y="87" font-size="10" fill="#333333">Cardinality labels</text>
+    </g>
+
+</svg>

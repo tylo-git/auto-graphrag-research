@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_5e4e71f3a4ae",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "中国社区防灾减灾法规政策体系分析",
+    "date": "2020-06-30",
+    "authority": "王艳秋, 李冬梅",
+    "url": "10.3969/j.issn.1004-9029.2020.03.005",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "中国公共安全学报",
+    "doi": "10.3969/j.issn.1004-9029.2020.03.005"
+  },
+  "content": {
+    "full_text": "本文梳理了中国社区防灾减灾法规政策体系，分析了从国家法律到地方条例再到社区规范的三级政策传导机制，识别了现行政策体系中存在的社区层面执行力不足、标准不统一等问题，并提出了完善建议。研究对推进社区防震减灾规范化具有参考价值。",
+    "scope": "社区防灾减灾, 法规政策, 体系分析, 中国",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

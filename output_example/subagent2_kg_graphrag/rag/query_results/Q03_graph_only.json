@@ -1,0 +1,187 @@
+{
+  "answer": "【政策依据】\n- 社区地震隐患排查工作属于辖区建筑安全排查和社区地震风险档案建设的措施要求，强调对老旧房屋、学校、医院等重点对象的定期检查、记录并上报隐患，以及建立并维护社区地震风险档案（措施：辖区建筑安全排查；建立社区地震风险档案）[辖区建筑安全排查；建立社区地震风险档案]。\n\n【治理措施】\n- 责任主体：由社区居民委员会和楼栋长负责组织实施社区范围内的建筑抗震安全排查与风险档案建立与维护（主要执行者：社区居民委员会、楼栋长）[辖区建筑安全排查；建立社区地震风险档案]。  \n- 排查重点：老旧砖混结构建筑（尤其建造年代较早的，如1981年前的砖混建筑）、改扩建后结构可能削弱的建筑、有明显损坏迹象的建筑（如裂缝、倾斜）、学校、医院及其它公共设施[辖区建筑安全排查]。  \n- 记录与上报：对发现的隐患应做好记录并按要求上报，形成可检索的社区地震风险档案，档案包含辖区建筑基本情况、特殊群体分布、危险源位置等信息并归档[定期建筑安全排查行动；建立并维护社区地震风险档案]。\n\n【执行步骤（社区可直接执行的操作流程）】\n1. 明确分工与周期  \n   - 指定社区居民委员会为主责单位，按楼栋分工由楼栋长承担具体查访与登记工作；将“定期开展”确定为工作要求（由社区具体确定排查频率并执行）[定期开展建筑抗震安全排查；辖区建筑安全排查]。  \n2. 制定检查清单（现场使用）——应至少包含：  \n   - 建筑年代与结构类型（是否为老旧砖混，是否建造于1981年前）；  \n   - 是否经过改扩建或结构改动；  \n   - 有无明显结构损伤（裂缝、倾斜等）；  \n   - 是否为学校、医院或其他公共设施；  \n   （上述检查项来自排查重点要求）[定期建筑安全排查行动；辖区建筑安全排查]。  \n3. 逐一实地检查并记录隐患  \n   - 楼栋长逐户或逐栋检查并填写隐患记录表，社区汇总形成隐患清单；对发现的重点隐患按要求记录要素（位置、现象、照片、责任人等）并保存证据[开展辖区建筑安全排查；定期开展建筑抗震安全排查]。  \n4. 上报与归档  \n   - 将记录的隐患按既定渠道上报（“记录并上报隐患”为工作步骤要求），同时把辖区内建筑基本情况、特殊群体分布和危险源位置等信息归入社区地震风险档案并维护为可检索档案[定期建筑安全排查行动；建立并维护社区地震风险档案]。  \n5. 维护与复查  \n   - 建立档案后定期更新和复查隐患处置进展，确保档案信息的时效性和可检索性[建立并维护社区地震风险档案；定期开展建筑抗震安全排查]。\n\n【注意事项】\n- 排查重点与方法应严格围绕政策要求执行，重点关注老旧砖混、改扩建建筑、明显损坏的建筑及学校、医院等公共设施，做到逐一检查并记录隐患[辖区建筑安全排查；定期建筑安全排查行动]。  \n- 信息记录要完整（含位置、图片、描述、责任人、完成时限等），并纳入社区风险档案便于调用与管理[建立并维护社区地震风险档案]。  \n- 居民委员会和楼栋长为主要执行组织，若需要进一步技术鉴定或处置建议，应按上报流程请求专业机构介入（检索结果中未具体规定上报后的处置主体与流程，此为信息局限，应结合当地主管部门具体要求执行）。  \n\n信息来源：摘自“辖区建筑安全排查”（包含“定期建筑安全排查行动”“开展辖区建筑安全排查”等条目）与“建立社区地震风险档案”相关措施说明。[辖区建筑安全排查；定期建筑安全排查行动；建立并维护社区地震风险档案]",
+  "graph_paths": [
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_prevention",
+        "name": "预防",
+        "name_en": "Prevention",
+        "description": "Proactive risk reduction before earthquakes: 风险评估, 隐患排查, 抗震加固, 宣传教育",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269905",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_conduct_building_inspection_01",
+        "name": "定期建筑安全排查行动",
+        "description": "按照指南重点检查老旧砖混建筑、改扩建后结构可能削弱的建筑、有明显损坏迹象的建筑和公共设施，记录并上报隐患。",
+        "difficulty_level": "difficult",
+        "estimated_duration": "定期（周期由社区确定）",
+        "created_at": "2026-03-21T00:31:20.447321",
+        "source_docs": "社区防震减灾工作指南"
+      },
+      "steps": [
+        "检查建造年代较早（1981年前）的砖混结构建筑",
+        "检查改扩建后结构可能削弱的建筑",
+        "检查有明显损坏迹象的建筑（如裂缝、倾斜）",
+        "检查公共设施（学校、幼儿园、养老院等）建筑"
+      ],
+      "performers": [
+        "社区居民委员会",
+        "楼栋长"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_prevention",
+        "name": "预防",
+        "name_en": "Prevention",
+        "description": "Proactive risk reduction before earthquakes: 风险评估, 隐患排查, 抗震加固, 宣传教育",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269905",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_building_safety_inspection_01",
+        "name": "定期开展建筑抗震安全排查",
+        "description": "按照排查重点对辖区内建筑进行定期检查并记录隐患，重点关注老旧房屋、改扩建及有明显损坏的建筑和公共设施。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "定期（如每年/按需）",
+        "created_at": "2026-03-21T00:31:20.447944",
+        "source_docs": "社区防震减灾工作指南"
+      },
+      "steps": [
+        "定期对辖区建筑开展抗震安全排查，记录隐患。",
+        "重点检查建造年代较早的砖混结构、改扩建后结构可能削弱的建筑、有明显损坏迹象的建筑及公共设施。"
+      ],
+      "performers": [
+        "社区居民委员会",
+        "楼栋长"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_prevention",
+        "name": "预防",
+        "name_en": "Prevention",
+        "description": "Proactive risk reduction before earthquakes: 风险评估, 隐患排查, 抗震加固, 宣传教育",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269905",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_building_safety_inspection_01",
+        "name": "辖区建筑安全排查",
+        "description": "开展辖区建筑安全排查，重点关注老旧建筑、学校、医院。",
+        "measure_type": "inspection",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447280",
+        "source_docs": "社区防震减灾工作指南|成都市地震应急预案",
+        "last_updated": "2026-03-21T00:31:20.461271"
+      },
+      "action": {
+        "id": "ca_action_inspect_buildings_01",
+        "name": "开展辖区建筑安全排查",
+        "description": "对辖区内建筑开展安全排查，重点关注老旧建筑、学校、医院。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "周期性（不定）",
+        "created_at": "2026-03-21T00:31:20.461318",
+        "source_docs": "成都市地震应急预案"
+      },
+      "steps": [
+        "对辖区内建筑逐一检查并记录隐患，重点检查老旧住宅和公共设施（学校、医院）。"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [],
+      "hops": 2
+    },
+    {
+      "path_type": "phase_to_action",
+      "phase": {
+        "id": "phase_prevention",
+        "name": "预防",
+        "name_en": "Prevention",
+        "description": "Proactive risk reduction before earthquakes: 风险评估, 隐患排查, 抗震加固, 宣传教育",
+        "label": "GovernancePhase",
+        "created_at": "2026-03-20T23:50:49.269905",
+        "source_docs": "taxonomy"
+      },
+      "measure": {
+        "id": "gm_measure_risk_archive_01",
+        "name": "建立社区地震风险档案",
+        "description": "记录辖区建筑基本情况、特殊群体分布、危险源位置等，形成社区地震风险档案。",
+        "measure_type": "信息管理",
+        "priority": "medium",
+        "created_at": "2026-03-21T00:31:20.447285",
+        "source_docs": "社区防震减灾工作指南"
+      },
+      "action": {
+        "id": "ca_action_create_risk_archive_01",
+        "name": "建立并维护社区地震风险档案",
+        "description": "记录辖区建筑基本情况、特殊群体分布、危险源位置等信息，形成可检索的风险档案。",
+        "difficulty_level": "moderate",
+        "estimated_duration": "建立：数周；维护：持续",
+        "created_at": "2026-03-21T00:31:20.447326",
+        "source_docs": "社区防震减灾工作指南",
+        "last_updated": "2026-03-21T00:31:20.447948"
+      },
+      "steps": [
+        "记录辖区建筑基本情况、特殊群体分布、危险源位置等信息并归档。"
+      ],
+      "performers": [
+        "社区居民委员会",
+        "社区居民委员会"
+      ],
+      "resources": [],
+      "hops": 2
+    }
+  ],
+  "text_contexts": [],
+  "sources": [
+    "社区防震减灾工作指南",
+    "成都市地震应急预案"
+  ],
+  "confidence": 0.7,
+  "mode": "graph_only",
+  "classification": {
+    "phases": [
+      "phase_prevention"
+    ],
+    "categories": [
+      "cat_risk_assessment"
+    ],
+    "populations": [],
+    "buildings": [],
+    "query_type": "action_centric"
+  },
+  "latency_seconds": 27.96
+}

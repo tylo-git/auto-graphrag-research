@@ -1,0 +1,29 @@
+{
+  "formatted_id": "f87e3be0f915",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\standards\\f87e3be0f915.json",
+  "source_type": "standard",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "response",
+    "recovery"
+  ],
+  "target_entities": [
+    "TechnicalStandard",
+    "CommunityAction"
+  ],
+  "metadata": {
+    "title": "灾后救助应急预案编制规范",
+    "date": "2012-01-01",
+    "authority": "民政部",
+    "url": "https://www.mca.gov.cn/article/yw/jzjg/yj/202101/example.html",
+    "jurisdiction": "",
+    "doc_type": "standard"
+  },
+  "content": {
+    "full_text": "4 社区灾后救助要点\n4.1 受灾人员基本信息登记：姓名、联系方式、家庭情况、伤亡状况；\n4.2 受灾评估：房屋受损程度、生活需求评估；\n4.3 临时安置：搭建帐篷区、安置点划分管理；\n4.4 物资发放：食品、饮用水、衣被发放台账管理；\n4.5 特殊群体救助：老年人、残障人员、儿童、孕妇优先安置保障。\n\n5 社区救助台账要求\n建立受灾群众台账，按户建立信息卡，记录：\n（1）家庭基本情况；（2）房屋受损状况；（3）人员伤亡情况；（4）安置情况；\n（5）已发放救助物资清单；（6）特殊需求记录。",
+    "scope": "规定灾后救助应急预案的编制要求，适用于各级救助应急预案的编制。",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

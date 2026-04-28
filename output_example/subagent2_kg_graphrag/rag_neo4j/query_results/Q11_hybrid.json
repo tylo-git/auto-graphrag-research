@@ -1,0 +1,164 @@
+{
+  "question": "社区震后损失评估如何开展？",
+  "answer": "【政策依据】\n- 要开展震后损失评估，政策要求对“房屋受损程度、生活需求”进行受灾评估，并建立灾情统计与台账（政策条文指出受灾评估内容）。（来源：灾后救助应急预案编制规范 4.2）\n- 地方预案要求震后“立即评估本社区受灾情况；在避难场所清点人数，统计伤亡情况；对伤员进行初步救治；向街道办报告灾情”，并同样要求建立灾情统计与台账以便上报与调度。（来源：西安市社区地震应急预案 四）\n\n【治理措施】\n- 制度化——建立“灾情统计与台账建立”作为核查与上报的常规措施，作为响应与恢复阶段的核心工作项。（来源：灾后救助应急预案编制规范 4.2；西安市社区地震应急预案 四）\n- 技术补充——可采用机器学习等技术手段提高震后损失评估的速度与精度，作为辅助评估方法。（来源：机器学习在震后损失评估（measure_ml_loss_assessment_01））\n- 专业鉴定——对建筑物需依据既有“建筑抗震鉴定标准”开展抗震能力与损伤状况调查，作为社区房屋损毁评估的专业依据。（来源：建筑抗震鉴定标准）\n\n【社区行动】\n- 逐户走访、建立灾情台账：社区在早期恢复（1–7天）阶段应逐户走访，记录人员情况、房屋受损与生活保障需求并建立台账，作为统一统计与安置依据。（来源：社区震后恢复重建工作指导手册（民政部救灾司 2020年））\n- 避难场所清点与伤亡统计：在避难点清点人数并统计伤员与死亡情况，开展初步救治并向上级（街道办）报告灾情。（来源：西安市社区地震应急预案 四）\n- 安置与基本生活保障配套：与灾情统计并行的工作包括设置临时安置点、按家庭划分安置、保障特殊群体优先等，统计结果用于指导安置与物资分配。（来源：社区震后恢复重建工作指导手册（民政部救灾司 2020年））\n\n【执行步骤】\n（以下步骤严格基于检索到的证据）\n1. 启动灾情统计与台账建立程序：组织社区干部与志愿者按照既定预案开展逐户走访，记录“人员、房屋受损程度和生活需求”等信息并汇总入台账。（来源：灾后救助应急预案编制规范 4.2；社区震后恢复重建工作指导手册（民政部救灾司 2020年））\n2. 在避难场所进行人数与伤亡清点：在避难点清点人数，记录伤员并实施初步救治，依据统计结果上报街道办以便动员后续救援资源。（来源：西安市社区地震应急预案 四）\n3. 对房屋与基础设施开展初步分类评估：按“房屋受损程度”进行分类（可作为台账字段），对疑似严重受损和高风险建筑上报专业鉴定；后续按建筑抗震鉴定标准收集原始资料和进行综合抗震能力分析。（来源：灾后救助应急预案编制规范 4.2；建筑抗震鉴定标准）\n4. 利用技术手段加速与精细化评估（如条件允许）：收集照片、现场记录与台账数据，作为采用机器学习等方法进行快速损失估算的基础，以提高估计速度与准确性（作为辅助，不替代专业鉴定）。（来源：机器学习在震后损失评估（measure_ml_loss_assessment_01））\n5. 汇总上报与持续更新：将台账汇总上报街道/镇（或上级部门），并在资源到位后持续更新台账以跟踪救助与恢复需求。（来源：西安市社区地震应急预案 四；社区震后恢复重建工作指导手册（民政部救灾司 2020年））\n\n证据局限与注意事项：\n- 知识图谱中未检索到具体社区案例的实施细则或模板（如台账字段模板、移动App/表格格式、逐户走访需要的安全防护清单等），因此上述执行步骤基于政策与指导手册的原则性要求；若需具体表单、数据字段或典型案例操作流程，应检索或获取相关表格与实施案例作为补充。（来源：KG 查询结果显示案例检索未返回记录）\n- 机器学习等技术的具体模型、数据需求与使用场景在现有证据中为综述性质，缺乏工具级别的可直接操作说明，使用时需结合专业技术团队与数据治理要求实施。（来源：机器学习在震后损失评估（measure_ml_loss_assessment_01））\n\n如需，我可根据上述政策与手册内容，帮您把“逐户灾情台账”的建议字段清单与一份可填报的简要流程（表格示例）整理出来，但该细节超出当前知识图谱已检索到的直接证据范围。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '损失评估' OR m.description CONTAINS '损失评估' OR m.name CONTAINS '快速损害评估' OR m.description CONTAINS '快速损害评估' OR m.name CONTAINS '房屋损毁' OR m.description CONTAINS '房屋损毁' OR m.name CONTAINS '基础设施损害' OR m.description CONTAINS '基础设施损害' OR m.name CONTAINS '人员伤亡' OR m.description CONTAINS '人员伤亡') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_ml_loss_assessment_01",
+          "measure_name": "机器学习在震后损失评估",
+          "measure_desc": "综述了机器学习在震后损失评估方面的研究进展，用于提高震后损失估计的准确性和速度。",
+          "priority": "medium",
+          "phase": "响应",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_ml_loss_assessment_01",
+          "measure_name": "机器学习在震后损失评估",
+          "measure_desc": "综述了机器学习在震后损失评估方面的研究进展，用于提高震后损失估计的准确性和速度。",
+          "priority": "medium",
+          "phase": "恢复",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_damage_assessment_01",
+          "measure_name": "灾情统计与台账建立",
+          "measure_desc": "逐户走访，建立灾情台账，记录人员伤亡、房屋受损程度、财产损失初步估计和群众基本需求。",
+          "priority": "high",
+          "phase": "响应",
+          "category": "风险评估与监测"
+        }
+      ],
+      "execution_time_ms": 14.0
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_damage_assessment_01",
+          "measure_name": "灾情统计与台账建立",
+          "clause_id": "policy_clause_4_2_01",
+          "clause_text": "受灾评估：房屋受损程度、生活需求评估",
+          "clause_number": "4.2",
+          "doc_id": "policy_doc_zaohou_jiuzhu_bianzhiguifan_01",
+          "doc_title": "灾后救助应急预案编制规范",
+          "doc_type": "guideline"
+        },
+        {
+          "measure_id": "measure_damage_assessment_01",
+          "measure_name": "灾情统计与台账建立",
+          "clause_id": "clause_emergency_response_04",
+          "clause_text": "应急响应：包括地震预警响应（收到预警信息后，立即通过广播、电话等方式通知居民做好应急准备）以及地震发生后响应（立即评估本社区受灾情况；启动疏散程序，各楼栋志愿者负责本楼疏散；在避难场所清点人数，统计伤亡情况；对伤员进行初步救治，等待专业救援；向街道办报告灾情）。",
+          "clause_number": "四",
+          "doc_id": "policy_doc_xian_shequ_dizhen_yingji_yuean_2020",
+          "doc_title": "西安市社区地震应急预案",
+          "doc_type": "emergency_plan"
+        }
+      ],
+      "execution_time_ms": 10.6
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 10.7
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '损失评估' OR m.description CONTAINS '损失评估' OR m.name CONTAINS '快速损害评估' OR m.description CONTAINS '快速损害评估' OR m.name CONTAINS '房屋损毁' OR m.description CONTAINS '房屋损毁' OR m.name CONTAINS '基础设施损害' OR m.description CONTAINS '基础设施损害' OR m.name CONTAINS '人员伤亡' OR m.description CONTAINS '人员伤亡') AND ph.name IN ['响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (14.0ms)\n  Sample 1: {\"measure_id\": \"measure_ml_loss_assessment_01\", \"measure_name\": \"机器学习在震后损失评估\", \"measure_desc\": \"综述了机器学习在震后损失评估方面的研究进展，用于提高震后损失估计的准确性和速度。\", \"priority\": \"medium\", \"phase\": \"响应\", \"category\": \"风险评估与监测\"}\n  Sample 2: {\"measure_id\": \"measure_ml_loss_assessment_01\", \"measure_name\": \"机器学习在震后损失评估\", \"measure_desc\": \"综述了机器学习在震后损失评估方面的研究进展，用于提高震后损失估计的准确性和速度。\", \"priority\": \"medium\", \"phase\": \"恢复\", \"category\": \"风险评估与监测\"}\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 2 records (10.6ms)\n  Sample 1: {\"measure_id\": \"measure_damage_assessment_01\", \"measure_name\": \"灾情统计与台账建立\", \"clause_id\": \"policy_clause_4_2_01\", \"clause_text\": \"受灾评估：房屋受损程度、生活需求评估\", \"clause_number\": \"4.2\", \"doc_id\": \"policy_doc_zaoh\n  Sample 2: {\"measure_id\": \"measure_damage_assessment_01\", \"measure_name\": \"灾情统计与台账建立\", \"clause_id\": \"clause_emergency_response_04\", \"clause_text\": \"应急响应：包括地震预警响应（收到预警信息后，立即通过广播、电话等方式通知居民做好应急准备）以及地震发生后响应（立即评估本社区受\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_ml_loss_assessment_01\", \"measure_ml_loss_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\", \"measure_damage_assessment_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (10.7ms)",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_damage_assessment_01",
+        "name": "灾情统计与台账建立"
+      },
+      "clause": {
+        "id": "policy_clause_4_2_01",
+        "text": "受灾评估：房屋受损程度、生活需求评估",
+        "number": "4.2"
+      },
+      "document": {
+        "id": "policy_doc_zaohou_jiuzhu_bianzhiguifan_01",
+        "title": "灾后救助应急预案编制规范",
+        "type": "guideline"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_damage_assessment_01",
+        "name": "灾情统计与台账建立"
+      },
+      "clause": {
+        "id": "clause_emergency_response_04",
+        "text": "应急响应：包括地震预警响应（收到预警信息后，立即通过广播、电话等方式通知居民做好应急准备）以及地震发生后响应（立即评估本社区受灾情况；启动疏散程序，各楼栋志愿者负责本楼疏散；在避难场所清点人数，统计伤亡情况；对伤员进行初步救治，等待专业救援；向街道办报告灾情）。",
+        "number": "四"
+      },
+      "document": {
+        "id": "policy_doc_xian_shequ_dizhen_yingji_yuean_2020",
+        "title": "西安市社区地震应急预案",
+        "type": "emergency_plan"
+      }
+    }
+  ],
+  "text_contexts": [
+    {
+      "text": "社区震后恢复重建工作指导手册\n（民政部救灾司 2020年）\n\n一、震后早期恢复工作（1-7天）\n1.1 受灾群众安置\n（1）设置临时安置点，搭建帐篷区；\n（2）按家庭划分安置区域，保护隐私；\n（3）建立安置点管理制度和卫生制度；\n（4）保障特殊群体（老年人、残障人员、孕产妇）优先安置。\n\n1.2 基本生活保障\n（1）分发应急食品和饮用水；\n（2）搭建临时卫生设施（移动厕所）；\n（3）协调供电恢复或",
+      "title": "社区震后恢复重建工作指导手册",
+      "score": 0.6098791360855103
+    },
+    {
+      "text": "1.0.3 现有建筑的抗震鉴定，应按下列步骤进行：\n（1）搜集建筑的勘察报告、施工和竣工验收的相关原始资料；\n（2）调查建筑现状，包括建筑结构的布置与构件，结构和非结构构件的损伤状况等；\n（3）根据所搜集的资料，按本标准进行综合抗震能力分析。\n\n社区应用要点：\n（1）老旧住宅建筑须按本标准进行抗震鉴定，优先排查A类建筑（建于1981年前）；\n（2）对鉴定不达标的建筑，居委会应督促产权方进行加固改造",
+      "title": "建筑抗震鉴定标准",
+      "score": 0.5921733379364014
+    },
+    {
+      "text": "汶川地震社区应急响应与灾后恢复重建综合评估报告\n\n一、地震概况\n2008年5月12日14时28分，四川省汶川县（北纬31.0度，东经103.4度）发生里氏8.0级特大地震。地震造成四川、甘肃、陕西、重庆等多省（市）受灾，直接死亡69227人，失踪17923人，受伤374643人，直接经济损失8451.4亿元。\n\n二、社区应急响应经验\n2.1 自救互救成效显著\n震后72小时内，在专业救援力量到达之前",
+      "title": "2008年汶川地震",
+      "score": 0.5903487801551819
+    },
+    {
+      "text": "鲁甸地震社区应急响应与恢复重建评估\n\n一、地震概况\n2014年8月3日16时30分，云南省昭通市鲁甸县（北纬27.1度，东经103.3度）发生6.5级地震，造成617人死亡、112人失踪、3143人受伤，直接经济损失约98.7亿元。\n\n二、社区应急响应特点\n2.1 山区社区面临特殊挑战\n鲁甸地震灾区多为山地地形，道路受损严重，部分村庄震后数日内外部救援无法进入，社区自救互救成为初期应急响应的主要方",
+      "title": "2014年鲁甸地震",
+      "score": 0.5719603300094604
+    },
+    {
+      "text": "本文对全国100个'防震减灾示范社区'建设效果进行了系统评估，建立了包含组织建设、宣传教育、预案演练、物资准备、特殊群体保障等维度的评估指标体系，分析了东中西部地区示范社区建设的差异，并提出了进一步提升建设质量的建议。",
+      "title": "防震减灾示范社区建设效果评估研究",
+      "score": 0.5663977861404419
+    }
+  ],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "损失评估",
+      "快速损害评估",
+      "房屋损毁",
+      "基础设施损害",
+      "人员伤亡",
+      "经济损失",
+      "数据收集与核实"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match Community -> (AssessmentActivity: rapid damage assessment, needs assessment) -> (DataSource: household surveys, field inspections, remote sensing, official registries) -> (Output: damage matrix, casualty counts, economic loss estimates) -> (RecoveryPlan/Decision). Return paths showing activities, data sources, outputs and responsible actors."
+  },
+  "confidence": 0.59,
+  "mode": "hybrid",
+  "latency_seconds": 41.53
+}

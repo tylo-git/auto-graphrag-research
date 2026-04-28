@@ -1,0 +1,97 @@
+[
+  {
+    "id": "DQ01",
+    "question": "社区如何进行地震风险评估？主要包括哪些步骤？",
+    "phase": "prevention",
+    "mode": "hybrid",
+    "graph_path_count": 4,
+    "vector_result_count": 5,
+    "sources": ["社区防震减灾工作指南", "成都市地震应急预案", "基于大数据的社区地震灾害风险评估方法", "建筑抗震鉴定标准", "城市社区地震应急预案质量评估研究"],
+    "confidence": 0.95,
+    "latency_seconds": 35.81,
+    "answer_preview": "【政策依据】\n- 《社区防震减灾工作指南》（应急管理部，2020年）提出社区要建立防震减灾工作体系、开展建筑安全排查并组建社区志愿救援队（每个社区不少于20人）。\n- 《建筑抗震鉴定标准》对现有建筑抗震鉴定给出步骤：收集原始资料、调查建筑现状、综合抗震能力分析。\n\n【执行步骤】\n1. 成立工作组与明确分工（领导小组、技术联络、志愿队）\n2. 数据收集（建筑台账、居民名单、历史震损记录）\n3. 快速筛查与优先排序（1981年前建造、改扩建、明显损伤）\n4. 现场排查与记录\n5. 风险评估与分级\n6. 制定治理与应急措施\n7. 演练与动态更新",
+    "classification": {
+      "phases": ["phase_prevention"],
+      "categories": ["cat_risk_assessment"],
+      "populations": [],
+      "buildings": [],
+      "query_type": "action_centric"
+    }
+  },
+  {
+    "id": "DQ02",
+    "question": "老旧住宅建筑抗震加固有哪些具体措施和政策依据？",
+    "phase": "prevention",
+    "mode": "hybrid",
+    "graph_path_count": 10,
+    "vector_result_count": 5,
+    "sources": ["2023年积石山地震", "2008年汶川地震", "社区防震减灾工作指南", "农村地震高风险区房屋抗震改造工程全面推进", "建筑抗震鉴定标准", "建筑抗震设计规范", "建设工程抗震管理条例"],
+    "confidence": 0.95,
+    "latency_seconds": 18.07,
+    "answer_preview": "【政策依据】\n- 《建设工程抗震管理条例》：明确从事抗震勘察、设计、施工、鉴定、加固等活动的法律要求。\n- 《建筑抗震鉴定标准》：规定现有建筑抗震鉴定步骤；优先排查1981年前的砖混等A类建筑。\n- 国家推进农村房屋抗震改造政策：到2025年底全面推进农村危旧房屋抗震改造，原地加固或拆除重建两类路径，中央财政对西部困难地区给予补贴。\n\n【具体加固技术措施】\n1. 原地抗震加固：加设构造柱、圈梁、抗震墙等构造性加固措施\n2. 拆除重建（无法安全加固的危房）\n3. 隔震措施（条件允许时的专项设计）\n4. 建立改造台账、县乡村三级联动",
+    "classification": {
+      "phases": ["phase_prevention"],
+      "categories": ["cat_building_seismic"],
+      "populations": [],
+      "buildings": ["bld_old_residential"],
+      "query_type": "action_centric"
+    }
+  },
+  {
+    "id": "DQ03",
+    "question": "社区应急演练应该如何组织？具体步骤是什么？",
+    "phase": "preparedness",
+    "mode": "hybrid",
+    "graph_path_count": 8,
+    "vector_result_count": 5,
+    "sources": ["社区防震减灾工作指南", "地震应急演练让社区居民\"真感受\"地震应急", "北京朝阳区开展2024年社区地震应急演练", "地震应急演练效果评估与改进策略研究", "地震应急避难场所——场址及配套设施"],
+    "confidence": 0.95,
+    "latency_seconds": 27.43,
+    "answer_preview": "【政策依据】\n- 《社区防震减灾工作指南》要求每年至少组织一次全社区地震应急疏散演练，志愿救援队定期参加培训。\n- 社区预案演练制度强调推动定期演练以避免"纸上预案"。\n\n【执行步骤】\n1. 成立演练领导小组并明确分工（2-4周前）\n2. 物资与人员准备（1-2周前）：急救包、对讲机、照明、担架等\n3. 预演与培训（演练前3-7天）：角色培训、桌面推演\n4. 正式演练当天：预警信号→就地避险→疏散→避难场所安置→搜救模拟\n5. 现场安全与应急保障（贯穿全过程）\n6. 总结评估与整改（演练后48小时内启动）",
+    "classification": {
+      "phases": ["phase_preparedness"],
+      "categories": ["cat_emergency_planning"],
+      "populations": [],
+      "buildings": [],
+      "query_type": "action_centric"
+    }
+  },
+  {
+    "id": "DQ04",
+    "question": "地震发生后，社区如何组织紧急疏散？优先级如何确定？",
+    "phase": "response",
+    "mode": "hybrid",
+    "graph_path_count": 10,
+    "vector_result_count": 5,
+    "sources": ["社区防震减灾工作指南", "西安市社区地震应急预案", "山东省地震应急预案", "民政部社区震后恢复重建工作指导手册", "北京市地震应急预案"],
+    "confidence": 0.95,
+    "latency_seconds": 26.82,
+    "answer_preview": "【政策依据】\n- 社区应建立与地震响应相适应的组织体系和分组（社区地震应急预案/示范文本；西安市社区地震应急预案）\n- 地震后早期安置应保障特殊群体（老年人、残障人员、孕产妇）优先安置\n\n【优先级确定】\n1. 首要优先：存在即时生命危险者（需急救的重伤者）\n2. 其次优先：居住在倒塌或严重受损建筑内的居民\n3. 并列优先：特殊群体（老年人、残障人员、孕产妇等）\n\n【执行步骤】\n1. 立即启动应急预案，通过应急广播发布疏散命令\n2. 迅速评估并分组行动（首30-60分钟）\n3. 特殊群体优先保障（调用帮扶档案）\n4. 开放并管理避难场所\n5. 持续通讯与秩序维护",
+    "classification": {
+      "phases": ["phase_response"],
+      "categories": ["cat_evacuation"],
+      "populations": [],
+      "buildings": [],
+      "query_type": "action_centric"
+    }
+  },
+  {
+    "id": "DQ05",
+    "question": "积石山地震中社区应急响应有哪些经验教训？",
+    "phase": "recovery",
+    "mode": "hybrid",
+    "graph_path_count": 5,
+    "vector_result_count": 5,
+    "sources": ["2023年积石山地震", "社区制定地震应急预案", "2008年汶川地震", "2013年芦山地震", "2010年玉树地震"],
+    "confidence": 0.95,
+    "latency_seconds": 22.15,
+    "answer_preview": "【政策依据】\n- 各社区应制定并保持可执行的地震应急预案，并在地震发生时按预案启动应急响应（社区制定地震应急预案；积石山地震社区应急响应评估报告）\n\n【主要经验教训（基于积石山2023年6.2级地震）】\n1. 农村老旧土坯房改造升级是最紧迫防灾减灾任务（倒塌建筑中土坯房占70%以上）\n2. 深夜地震应急响应需要特殊预案（熟睡状态下的自救机制）\n3. 少数民族社区应利用文化特点（宗教场所、宗教人士）强化应急响应网络\n4. 冬季低温增加了安置难度，预案须考虑气候因素\n5. 群众自救互救是深夜专业救援到达前的主要力量\n6. 村委会、村干部第一时间的行动是降低伤亡的关键",
+    "classification": {
+      "phases": ["phase_response", "phase_recovery"],
+      "categories": ["cat_recovery"],
+      "populations": [],
+      "buildings": ["bld_old_residential"],
+      "query_type": "evidence"
+    }
+  }
+]

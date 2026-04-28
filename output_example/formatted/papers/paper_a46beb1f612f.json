@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_a46beb1f612f",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Policy-Action Translation for Community Earthquake Preparedness: A Cross-Country Analysis",
+    "date": "2021-11-01",
+    "authority": "Aldrich, D. P., Meyer, M. A., Page, L. A.",
+    "url": "10.1016/j.gloenvcha.2021.102295",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Global Environmental Change",
+    "doi": "10.1016/j.gloenvcha.2021.102295"
+  },
+  "content": {
+    "full_text": "This cross-country analysis of 12 nations examines how national earthquake preparedness policies translate into community-level actions. Using a novel policy-to-action translation framework, we find that the 'translation gap' between policy mandates and community implementation varies significantly based on governance decentralization, community capacity, and monitoring mechanisms. Three policy design principles that improve translation are identified.",
+    "scope": "earthquake preparedness, policy-action translation, community, governance, cross-country",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

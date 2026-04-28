@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_883f2787b0ed",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "北京朝阳区开展2024年社区地震应急演练",
+    "date": "2024-05-10",
+    "authority": "北京市人民政府网",
+    "url": "https://www.beijing.gov.cn/ywdt/zwzt/2024/05/example.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "2024年5月10日，北京市朝阳区在全区统一部署下，组织开展社区地震应急疏散演练，参与社区38个，参演居民超过1.2万人，演练获得圆满成功。\n\n本次演练主要目的是检验各社区应急预案的可操作性，提高居民应急疏散的速度和有序性，以及检验社区志愿救援队的响应能力。演练内容包括：预警信号发出后的就地避险、主震后的有序疏散、避难场所的启动和管理、志愿队的初步搜救模拟、特殊群体的专项保障等。\n\n朝阳区应急管理局负责人表示，演练共发现问题13项，主要集中在疏散路线不清晰、特殊群体保障人员配置不足等方面，将在演练总结后逐一整改。\n\n下一步，朝阳区将结合演练发现的问题，修订完善各社区应急预案，并计划在年内对社区志愿救援队开展专项技能培训。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

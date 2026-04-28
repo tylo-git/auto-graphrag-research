@@ -1,0 +1,6 @@
+Rule,Description,Source_Nodes,Total_Links,Avg_Links_Per_Node,Compliance_Rate,Compliant
+GovernanceMeasure_has_phase,GovernanceMeasure nodes linked to GovernancePhase,448,643,1.44,100.0%,Yes
+GovernanceMeasure_has_category,GovernanceMeasure nodes linked to MeasureCategory,448,452,1.01,100.0%,Yes
+CommunityAction_has_performer,CommunityAction nodes linked to CommunityOrganization,452,614,1.36,100.0%,Yes
+PolicyClause_mandates,PolicyClause nodes with MANDATES links,189,242,1.28,100.0%,Yes
+GovernanceMeasure_operationalized,GovernanceMeasure nodes with OPERATIONALIZED_BY links,448,509,1.14,100.0%,Yes

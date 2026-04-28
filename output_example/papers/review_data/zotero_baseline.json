@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "created": "2026-03-21",
+    "total_papers": 8,
+    "source": "Zotero user library",
+    "description": "Baseline papers from user's Zotero library. All 8 must be cited in the literature review."
+  },
+  "papers": [
+    {
+      "ref": 1,
+      "citation_key": "yao_2025",
+      "authors": "Yao L, Ren F, Du K, Du Q",
+      "year": 2025,
+      "title": "From knowledge graph construction to retrieval-augmented generation: a framework for comprehensive earthquake emergency support",
+      "journal": "Geo-spatial Information Science",
+      "doi": "10.1080/10095020.2025.2514813",
+      "used_in_sections": [4, 5, 7],
+      "contribution_to_review": "Closest competitor: KG-to-RAG pipeline for earthquake domain, but macro-level with flat ontology"
+    },
+    {
+      "ref": 2,
+      "citation_key": "zhou_2025",
+      "authors": "Zhou W, Huang M, Liu S, You Q, Meng F",
+      "year": 2025,
+      "title": "Research on construction and application of earthquake emergency information knowledge graph based on large language models",
+      "journal": "IEEE Access",
+      "doi": "10.1109/ACCESS.2025.3586370",
+      "used_in_sections": [4, 6, 7],
+      "contribution_to_review": "Key benchmark for LLM-based earthquake KG+QA; demonstrates 89-90% accuracy but flat ontology"
+    },
+    {
+      "ref": 3,
+      "citation_key": "liu_2025",
+      "authors": "Liu S, Huang M, Yang G, Zhou W",
+      "year": 2025,
+      "title": "Multimodal deep learning for entity relation extraction and spatiotemporal decision knowledge graph construction in earthquake emergency rescue",
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-025-24135-z",
+      "used_in_sections": [4, 7],
+      "contribution_to_review": "Multimodal KG construction with spatiotemporal reasoning for earthquake domain"
+    },
+    {
+      "ref": 4,
+      "citation_key": "chen_cao_2025",
+      "authors": "Chen M, Cao X",
+      "year": 2025,
+      "title": "Construction of remote sensing early warning knowledge graph based on multi-source disaster data",
+      "journal": "Remote Sensing",
+      "volume": "17",
+      "issue": "21",
+      "pages": "3594",
+      "doi": "10.3390/rs17213594",
+      "used_in_sections": [4, 7],
+      "contribution_to_review": "Multi-source KG construction for disaster early warning; NER-based extraction"
+    },
+    {
+      "ref": 5,
+      "citation_key": "ma_2026",
+      "authors": "Ma K et al.",
+      "year": 2026,
+      "title": "Geo-MAG: a knowledge graph enhanced multimodal retrieval-augmented generation framework for geological map understanding",
+      "journal": "Transactions in GIS",
+      "doi": "10.1111/tgis.70226",
+      "used_in_sections": [5, 7],
+      "contribution_to_review": "KG-enhanced multimodal RAG in geoscience; demonstrates structured knowledge improves RAG"
+    },
+    {
+      "ref": 6,
+      "citation_key": "yang_2025",
+      "authors": "Yang Y, Wang P, Liu X, Luo W, Yang L",
+      "year": 2025,
+      "title": "A multi-agent and GraphRAG-based framework for operation and management decision-making in hydraulic projects",
+      "journal": "Water Resources Management",
+      "doi": "10.1007/s11269-025-04312-5",
+      "used_in_sections": [5, 7],
+      "contribution_to_review": "Domain-specific GraphRAG with multi-agent coordination; ontology-guided retrieval"
+    },
+    {
+      "ref": 7,
+      "citation_key": "dacruz_2025",
+      "authors": "da Cruz T, Tavares B, Belo F",
+      "year": 2025,
+      "title": "Ontology learning and knowledge graph construction: a comparison of approaches and their impact on RAG performance",
+      "journal": "arXiv",
+      "arxiv_id": "2511.05991",
+      "doi": null,
+      "used_in_sections": [5],
+      "contribution_to_review": "Evidence that KG quality and ontology structure significantly influence RAG output quality"
+    },
+    {
+      "ref": 8,
+      "citation_key": "zhao_2025",
+      "authors": "Zhao Y et al.",
+      "year": 2025,
+      "title": "LLM-driven rapid construction of knowledge graph for mineral resources",
+      "journal": "Frontiers in Earth Science",
+      "volume": "13",
+      "pages": "1738096",
+      "doi": "10.3389/feart.2025.1738096",
+      "used_in_sections": [4, 7],
+      "contribution_to_review": "LLM-driven KG construction efficiency in geoscience domain"
+    }
+  ]
+}

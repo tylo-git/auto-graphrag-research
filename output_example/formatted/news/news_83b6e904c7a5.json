@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_83b6e904c7a5",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "四川省创建3000个防震减灾示范社区完成目标",
+    "date": "2024-01-05",
+    "authority": "四川省政府网",
+    "url": "https://www.sc.gov.cn/10462/10464/10465/2024/01/example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "四川省地震局1月5日发布消息，2023年全省防震减灾示范社区创建工作圆满完成，新命名省级防震减灾示范社区500个，全省累计总数突破3000个，超额完成年度目标。\n\n据介绍，2023年新命名示范社区呈现以下特点：农村社区比例明显提升，占新命名总数的45%；高烈度地区（Ⅷ度及以上）社区占60%以上；新增示范社区中实现'数字化'管理的超过30%。\n\n四川省地震局相关负责人表示，下一步将把工作重心转向示范质量提升，重点推进示范社区预案演练常态化、志愿队伍专业化、物资管理规范化，以及通过'数字化'手段提升社区地震风险管理水平。\n\n2024年，全省计划再创建省级防震减灾示范社区500个，推进20个县（市区）实现示范社区全覆盖，打造10个市级防震减灾示范县（区）。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_3b3cdb8b397c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Graph RAG: From Local to Global Retrieval-Augmented Generation",
+    "date": "2024-04-02",
+    "authority": "Darren Edge, Ha Trinh, Newman Cheng, et al.",
+    "url": "10.48550/arXiv.2404.16130",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "arXiv preprint",
+    "doi": "10.48550/arXiv.2404.16130"
+  },
+  "content": {
+    "full_text": "We present Graph RAG, a structured approach to Retrieval-Augmented Generation that uses knowledge graphs to enable global questions over entire text corpora. Unlike naive RAG approaches that operate on isolated text chunks, Graph RAG constructs an entity-based knowledge graph and uses community summaries to enable multi-hop reasoning across the full corpus. Evaluation on diverse datasets demonstrates significant improvements in comprehensiveness and diversity of responses compared to vector-only RAG approaches.",
+    "scope": "Graph RAG, knowledge graph, retrieval-augmented generation, multi-hop reasoning",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,19 @@
+Metric,hybrid,graph_only,vector_only
+Avg. Confidence,0.7287,0.6733,0.1
+Median Confidence,0.92,0.88,0.1
+Std. Confidence,0.3069,0.3792,0.0
+Min Confidence,0.1,0.1,0.1
+Max Confidence,0.95,0.95,0.1
+Queries Conf >= 0.8,9,10,0
+Rate Conf >= 0.8,0.6,0.6667,0.0
+Queries Conf >= 0.5,12,10,0
+Rate Conf >= 0.5,0.8,0.6667,0.0
+Avg. Latency (s),43.24,35.58,36.76
+Median Latency (s),42.73,33.73,34.96
+Std. Latency (s),10.83,5.09,5.05
+Avg. Evidence Items,6.8,8.4,0
+Avg. Cypher Steps,3.8,4.27,0
+Avg. Text Contexts,5,0,5
+Avg. Answer Length (chars),2133.0,1802.0,1763.0
+Zero-Evidence Queries,2,4,15
+Total Evidence Items,102,126,0

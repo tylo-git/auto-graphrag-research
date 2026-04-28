@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_add792ccdcd6",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "地震应急避险知识进校园：从小培养防灾意识",
+    "date": "2023-05-20",
+    "authority": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/sh/2023/05-20/example.shtml",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "为将地震应急避险教育纳入常态化，全国多地学校积极探索防震知识教育的新方式，让孩子从小树立防灾减灾意识，并带动家庭和社区的防震减灾准备工作。\n\n北京市某小学推出'防震减灾家庭作业'制度，每学期布置一次家庭防灾演练作业，要求学生与家长共同完成：绘制家庭疏散路线图、检查家中应急物品储备、确认家附近的避难场所位置。家长普遍反映，孩子的'作业'让全家都认真思考了防灾准备问题。\n\n四川省成都市某中学创立了'地震应急志愿者'社团，100余名学生系统学习地震应急知识，并参与所在社区的防震宣传活动，成为连接学校、家庭和社区防震工作的重要纽带。\n\n专家指出，将防震减灾教育融入学校教育，不仅提高了学生的自我保护能力，更通过学生影响家长，有助于推动整个社区防震意识的提升。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

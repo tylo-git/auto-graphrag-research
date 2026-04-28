@@ -1,0 +1,16 @@
+Entity_Type,In_Ontology,Extracted_Count,Covered
+GovernanceMeasure,Yes,535,Yes
+CommunityAction,Yes,492,Yes
+ExecutionStep,Yes,428,Yes
+MeasureCategory,Yes,386,Yes
+ResourceRequirement,Yes,299,Yes
+GovernancePhase,Yes,275,Yes
+CommunityOrganization,Yes,267,Yes
+PolicyClause,Yes,200,Yes
+DocumentSource,Yes,121,Yes
+PopulationGroup,Yes,116,Yes
+CaseStudy,Yes,40,Yes
+BuildingType,Yes,27,Yes
+PolicyDocument,Yes,24,Yes
+EarthquakeScenario,Yes,24,Yes
+TechnicalStandard,Yes,8,Yes

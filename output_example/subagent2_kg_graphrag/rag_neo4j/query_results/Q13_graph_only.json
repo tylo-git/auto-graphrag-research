@@ -1,0 +1,367 @@
+{
+  "question": "积石山地震中社区应急响应有哪些经验教训？",
+  "answer": "说明：知识图谱检索未返回关于“积石山地震”本身的具体复盘或案例记录，故下述为检索到的与社区地震应急响应相关的政策、治理措施和案例证据中总结出的可借鉴经验教训，而非积石山事件的直接复盘结论（证据不足）。（未检索到“积石山地震”具体案例）\n\n【政策依据】\n- 社区预案应覆盖风险评估、组织体系、疏散与响应程序、物资保障、信息报告、特殊群体保障和演练要求等内容——这是社区地震预案编制的规范性要求（昆明市社区地震应急预案编制指南：预案主要内容）。（昆明市社区地震应急预案编制指南）\n- 乡镇（街道）应设立应急管理机构并配备专职/兼职应急管理人员，按建筑使用功能区分抗震防护重点（政府应急管理机构及基本装备 3.1）。（政府应急管理机构及基本装备 3.1）\n\n【治理措施（可采取或需完善的制度性举措）】\n- 建立和完善社区组织体系，设置指挥机构和功能小组、明确职责以支持预案实施（措施：社区组织体系建设）。（社区组织体系建设）\n- 将应急响应复盘与经验总结作为常态化措施，形成复盘—修订—上报的工作闭环（措施：经验总结与预案修订）。（经验总结与预案修订）\n- 开展面向居民的社区第一响应者（CERT）培训，提升废墟搜索、基本急救与危险识别能力（措施：社区应急响应培训（CERT）项目）。（社区应急响应培训（CERT）项目）\n- 强化居民层面的自救互救能力建设，作为减灾初期重要力量（措施：自救互救）。（自救互救）\n\n【社区行动（在应急响应中应执行或已被实践的具体举措）】\n- 组织应急响应复盘、形成经验教训并据此修订社区地震应急预案，最后向上级报告复盘结果（行动：应急响应复盘与预案修订；执行者：社区居民委员会）。（应急响应复盘与预案修订；社区居民委员会）（经验总结与预案修订）\n- 对社区居民开展第一响应者培训，内容覆盖听声识位与简单破拆、心肺复苏等急救技能及危险识别（行动：社区第一响应者培训；执行者：社区居民委员会）。（社区第一响应者培训；社区居民委员会）（社区应急响应培训（CERT）项目）\n- 在灾后初期，居民开展自救互救以减少伤害与损失——此类自救互救在泸定地震中被证明为有效（案例：泸定地震 示范“开展自救互救”）。（自救互救）（泸定地震）\n\n【执行步骤（可操作的具体步骤 / 推荐流程）】\n- 应急复盘与预案修订：\n  1) 组织对应急全过程进行复盘并记录经验教训；（步骤来源：组织应急响应复盘并总结经验教训）（经验总结与预案修订）\n  2) 根据复盘结论修订并完善社区地震应急预案；（步骤来源：修订完善社区地震应急预案）（经验总结与预案修订）\n  3) 将复盘结果和修订后的预案向上级主管部门报告并备案。（步骤来源：向上级报告工作总结）（经验总结与预案修订）\n- 社区第一响应者（CERT）培训的核心实施步骤：\n  1) 开展废墟搜索基本技能训练（听声识位、简单破拆）；（步骤来源：废墟搜索基本技能）（社区应急响应培训（CERT）项目）\n  2) 培训基本急救技能（心肺复苏、止血包扎、骨折固定）；（步骤来源：基本急救技能）（社区应急响应培训（CERT）项目）\n  3) 演练危险识别与避险、搜救团队协作；（步骤来源：危险识别与规避、搜救团队协作）（社区应急响应培训（CERT）项目）\n  4) 明确培训对象与计划（由社区居民委员会组织，设置计划培训人数等资源）。（执行者/资源来源：社区居民委员会；计划培训人数）（社区应急响应培训（CERT）项目）\n- 自救互救的要点与动作：\n  1) 在专业救援到达前，居民根据所学开展自救互救以争取黄金救援时间；（行动来源：开展自救互救）（自救互救）\n  2) 社区组织（居民委员会）应协调自救队伍并与专业救援对接。——（虽然措施描述强调居民实施自救互救，但关于与专业救援对接的详细步骤图谱中未提供具体条目，证据不足）。（自救互救；证据不足）\n\n总结性提醒（基于检索证据的限制）\n- 本回答基于知识图谱中检索到的政策、措施和若干案例（如成都市模拟搜救演练、泸定地震）归纳可借鉴的经验教训，但图谱中未检索到“积石山地震”事件的专门复盘或案例记录，因此无法提供积石山事件的事件特定教训结论（证据不足）。（未检索到“积石山地震”具体案例）\n\n如需，我可以：\n- 帮您检索是否存在积石山地震的专门复盘报告或媒体/政府公报（若图谱外有数据源可接入）；或\n- 根据上面列出的治理措施，制定一份可操作的“社区应急响应改进清单”，便于在积石山社区情境中实施。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '积石山地震' OR m.description CONTAINS '积石山地震' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '经验教训' OR m.description CONTAINS '经验教训' OR m.name CONTAINS '应急管理' OR m.description CONTAINS '应急管理' OR m.name CONTAINS '社区组织' OR m.description CONTAINS '社区组织') AND ph.name IN ['准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 6,
+      "sample_results": [
+        {
+          "measure_id": "measure_self_and_mutual_rescue_01",
+          "measure_name": "自救互救",
+          "measure_desc": "社区居民开展的自救与互救行动及其经验教训汇总",
+          "priority": null,
+          "phase": "响应",
+          "category": "搜救与医疗响应"
+        },
+        {
+          "measure_id": "measure_organization_system_01",
+          "measure_name": "社区组织体系建设",
+          "measure_desc": "设置指挥机构和功能小组，明确职责以支持预案实施。",
+          "priority": "medium",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_after_action_review_01",
+          "measure_name": "经验总结与预案修订",
+          "measure_desc": "组织应急响应复盘，总结经验教训，修订完善社区地震应急预案并向上级报告工作总结。",
+          "priority": "medium",
+          "phase": "恢复",
+          "category": "应急预案与演练"
+        }
+      ],
+      "execution_time_ms": 12.1
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\", \"measure_org_establishment_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 6,
+      "sample_results": [
+        {
+          "measure_id": "measure_after_action_review_01",
+          "measure_name": "经验总结与预案修订",
+          "action_id": "action_after_action_review_01",
+          "action_name": "应急响应复盘与预案修订",
+          "action_desc": "组织应急响应复盘，总结经验教训，修订完善社区地震应急预案并向上级报告工作总结。",
+          "difficulty": "moderate",
+          "steps": [
+            "组织应急响应复盘并总结经验教训",
+            "修订完善社区地震应急预案",
+            "向上级报告工作总结"
+          ],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": [
+            "复盘与预案修订人员"
+          ]
+        },
+        {
+          "measure_id": "measure_cert_training_01",
+          "measure_name": "社区应急响应培训（CERT）项目",
+          "action_id": "action_first_responder_training_01",
+          "action_name": "社区第一响应者培训",
+          "action_desc": "面向社区居民开展的第一响应者培训，内容包括废墟搜索基本技能（听声识位、简单破拆）、基本急救技能（心肺复苏、止血包扎、骨折固定）、危险识别与规避、搜救团队协作等。",
+          "difficulty": "moderate",
+          "steps": [
+            "废墟搜索基本技能：听声识位、简单破拆",
+            "基本急救技能：心肺复苏、止血包扎、骨折固定",
+            "危险识别与规避",
+            "搜救团队协作训练"
+          ],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": [
+            "计划培训人数"
+          ]
+        },
+        {
+          "measure_id": "measure_lessons_review_01",
+          "measure_name": "经验总结与预案修订",
+          "action_id": "action_conduct_after_action_review_01",
+          "action_name": "组织应急响应复盘与经验总结",
+          "action_desc": "对应急响应过程进行复盘，记录经验教训并形成总结。",
+          "difficulty": "moderate",
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        }
+      ],
+      "execution_time_ms": 13.4
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\", \"measure_org_establishment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "measure_id": "measure_organization_system_01",
+          "measure_name": "社区组织体系建设",
+          "clause_id": "policy_clause_main_contents_01",
+          "clause_text": "预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。",
+          "clause_number": "三",
+          "doc_id": "policy_doc_kunming_community_earthquake_guideline_2019",
+          "doc_title": "昆明市社区地震应急预案编制指南",
+          "doc_type": "guideline"
+        },
+        {
+          "measure_id": "measure_org_establishment_01",
+          "measure_name": "乡镇（街道）设立应急管理办公室并配备应急管理人员",
+          "clause_id": "policy_clause_3_1",
+          "clause_text": "建筑按其使用功能的重要性分为甲、乙、丙、丁四个抗震设防类别：甲类建筑：重大建筑工程和地震时可能发生严重次生灾害的建筑；乙类建筑：地震时使用功能不能中断或需尽快恢复的建筑（如学校、医院）；丙类建筑：大量的一般建筑（居住建筑）；丁类建筑：次要建筑。",
+          "clause_number": "3.1",
+          "doc_id": "policy_doc_zhengfu_yingji_01",
+          "doc_title": "政府应急管理机构及基本装备",
+          "doc_type": "guideline"
+        }
+      ],
+      "execution_time_ms": 11.5
+    },
+    {
+      "step_name": "Population-specific: actions for '社区居民'",
+      "cypher": "MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 0.9
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "case_name": "成都市试点项目（模拟搜救演练）",
+          "magnitude": null,
+          "location": "成都市",
+          "date": null,
+          "demonstrated_actions": [
+            "社区第一响应者培训"
+          ]
+        },
+        {
+          "case_name": "泸定地震",
+          "magnitude": "M6.8",
+          "location": "泸定",
+          "date": "2022",
+          "demonstrated_actions": [
+            "开展自救互救"
+          ]
+        }
+      ],
+      "execution_time_ms": 10.3
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '积石山地震' OR m.description CONTAINS '积石山地震' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '经验教训' OR m.description CONTAINS '经验教训' OR m.name CONTAINS '应急管理' OR m.description CONTAINS '应急管理' OR m.name CONTAINS '社区组织' OR m.description CONTAINS '社区组织') AND ph.name IN ['准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 6 records (12.1ms)\n  Sample 1: {\"measure_id\": \"measure_self_and_mutual_rescue_01\", \"measure_name\": \"自救互救\", \"measure_desc\": \"社区居民开展的自救与互救行动及其经验教训汇总\", \"priority\": null, \"phase\": \"响应\", \"category\": \"搜救与医疗响应\"}\n  Sample 2: {\"measure_id\": \"measure_organization_system_01\", \"measure_name\": \"社区组织体系建设\", \"measure_desc\": \"设置指挥机构和功能小组，明确职责以支持预案实施。\", \"priority\": \"medium\", \"phase\": \"准备\", \"category\": \"应急预案与演练\"}\n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\", \"measure_org_establishment_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 6 records (13.4ms)\n  Sample 1: {\"measure_id\": \"measure_after_action_review_01\", \"measure_name\": \"经验总结与预案修订\", \"action_id\": \"action_after_action_review_01\", \"action_name\": \"应急响应复盘与预案修订\", \"action_desc\": \"组织应急响应复盘，总结经验教训，修订完善社区地震应急预案并向\n  Sample 2: {\"measure_id\": \"measure_cert_training_01\", \"measure_name\": \"社区应急响应培训（CERT）项目\", \"action_id\": \"action_first_responder_training_01\", \"action_name\": \"社区第一响应者培训\", \"action_desc\": \"面向社区居民开展的第一响应者培训，内容包括废墟搜索基\n\n──────────────────────────────────────────────────\nStep 3: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\", \"measure_org_establishment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 2 records (11.5ms)\n  Sample 1: {\"measure_id\": \"measure_organization_system_01\", \"measure_name\": \"社区组织体系建设\", \"clause_id\": \"policy_clause_main_contents_01\", \"clause_text\": \"预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。\", \"\n  Sample 2: {\"measure_id\": \"measure_org_establishment_01\", \"measure_name\": \"乡镇（街道）设立应急管理办公室并配备应急管理人员\", \"clause_id\": \"policy_clause_3_1\", \"clause_text\": \"建筑按其使用功能的重要性分为甲、乙、丙、丁四个抗震设防类别：甲类建筑：重大建筑工程和地震时可能发生严重次生灾害的建筑；\n\n──────────────────────────────────────────────────\nStep 4: Population-specific: actions for '社区居民'\nCypher: MATCH (a:CommunityAction)-[:TARGETS_POPULATION]->(p:PopulationGroup)\nWHERE p.name CONTAINS '社区居民'\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nRETURN p.name AS population, a.name AS action_name, a.description AS action_desc,\n       collect(DISTINCT org.name) AS performers\nLIMIT 5\nResults: 0 records (0.9ms)\n\n──────────────────────────────────────────────────\nStep 5: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_self_and_mutual_rescue_01\", \"measure_organization_system_01\", \"measure_after_action_review_01\", \"measure_lessons_review_01\", \"measure_cert_training_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 2 records (10.3ms)\n  Sample 1: {\"case_name\": \"成都市试点项目（模拟搜救演练）\", \"magnitude\": null, \"location\": \"成都市\", \"date\": null, \"demonstrated_actions\": [\"社区第一响应者培训\"]}\n  Sample 2: {\"case_name\": \"泸定地震\", \"magnitude\": \"M6.8\", \"location\": \"泸定\", \"date\": \"2022\", \"demonstrated_actions\": [\"开展自救互救\"]}",
+  "evidence": [
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_after_action_review_01",
+        "name": "经验总结与预案修订"
+      },
+      "action": {
+        "id": "action_after_action_review_01",
+        "name": "应急响应复盘与预案修订",
+        "description": "组织应急响应复盘，总结经验教训，修订完善社区地震应急预案并向上级报告工作总结。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "组织应急响应复盘并总结经验教训",
+        "修订完善社区地震应急预案",
+        "向上级报告工作总结"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [
+        "复盘与预案修订人员"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_cert_training_01",
+        "name": "社区应急响应培训（CERT）项目"
+      },
+      "action": {
+        "id": "action_first_responder_training_01",
+        "name": "社区第一响应者培训",
+        "description": "面向社区居民开展的第一响应者培训，内容包括废墟搜索基本技能（听声识位、简单破拆）、基本急救技能（心肺复苏、止血包扎、骨折固定）、危险识别与规避、搜救团队协作等。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "废墟搜索基本技能：听声识位、简单破拆",
+        "基本急救技能：心肺复苏、止血包扎、骨折固定",
+        "危险识别与规避",
+        "搜救团队协作训练"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": [
+        "计划培训人数"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_lessons_review_01",
+        "name": "经验总结与预案修订"
+      },
+      "action": {
+        "id": "action_conduct_after_action_review_01",
+        "name": "组织应急响应复盘与经验总结",
+        "description": "对应急响应过程进行复盘，记录经验教训并形成总结。",
+        "difficulty": "moderate"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_lessons_review_01",
+        "name": "经验总结与预案修订"
+      },
+      "action": {
+        "id": "action_update_community_plan_01",
+        "name": "修订完善社区地震应急预案",
+        "description": "根据复盘结果修订并完善社区地震应急预案。",
+        "difficulty": "moderate"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_lessons_review_01",
+        "name": "经验总结与预案修订"
+      },
+      "action": {
+        "id": "action_report_to_higher_01",
+        "name": "向上级报告工作总结",
+        "description": "将工作总结和复盘结果报告上级主管部门。",
+        "difficulty": "easy"
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_self_and_mutual_rescue_01",
+        "name": "自救互救"
+      },
+      "action": {
+        "id": "action_conduct_self_and_mutual_rescue_01",
+        "name": "开展自救互救",
+        "description": "社区居民实施自救和互救以减少伤害和损失",
+        "difficulty": ""
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_organization_system_01",
+        "name": "社区组织体系建设"
+      },
+      "clause": {
+        "id": "policy_clause_main_contents_01",
+        "text": "预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。",
+        "number": "三"
+      },
+      "document": {
+        "id": "policy_doc_kunming_community_earthquake_guideline_2019",
+        "title": "昆明市社区地震应急预案编制指南",
+        "type": "guideline"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_org_establishment_01",
+        "name": "乡镇（街道）设立应急管理办公室并配备应急管理人员"
+      },
+      "clause": {
+        "id": "policy_clause_3_1",
+        "text": "建筑按其使用功能的重要性分为甲、乙、丙、丁四个抗震设防类别：甲类建筑：重大建筑工程和地震时可能发生严重次生灾害的建筑；乙类建筑：地震时使用功能不能中断或需尽快恢复的建筑（如学校、医院）；丙类建筑：大量的一般建筑（居住建筑）；丁类建筑：次要建筑。",
+        "number": "3.1"
+      },
+      "document": {
+        "id": "policy_doc_zhengfu_yingji_01",
+        "title": "政府应急管理机构及基本装备",
+        "type": "guideline"
+      }
+    },
+    {
+      "type": "case_evidence",
+      "case": "成都市试点项目（模拟搜救演练）",
+      "magnitude": null,
+      "location": "成都市",
+      "actions": [
+        "社区第一响应者培训"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": "泸定地震",
+      "magnitude": "M6.8",
+      "location": "泸定",
+      "actions": [
+        "开展自救互救"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bidirectional",
+    "key_entities": [
+      "积石山地震",
+      "社区应急响应",
+      "经验教训",
+      "应急管理",
+      "社区组织",
+      "志愿者",
+      "地方政府"
+    ],
+    "building_types": [],
+    "population_groups": [
+      "社区居民"
+    ],
+    "cypher_hints": "查找以“积石山地震”为中心的子图，连接到社区层面的Action节点（疏散、救援、信息发布、物资分发、临时收容）、Measure节点（应急预案、演练、通讯与警报系统、物资储备）和Policy节点（地方应急管理法规、责任分工）。沿‘导致/暴露/改进’等因果关系边，提取结果与教训（成功做法与不足）。"
+  },
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "latency_seconds": 33.73
+}

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1800" width="2000" height="1800">
+  <!-- Background -->
+  <rect width="2000" height="1800" fill="#FFFFFF"/>
+
+  <!-- Definitions for arrowheads -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555555"/>
+    </marker>
+  </defs>
+
+  <!-- Main Title -->
+  <text x="1000" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333333">Hybrid Retrieval Architecture: Graph &amp; Vector Fusion</text>
+
+  <!-- User Query Group -->
+  <g transform="translate(800, 80)">
+    <rect x="0" y="0" width="400" height="80" rx="8" ry="8" fill="#A8D5E2" stroke="#1E3A5F" stroke-width="2"/>
+    <text x="200" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E3A5F">User Query (Chinese/English)</text>
+    <text x="200" y="60" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#333333">Example: "社区如何进行地震风险评估？"</text>
+  </g>
+
+  <!-- Arrow to Classification -->
+  <line x1="1000" y1="160" x2="1000" y2="200" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Query Classification Group -->
+  <g transform="translate(700, 200)">
+    <rect x="0" y="0" width="600" height="140" rx="8" ry="8" fill="#A8D5E2" stroke="#1E3A5F" stroke-width="2"/>
+    <text x="300" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Query Classification (Rule-based)</text>
+    <text x="30" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• phases: [phase_prevention, phase_preparedness, ...]</text>
+    <text x="30" y="85" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• categories: [cat_risk_assessment, cat_building_seismic, ...]</text>
+    <text x="30" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• populations: [pop_elderly, pop_disabled, ...]</text>
+    <text x="30" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• query_type: policy_tracing | action_centric | evidence | general</text>
+  </g>
+
+  <!-- Arrows to Branches -->
+  <line x1="850" y1="340" x2="500" y2="400" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <line x1="1150" y1="340" x2="1500" y2="400" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Graph Retrieval Branch (Left - Orange) -->
+  <g transform="translate(100, 400)">
+    <rect x="0" y="0" width="800" height="450" rx="8" ry="8" fill="#FFF5E0" stroke="#E69F00" stroke-width="2"/>
+    <text x="400" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#E69F00">Graph Retrieval (NetworkX P-M-A Graph)</text>
+    
+    <!-- Templates -->
+    <g transform="translate(30, 60)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#FFE0B2" stroke="#E69F00" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">1. phase_to_action: Phase → Measure → Action → Steps</text>
+    </g>
+    <g transform="translate(30, 110)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#FFE0B2" stroke="#E69F00" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">2. policy_tracing: Measure ← Clause ← Document</text>
+    </g>
+    <g transform="translate(30, 160)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#FFE0B2" stroke="#E69F00" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">3. building_to_action: BuildingType ← Measure → Action</text>
+    </g>
+    <g transform="translate(30, 210)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#FFE0B2" stroke="#E69F00" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">4. population_specific: PopulationGroup ← Action</text>
+    </g>
+    <g transform="translate(30, 260)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#FFE0B2" stroke="#E69F00" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">5. keyword_match: Full-text node attribute search (fallback)</text>
+    </g>
+
+    <!-- Metrics & Constraints -->
+    <text x="400" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" font-style="italic" text-anchor="middle" fill="#888888">avg 5.25 paths/query | avg 20.01s (graph_only)</text>
+    <text x="400" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">Max hops: 3 | Max paths: 10</text>
+  </g>
+
+  <!-- Vector Retrieval Branch (Right - Blue) -->
+  <g transform="translate(1100, 400)">
+    <rect x="0" y="0" width="800" height="450" rx="8" ry="8" fill="#E0F2F7" stroke="#4A90A4" stroke-width="2"/>
+    <text x="400" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#4A90A4">Vector Retrieval (FAISS)</text>
+    
+    <!-- Steps -->
+    <g transform="translate(30, 60)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#B2EBF2" stroke="#4A90A4" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Query Embedding: text-embedding-3-small (1536-dim)</text>
+    </g>
+    <g transform="translate(30, 110)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#B2EBF2" stroke="#4A90A4" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Cosine Similarity Search: IndexFlatIP</text>
+    </g>
+    <g transform="translate(30, 160)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#B2EBF2" stroke="#4A90A4" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Top-K=5 chunks retrieved</text>
+    </g>
+    <g transform="translate(30, 210)">
+      <rect x="0" y="0" width="740" height="40" rx="4" ry="4" fill="#B2EBF2" stroke="#4A90A4" stroke-width="1"/>
+      <text x="10" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Score range: 0.58–0.65 (topically relevant queries)</text>
+    </g>
+
+    <!-- Metrics & Corpus -->
+    <text x="400" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" font-style="italic" text-anchor="middle" fill="#888888">5 chunks/query | avg 24.90s (vector_only)</text>
+    <text x="400" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">Corpus: 112 chunks from 113 source documents</text>
+  </g>
+
+  <!-- Arrows to Fusion -->
+  <line x1="500" y1="850" x2="850" y2="920" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <line x1="1500" y1="850" x2="1150" y2="920" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Evidence Fusion Group -->
+  <g transform="translate(600, 920)">
+    <rect x="0" y="0" width="800" height="220" rx="8" ry="8" fill="#E0E0E0" stroke="#1E3A5F" stroke-width="2"/>
+    <text x="400" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Evidence Fusion &amp; Context Assembly</text>
+    <text x="30" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Graph paths: Phase → Measure → Action → Steps → Performers → Resources</text>
+    <text x="30" y="85" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Vector chunks: [Source Title] (type, score) text...</text>
+    <text x="30" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Source deduplication</text>
+    <text x="30" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Context string for LLM</text>
+    
+    <!-- Confidence Formula -->
+    <rect x="30" y="155" width="740" height="50" rx="4" ry="4" fill="#F5F5F5" stroke="#888888" stroke-width="1"/>
+    <text x="370" y="185" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">Confidence Score: conf = min(0.95, 0.30 + 0.10 × n_graph_paths + 0.05 × n_vector_chunks)</text>
+  </g>
+
+  <!-- Arrow to Generation -->
+  <line x1="1000" y1="1140" x2="1000" y2="1200" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- LLM Generation Group -->
+  <g transform="translate(600, 1200)">
+    <rect x="0" y="0" width="800" height="150" rx="8" ry="8" fill="#E0F2F1" stroke="#009E73" stroke-width="2"/>
+    <text x="400" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#009E73">LLM Generation (GPT-5-mini)</text>
+    <text x="30" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">System prompt: "Community earthquake governance advisor (Chinese)"</text>
+    <text x="30" y="85" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#333333">Output structure:</text>
+    <text x="50" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• [政策依据] Policy basis</text>
+    <text x="250" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• [治理措施] Governance measures</text>
+    <text x="500" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• [执行步骤] Execution steps</text>
+    <text x="50" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• [注意事项] Important notes</text>
+    <text x="250" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">• Source citations</text>
+  </g>
+
+  <!-- Arrow to Response -->
+  <line x1="1000" y1="1350" x2="1000" y2="1410" stroke="#555555" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Structured Response Group -->
+  <g transform="translate(400, 1410)">
+    <rect x="0" y="0" width="1200" height="180" rx="8" ry="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2"/>
+    <text x="600" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Structured Response with Evidence Path</text>
+    
+    <!-- Sections -->
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="280" height="110" rx="4" ry="4" fill="#E0F2F7" stroke="#4A90A4" stroke-width="1"/>
+      <text x="140" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#4A90A4">Policy Basis</text>
+      <text x="140" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">[Content Placeholder]</text>
+    </g>
+    <g transform="translate(310, 50)">
+      <rect x="0" y="0" width="280" height="110" rx="4" ry="4" fill="#FFF5E0" stroke="#E69F00" stroke-width="1"/>
+      <text x="140" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#E69F00">Governance Measures</text>
+      <text x="140" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">[Content Placeholder]</text>
+    </g>
+    <g transform="translate(600, 50)">
+      <rect x="0" y="0" width="280" height="110" rx="4" ry="4" fill="#E0F2F1" stroke="#009E73" stroke-width="1"/>
+      <text x="140" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#009E73">Execution Steps</text>
+      <text x="140" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">[Content Placeholder]</text>
+    </g>
+    <g transform="translate(890, 50)">
+      <rect x="0" y="0" width="290" height="110" rx="4" ry="4" fill="#F5F5F5" stroke="#888888" stroke-width="1"/>
+      <text x="145" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#888888">Evidence Path &amp; Sources</text>
+      <text x="145" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">[Content Placeholder]</text>
+    </g>
+
+    <!-- Confidence Badge -->
+    <g transform="translate(1050, -20)">
+      <rect x="0" y="0" width="130" height="40" rx="20" ry="20" fill="#009E73" stroke="#009E73" stroke-width="1"/>
+      <text x="65" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Conf: 0.850</text>
+    </g>
+  </g>
+
+  <!-- Comparison Table Group -->
+  <g transform="translate(1450, 920)">
+    <rect x="0" y="0" width="500" height="220" rx="8" ry="8" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2"/>
+    <text x="250" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Mode Comparison</text>
+    
+    <!-- Table Header -->
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="460" height="30" fill="#E0E0E0"/>
+      <text x="40" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E3A5F">Mode</text>
+      <text x="120" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Graph</text>
+      <text x="200" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Vector</text>
+      <text x="300" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Avg Conf</text>
+      <text x="400" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1E3A5F">Avg Latency</text>
+    </g>
+    
+    <!-- Table Rows -->
+    <g transform="translate(20, 80)">
+      <line x1="0" y1="0" x2="460" y2="0" stroke="#CCCCCC" stroke-width="1"/>
+      <text x="40" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">hybrid</text>
+      <text x="120" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#009E73">✓</text>
+      <text x="200" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#009E73">✓</text>
+      <text x="300" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">0.850</text>
+      <text x="400" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">28.79s</text>
+    </g>
+    <g transform="translate(20, 120)">
+      <line x1="0" y1="0" x2="460" y2="0" stroke="#CCCCCC" stroke-width="1"/>
+      <text x="40" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">graph_only</text>
+      <text x="120" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#009E73">✓</text>
+      <text x="200" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#888888">—</text>
+      <text x="300" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">0.672</text>
+      <text x="400" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">20.01s</text>
+    </g>
+    <g transform="translate(20, 160)">
+      <line x1="0" y1="0" x2="460" y2="0" stroke="#CCCCCC" stroke-width="1"/>
+      <text x="40" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333333">vector_only</text>
+      <text x="120" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#888888">—</text>
+      <text x="200" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#009E73">✓</text>
+      <text x="300" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">0.550</text>
+      <text x="400" y="25" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#333333">24.90s</text>
+    </g>
+  </g>
+
+</svg>

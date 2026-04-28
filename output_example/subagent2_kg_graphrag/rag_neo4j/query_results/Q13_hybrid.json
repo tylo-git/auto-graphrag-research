@@ -1,0 +1,142 @@
+{
+  "question": "积石山地震中社区应急响应有哪些经验教训？",
+  "answer": "下面基于知识图谱检索到的政策文本与评估报告证据，按【政策依据】【治理措施】【社区行动】【执行步骤】四部分整理积石山地震中社区应急响应的经验与教训。若某项证据不足，我会明确指出来源限制。\n\n【政策依据】\n- 社区地震应急预案（示范文本）明确要求“社区每年开展至少一次地震应急疏散演练，覆盖全体居民”（社区地震应急预案（示范文本） 4.1）。  \n  （来源：社区地震应急预案（示范文本） 4.1）\n\n【治理措施】\n- 已有的社区层面标准化措施强调开展全社区地震应急疏散演练，演练内容包括发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序（措施：社区地震应急疏散演练）。  \n  （来源：措施——社区地震应急疏散演练；政策——社区地震应急预案（示范文本） 4.1）\n- 证据限制：知识图谱检索未返回针对“积石山地震”在治理措施层面更详尽的条目或案例节点（CaseStudy匹配结果为空），因此关于该次震后具体已实施的政府层面工程性措施或专项改造措施的结构化条目在本次检索中不可得。  \n  （来源：Cypher查询结果：历史证据匹配返回记录为空）\n\n【社区行动（经验与教训）】\n- 夜间震发增加逃生难度：积石山地震发生在深夜，居民多在睡眠中，造成“来不及疏散”的特殊挑战，说明夜间预警与夜间动员能力不足是重要弱项（评估报告：2023年积石山地震社区应急响应评估报告）。  \n  （来源：2023年积石山地震 — 积石山地震社区应急响应评估报告）\n- 住房抗震性薄弱放大伤亡与财产损失：评估报告指出倒塌建筑中土坯房占比高（约70%），表明农村老旧土坯房抗震性能严重不足，是导致大量房屋倒塌和高伤亡的关键因素（评估报告：2023年积石山地震社区应急响应评估报告）。  \n  （来源：2023年积石山地震 — 积石山地震社区应急响应评估报告）\n- 村级组织迅速行动是初期救援关键：报告提到“地震发生后，灾区村委会迅速行动”，显示基层组织在初期响应中发挥了重要作用，但检索文本未提供更详尽的行动步骤与成效评估（评估报告：2023年积石山地震社区应急响应评估报告；注：原文片段中村委会行动被提及但细节有限）。  \n  （来源：2023年积石山地震 — 积石山地震社区应急响应评估报告）\n- 相关历史案例表明：在专业救援尚未到达前，社区自救互救能力与预案发挥显著效果（汶川地震报告）；有预案并按预案启动的社区在撤离与组织上更有序（芦山地震报告）；在特殊地区（如高原）社区凝聚力与宗教或地方组织也能成为关键力量（玉树地震报告）。这些经验可用来参考积石山情形下加强社区能力的方向。  \n  （来源：汶川地震社区应急响应评估报告；芦山地震社区应急响应评估报告；玉树地震社区应急响应与重建经验总结）\n\n【执行步骤（基于上述证据可立即采取或优先推进的做法）】\n- 按示范预案组织并强化全社区演练：落实“每年开展至少一次全社区地震应急疏散演练”，演练须覆盖发出演练/警报信号、原地避险、疏散到避难场所、清点人数、志愿队模拟搜救及演练总结评估等环节，以增强居民实际操作能力（措施：社区地震应急疏散演练；政策：社区地震应急预案（示范文本） 4.1）。  \n  （来源：措施——社区地震应急疏散演练；社区地震应急预案（示范文本） 4.1）\n- 将夜间场景纳入常态化演练与预案：鉴于积石山为深夜震情，演练与预案应专门设计夜间警报与快速动员流程、在夜间情形下的原地避险与自救要点，以弥补夜间响应短板（评估报告：2023年积石山地震；措施：社区地震应急疏散演练的演练信号与原地避险要项）。  \n  （来源：2023年积石山地震 — 积石山地震社区应急响应评估报告；措施——社区地震应急疏散演练）\n- 优先开展对土坯房等脆弱住房的抗震评估与加固或制定临时撤离计划：评估报告指出土坯房占倒塌建筑高比例（约70%），表明应把农村老旧房屋抗震加固和与之配套的疏散/临时安置措施作为优先任务（评估报告：2023年积石山地震）。  \n  （来源：2023年积石山地震 — 积石山地震社区应急响应评估报告）\n- 强化社区自救互救与志愿队建设：结合汶川等地经验，开展基层自救互救培训、配备基本救援与急救工具、组建并常态化训练村（社区）志愿救援队，以提高震后72小时内的搜救与自救能力（来源可参考汶川、玉树、芦山等案例的经验总结以及演练措施）。  \n  （来源：汶川地震社区应急响应评估报告；玉树地震经验总结；芦山地震评估报告；措施——社区地震应急疏散演练）\n- 加强事后评估与资料上报：每次演练与实际响应后应做总结评估，形成可检索的案例记录与改进清单，以便后续治理改进（措施包含演练后的总结评估要求）。  \n  （来源：措施——社区地震应急疏散演练）\n\n证据与限制说明\n- 直接关于“积石山地震”社区应急响应的事实主要来自《2023年积石山地震社区应急响应评估报告》（报告对夜间震情、土坯房倒塌比例及村级组织迅速行动等做出描述）；有关演练的具体规范来自“社区地震应急疏散演练”措施条目及示范预案第4.1条。其他关于社区自救互救、预案作用等的经验，来自对汶川、玉树、芦山等历史地震的评估报告作为参考（均为检索到的文本证据）。  \n  （来源：2023年积石山地震评估报告；措施——社区地震应急疏散演练；社区地震应急预案（示范文本）4.1；汶川/玉树/芦山相关评估报告）\n- 限制：知识图谱中的结构化案例节点（CaseStudy）与治理措施间的直接关联查询未返回积石山案例的完整措施实施清单或详尽行动节点，故无法在本次检索基础上提供更细化的、由官方或现场记录列明的逐项执行数据（如具体志愿队人数、每个村的响应时间线等）。若需更详细的操作性清单或定量指标，建议补充访问积石山事件的完整响应评估报告全文或相关政府/救援组织的现场报告以获得更完整证据。  \n  （来源：Cypher查询结果及上述评估报告检索情况）\n\n如需，我可以基于这些证据进一步把“执行步骤”细化为可操作的周/月/年工作清单，但会在细化前标注哪些条目有直接证据支撑、哪些为基于案例经验的合理推导，并指出所需的补充数据来源。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '积石山地震' OR m.description CONTAINS '积石山地震' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '疏散与撤离' OR m.description CONTAINS '疏散与撤离' OR m.name CONTAINS '搜救' OR m.description CONTAINS '搜救' OR m.name CONTAINS '医疗救援' OR m.description CONTAINS '医疗救援') AND ph.name IN ['准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_drill_01",
+          "measure_name": "社区地震应急疏散演练",
+          "measure_desc": "每年至少组织一次全社区地震应急疏散演练，包含发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_emergency_drill_01",
+          "measure_name": "社区地震应急疏散演练",
+          "measure_desc": "每年至少组织一次全社区地震应急疏散演练，包含发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        },
+        {
+          "measure_id": "measure_emergency_drill_01",
+          "measure_name": "社区地震应急疏散演练",
+          "measure_desc": "每年至少组织一次全社区地震应急疏散演练，包含发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序。",
+          "priority": "high",
+          "phase": "准备",
+          "category": "应急预案与演练"
+        }
+      ],
+      "execution_time_ms": 17.2
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_conduct_drill_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 1,
+      "sample_results": [
+        {
+          "measure_id": "measure_emergency_drill_01",
+          "measure_name": "社区地震应急疏散演练",
+          "clause_id": "clause_4_1_drills_01",
+          "clause_text": "社区每年开展至少一次地震应急疏散演练，覆盖全体居民。",
+          "clause_number": "4.1",
+          "doc_id": "policy_doc_community_plan_01",
+          "doc_title": "社区地震应急预案（示范文本）",
+          "doc_type": "emergency_plan"
+        }
+      ],
+      "execution_time_ms": 8.6
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 0,
+      "sample_results": [],
+      "execution_time_ms": 13.1
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '积石山地震' OR m.description CONTAINS '积石山地震' OR m.name CONTAINS '社区应急响应' OR m.description CONTAINS '社区应急响应' OR m.name CONTAINS '疏散与撤离' OR m.description CONTAINS '疏散与撤离' OR m.name CONTAINS '搜救' OR m.description CONTAINS '搜救' OR m.name CONTAINS '医疗救援' OR m.description CONTAINS '医疗救援') AND ph.name IN ['准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (17.2ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_drill_01\", \"measure_name\": \"社区地震应急疏散演练\", \"measure_desc\": \"每年至少组织一次全社区地震应急疏散演练，包含发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序。\", \"priority\": \"high\", \"phase\": \"准备\", \"cate\n  Sample 2: {\"measure_id\": \"measure_emergency_drill_01\", \"measure_name\": \"社区地震应急疏散演练\", \"measure_desc\": \"每年至少组织一次全社区地震应急疏散演练，包含发出演练信号、原地避险、疏散至避难场所、清点人数、志愿队模拟搜救及演练总结评估等程序。\", \"priority\": \"high\", \"phase\": \"准备\", \"cate\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_conduct_drill_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 1 records (8.6ms)\n  Sample 1: {\"measure_id\": \"measure_emergency_drill_01\", \"measure_name\": \"社区地震应急疏散演练\", \"clause_id\": \"clause_4_1_drills_01\", \"clause_text\": \"社区每年开展至少一次地震应急疏散演练，覆盖全体居民。\", \"clause_number\": \"4.1\", \"doc_id\": \"policy_d\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\", \"measure_emergency_drill_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 0 records (13.1ms)",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_emergency_drill_01",
+        "name": "社区地震应急疏散演练"
+      },
+      "clause": {
+        "id": "clause_4_1_drills_01",
+        "text": "社区每年开展至少一次地震应急疏散演练，覆盖全体居民。",
+        "number": "4.1"
+      },
+      "document": {
+        "id": "policy_doc_community_plan_01",
+        "title": "社区地震应急预案（示范文本）",
+        "type": "emergency_plan"
+      }
+    }
+  ],
+  "text_contexts": [
+    {
+      "text": "积石山地震社区应急响应评估报告\n\n一、地震概况\n2023年12月18日23时59分，甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县（北纬35.7度，东经102.79度）发生6.2级地震，造成113人死亡、数百人受伤，大量农村房屋倒塌，直接经济损失超过百亿元。\n\n二、深夜地震的特殊挑战\n地震发生于深夜，居民熟睡，大量人员在房屋倒塌时来不及疏散。此次地震暴露了农村老旧土坯房抗震性能严重不足的问题—",
+      "title": "2023年积石山地震",
+      "score": 0.7366392612457275
+    },
+    {
+      "text": "汶川地震社区应急响应与灾后恢复重建综合评估报告\n\n一、地震概况\n2008年5月12日14时28分，四川省汶川县（北纬31.0度，东经103.4度）发生里氏8.0级特大地震。地震造成四川、甘肃、陕西、重庆等多省（市）受灾，直接死亡69227人，失踪17923人，受伤374643人，直接经济损失8451.4亿元。\n\n二、社区应急响应经验\n2.1 自救互救成效显著\n震后72小时内，在专业救援力量到达之前",
+      "title": "2008年汶川地震",
+      "score": 0.7089542150497437
+    },
+    {
+      "text": "玉树地震社区应急响应与重建经验总结\n\n一、地震概况\n2010年4月14日7时49分，青海省玉树藏族自治州玉树县（北纬33.1度，东经96.7度）发生7.1级地震，造成2698人遇难、270人失踪、12135人受伤。\n\n二、高海拔藏区社区应急响应\n玉树地处高原，平均海拔4500米，外部救援进入时间较长。当地藏族群众展现出极强的自救互救精神和社区凝聚力，在外部救援到达之前，大量人员被成功营救。\n\n三、",
+      "title": "2010年玉树地震",
+      "score": 0.7007665634155273
+    },
+    {
+      "text": "鲁甸地震社区应急响应与恢复重建评估\n\n一、地震概况\n2014年8月3日16时30分，云南省昭通市鲁甸县（北纬27.1度，东经103.3度）发生6.5级地震，造成617人死亡、112人失踪、3143人受伤，直接经济损失约98.7亿元。\n\n二、社区应急响应特点\n2.1 山区社区面临特殊挑战\n鲁甸地震灾区多为山地地形，道路受损严重，部分村庄震后数日内外部救援无法进入，社区自救互救成为初期应急响应的主要方",
+      "title": "2014年鲁甸地震",
+      "score": 0.6997729539871216
+    },
+    {
+      "text": "芦山地震社区应急响应与灾后重建评估报告\n\n一、地震概况\n2013年4月20日8时02分，四川省雅安市芦山县（北纬30.3度，东经103.0度）发生7.0级地震，造成196人死亡、21人失踪、13484人受伤，直接经济损失680.5亿元。\n\n二、社区应急响应亮点\n与2008年汶川地震相比，芦山地震的社区应急响应呈现出明显进步：\n\n2.1 社区预案发挥了重要作用\n灾区部分社区在汶川地震后建立了地震应急",
+      "title": "2013年芦山地震",
+      "score": 0.6986789703369141
+    }
+  ],
+  "query_understanding": {
+    "intent": "scenario_based",
+    "governance_phases": [
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "积石山地震",
+      "社区应急响应",
+      "疏散与撤离",
+      "搜救",
+      "医疗救援",
+      "临时安置",
+      "应急通讯",
+      "物资保障",
+      "志愿者组织",
+      "风险沟通"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match paths starting from Event node with name '积石山地震' to Action nodes (label:CommunityResponse or Action) via TRIGGERED edges, then follow IMPLEMENTED_BY/LOCATED_IN to Community nodes and link to Measure and Policy nodes (edges: 'based_on' or 'guided_by'). Return Action, outcome attributes (success/failure, delays, resource_gaps), affected population tags, and related Measures/Policies. Filter for tags: evacuation, shelter, medical, communication, logistics, volunteers; inspect attributes: timing, resource_shortages, coordination_issues, lessons_learned."
+  },
+  "confidence": 0.57,
+  "mode": "hybrid",
+  "latency_seconds": 56.02
+}

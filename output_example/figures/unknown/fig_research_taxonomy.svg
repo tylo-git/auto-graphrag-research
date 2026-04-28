@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200">
+  <!-- Background -->
+  <rect x="0" y="0" width="2000" height="1200" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="1000" y="40" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333333">Research Taxonomy and Gap Analysis</text>
+
+  <!-- Legend -->
+  <g transform="translate(1450, 80)">
+    <rect x="0" y="0" width="30" height="30" fill="#A8D5E2" stroke="#4A90A4" stroke-width="2" rx="4"/>
+    <text x="40" y="20" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#333333">Existing Research</text>
+    <rect x="0" y="40" width="30" height="30" fill="#FFDDC1" stroke="#D55E00" stroke-width="2" rx="4"/>
+    <text x="40" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#333333">Research Gap</text>
+    <rect x="0" y="80" width="30" height="30" fill="#C8E6C9" stroke="#009E73" stroke-width="3" rx="4"/>
+    <path d="M15 85 L18 95 L28 95 L20 102 L23 112 L15 106 L7 112 L10 102 L2 95 L12 95 Z" fill="#009E73"/>
+    <text x="40" y="100" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#333333">This Study</text>
+  </g>
+
+  <!-- Matrix Container -->
+  <g transform="translate(50, 150)">
+    <!-- Column Headers -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="middle">
+      <text x="400" y="0">General NLP / Benchmarks</text>
+      <text x="700" y="0">Geoscience</text>
+      <text x="1000" y="0">Disaster Management</text>
+      <text x="1300" y="0">Earthquake Emergency</text>
+      <text x="1600" y="0" fill="#D55E00">Community Earthquake Governance (GAP)</text>
+    </g>
+
+    <!-- Row Headers -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E3A5F" text-anchor="end">
+      <text x="230" y="100">Traditional RAG</text>
+      <text x="230" y="220">Graph RAG</text>
+      <text x="230" y="340">KG Construction (flat)</text>
+      <text x="230" y="460">KG Construction (hierarchical)</text>
+      <text x="230" y="580">LLM-based Information Extraction</text>
+      <text x="230" y="700">KGQA (multi-hop)</text>
+      <text x="230" y="820" fill="#D55E00">Integrated Pipeline (GAP)</text>
+    </g>
+
+    <!-- Grid Lines -->
+    <g stroke="#CCCCCC" stroke-width="2">
+      <line x1="250" y1="20" x2="1750" y2="20"/>
+      <line x1="250" y1="140" x2="1750" y2="140"/>
+      <line x1="250" y1="260" x2="1750" y2="260"/>
+      <line x1="250" y1="380" x2="1750" y2="380"/>
+      <line x1="250" y1="500" x2="1750" y2="500"/>
+      <line x1="250" y1="620" x2="1750" y2="620"/>
+      <line x1="250" y1="740" x2="1750" y2="740"/>
+      <line x1="250" y1="860" x2="1750" y2="860"/>
+
+      <line x1="250" y1="20" x2="250" y2="860"/>
+      <line x1="550" y1="20" x2="550" y2="860"/>
+      <line x1="850" y1="20" x2="850" y2="860"/>
+      <line x1="1150" y1="20" x2="1150" y2="860"/>
+      <line x1="1450" y1="20" x2="1450" y2="860"/>
+      <line x1="1750" y1="20" x2="1750" y2="860"/>
+    </g>
+
+    <!-- Cells Content -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333333" text-anchor="middle">
+      <!-- Row 1: Traditional RAG -->
+      <rect x="255" y="25" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="85">[9] Lewis et al. 2020, [22] Gao et al. 2024</text>
+      <rect x="555" y="25" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="85">[7] da Cruz et al. 2025</text>
+      <rect x="855" y="25" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="85"></text>
+      <rect x="1155" y="25" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1300" y="85"></text>
+      <rect x="1455" y="25" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1600" y="85"></text>
+
+      <!-- Row 2: Graph RAG -->
+      <rect x="255" y="145" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="205">[10] Edge et al. 2024, [11] Peng et al. 2024, [21] Han et al. 2025</text>
+      <rect x="555" y="145" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="205">[5] Ma et al. 2026, [6] Yang et al. 2025</text>
+      <rect x="855" y="145" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="205"></text>
+      <rect x="1155" y="145" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1300" y="205"></text>
+      <rect x="1455" y="145" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1600" y="205" font-weight="bold" fill="#D55E00">GAP 2</text>
+
+      <!-- Row 3: KG Construction (flat) -->
+      <rect x="255" y="265" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="325"></text>
+      <rect x="555" y="265" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="325">[8] Zhao et al. 2025</text>
+      <rect x="855" y="265" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="325">[4] Chen &amp; Cao 2025, [14] Mu et al. 2024</text>
+      <rect x="1155" y="265" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1300" y="325">[2] Zhou et al. 2025, [3] Liu et al. 2025, [1] Yao et al. 2025, [13] Li et al. 2025</text>
+      <rect x="1455" y="265" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1600" y="325"></text>
+
+      <!-- Row 4: KG Construction (hierarchical) -->
+      <rect x="255" y="385" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="445"></text>
+      <rect x="555" y="385" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="445"></text>
+      <rect x="855" y="385" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="445">[15] Chen et al. 2024</text>
+      <rect x="1155" y="385" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1300" y="445"></text>
+      <rect x="1455" y="385" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1600" y="445" font-weight="bold" fill="#D55E00">GAP 1</text>
+
+      <!-- Row 5: LLM-based Information Extraction -->
+      <rect x="255" y="505" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="565"></text>
+      <rect x="555" y="505" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="565"></text>
+      <rect x="855" y="505" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="565">[12] Lei et al. 2025</text>
+      <rect x="1155" y="505" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1300" y="565"></text>
+      <rect x="1455" y="505" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1600" y="565"></text>
+
+      <!-- Row 6: KGQA (multi-hop) -->
+      <rect x="255" y="625" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="400" y="685">[19] Ma et al. 2025, [20] Jiang et al. 2023</text>
+      <rect x="555" y="625" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="700" y="685"></text>
+      <rect x="855" y="625" width="290" height="110" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1000" y="685"></text>
+      <rect x="1155" y="625" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1300" y="685" font-weight="bold" fill="#D55E00">GAP 4</text>
+      <rect x="1455" y="625" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1600" y="685" font-weight="bold" fill="#D55E00">GAP 4</text>
+
+      <!-- Row 7: Integrated Pipeline -->
+      <rect x="255" y="745" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="400" y="805" font-weight="bold" fill="#D55E00">GAP 3</text>
+      <rect x="555" y="745" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="700" y="805" font-weight="bold" fill="#D55E00">GAP 3</text>
+      <rect x="855" y="745" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1000" y="805" font-weight="bold" fill="#D55E00">GAP 3</text>
+      <rect x="1155" y="745" width="290" height="110" fill="#FFDDC1" stroke="#D55E00" rx="8"/>
+      <text x="1300" y="805" font-weight="bold" fill="#D55E00">GAP 3</text>
+      <rect x="1455" y="745" width="290" height="110" fill="#C8E6C9" stroke="#009E73" stroke-width="3" rx="8"/>
+      <path d="M1600 765 L1606 785 L1626 785 L1610 799 L1616 819 L1600 807 L1584 819 L1590 799 L1574 785 L1594 785 Z" fill="#009E73"/>
+      <text x="1600" y="835" font-weight="bold" fill="#009E73">THIS STUDY</text>
+    </g>
+
+    <!-- Arrows indicating convergence to This Study -->
+    <g stroke="#D55E00" stroke-width="3" fill="none" marker-end="url(#arrowhead)">
+      <path d="M1600 260 Q1600 500 1600 740"/>
+      <path d="M1600 500 Q1600 620 1600 740"/>
+      <path d="M1300 740 Q1450 740 1590 740"/>
+      <path d="M1600 740 Q1600 740 1600 740"/>
+    </g>
+    <defs>
+      <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="#D55E00"/>
+      </marker>
+    </defs>
+
+    <!-- Additional Papers in Community Governance (No KG/LLM) -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333333" text-anchor="middle">
+      <rect x="1455" y="880" width="290" height="80" fill="#A8D5E2" stroke="#4A90A4" rx="8"/>
+      <text x="1600" y="925">[16] Lin &amp; Lee 2023, [17] Guo &amp; Li 2020, [18] Ye et al. 2020</text>
+      <text x="1600" y="950" font-size="12" font-style="italic">(Framework / Policy Analysis - No KG/LLM)</text>
+    </g>
+  </g>
+</svg>

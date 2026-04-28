@@ -1,0 +1,67 @@
+[
+  {
+    "figure_id": "fig_chatbot_interface",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_kg_pipeline",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_ontology_schema",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_retrieval_architecture",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_system_architecture",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_extraction_quality",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_kg_statistics",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_kg_visualization",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_llm_comparison",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_qa_quality_radar",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_retrieval_comparison",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_prisma_flowchart",
+    "success": false,
+    "error": "No output"
+  },
+  {
+    "figure_id": "fig_research_taxonomy",
+    "success": false,
+    "error": "No output"
+  }
+]

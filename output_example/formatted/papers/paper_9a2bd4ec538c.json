@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_9a2bd4ec538c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Appropriate Approaches in the Territorial Perspective for Reducing the Earthquake Risk in the Urban, Semi-Urban, and Rural Settings of Mid-Western Region of Nepal",
+    "date": "2025-01-01",
+    "authority": "R. P. Singh, B. Praveen, Diwat Kumar Shrestha",
+    "url": "10.3126/ija.v3i3.83274",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "International Journal of Atharva",
+    "doi": "10.3126/ija.v3i3.83274"
+  },
+  "content": {
+    "full_text": "This study explores appropriate, territory-specific approaches to earthquake risk reduction in the urban, semi-urban, and rural settings of Nepal's Mid-Western Region. Using empirical data derived from perceptions, preparedness actions, institutional capacity, and governance systems; the analysis reveals significant spatial disparities in how communities experience and respond to earthquake risks. Semi-urban areas, in particular, emerge as a critical zone of vulnerability due to inadequate attention in disaster planning, weak governance capacity, and hybrid infrastructural challenges. The findings emphasize that risk reduction measures must be context-sensitive and aligned with local geographical, institutional, and social realities. The study concludes that strengthening territorial disaster resilience requires a nuanced, inclusive, and decentralized approach that integrates policy enforcement, technical support, and community participation across all settlement types.",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

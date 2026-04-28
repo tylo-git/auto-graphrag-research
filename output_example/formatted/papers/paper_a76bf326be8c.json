@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_a76bf326be8c",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Community-Level Earthquake Loss Estimation Using Fragility Functions and Social Vulnerability",
+    "date": "2020-05-01",
+    "authority": "Bruneau, M., Chang, S. E., Eguchi, R. T., et al.",
+    "url": "10.1177/8755293020919669",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Earthquake Spectra",
+    "doi": "10.1177/8755293020919669"
+  },
+  "content": {
+    "full_text": "This paper integrates physical fragility functions with social vulnerability indicators to develop community-level earthquake loss estimation models. The integrated framework captures the disproportionate impact of earthquakes on socially vulnerable populations and building types, enabling more targeted community preparedness investments. Application to six U.S. communities demonstrates improved prediction accuracy.",
+    "scope": "earthquake loss estimation, community, fragility functions, social vulnerability",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

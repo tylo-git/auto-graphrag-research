@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_0de6b20a5ba7",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "response"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Graph Neural Networks for Emergency Response: Modeling Cascading Dependencies",
+    "date": "2023-03-01",
+    "authority": "Liu, J., Zhang, M., Wu, C.",
+    "url": "10.1109/TNNLS.2023.3244567",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+    "doi": "10.1109/TNNLS.2023.3244567"
+  },
+  "content": {
+    "full_text": "We propose a graph neural network architecture for modeling cascading dependencies in multi-phase emergency response systems. The model captures dependencies between response actions, resource constraints, and organizational coordination, enabling optimized response plan generation. Experiments on earthquake emergency simulation datasets demonstrate significant improvements in response efficiency compared to rule-based systems.",
+    "scope": "graph neural networks, emergency response, cascading dependencies, earthquake",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

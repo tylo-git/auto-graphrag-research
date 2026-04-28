@@ -1,0 +1,35 @@
+{
+  "formatted_id": "paper_03270a81817b",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response",
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Multi-Hazard Earthquake Risk Governance at Community Level: A Systematic Framework",
+    "date": "2021-04-12",
+    "authority": "Frolova, N., Larionov, V., Bonnin, J.",
+    "url": "10.3390/geosciences11040163",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Geosciences",
+    "doi": "10.3390/geosciences11040163"
+  },
+  "content": {
+    "full_text": "This paper presents a systematic framework for multi-hazard earthquake risk governance at the community level, addressing both direct seismic impacts and secondary cascading hazards. The framework integrates risk assessment, preparedness measures, response protocols, and recovery planning into a coherent governance structure applicable to communities with varying resource levels and institutional capacities.",
+    "scope": "earthquake risk governance, community, multi-hazard, framework",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

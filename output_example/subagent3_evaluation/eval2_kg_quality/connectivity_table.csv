@@ -1,0 +1,16 @@
+Node_Type,Total_Nodes,Orphan_Count,Orphan_Rate,Avg_Degree,Max_Degree
+PolicyDocument,22,1,4.5%,8.36,25
+PolicyClause,189,0,0.0%,2.31,9
+TechnicalStandard,8,3,37.5%,2.0,11
+GovernanceMeasure,448,0,0.0%,5.35,20
+MeasureCategory,8,0,0.0%,56.5,106
+GovernancePhase,4,0,0.0%,160.75,222
+CommunityAction,452,0,0.0%,5.93,25
+ExecutionStep,409,3,0.7%,1.05,4
+ResourceRequirement,241,11,4.6%,1.32,9
+CommunityOrganization,205,19,9.3%,3.89,62
+EarthquakeScenario,4,4,100.0%,0.0,0
+CaseStudy,37,1,2.7%,3.0,9
+BuildingType,6,3,50.0%,4.67,16
+PopulationGroup,5,0,0.0%,41.4,129
+DocumentSource,118,0,0.0%,8.45,31

@@ -1,0 +1,292 @@
+{
+  "question": "防震减灾法对社区有哪些具体要求？",
+  "answer": "【政策依据】\n- 检索结果中未直接返回《防震减灾法》具体条文；图谱中呈现的是与《防震减灾法》相关的、对社区层面进行落实的治理措施与行动（数据来源为知识图谱中相关治理措施条目）。（来源：图谱检索结果 — 相关治理措施条目）\n\n【治理措施】\n- 要求村（居）层面制定地震应急预案（即将法律要求在社区层面具体化为预案制定）。（来源：措施“制定地震应急预案（社区层面）” → 行动“制定地震应急预案（村居）”）\n- 要求设立应急避难/安置场所并配备应急物资，为受灾群众提供临时安置和基本生活保障。 （来源：措施“设立应急避难场所并配备应急物资” → 行动“建立临时安置点并维护生活秩序”）\n- 推动建立社区层面的决策支持与知识管理（如基于案例推理的应急决策支持系统、社区地震应急知识图谱），以提升社区应急决策质量和信息利用。 （来源：措施“基于案例推理的社区地震应急决策支持系统”；措施“基于图数据库的社区地震应急知识图谱构建方法”）\n- 鼓励建立科学界、政策制定者与社区之间的常态化对话机制，促进风险治理的协同与信息共享。 （来源：措施“促进科学、政策与社区之间的长期对话”）\n\n【社区行动】\n- 由村（居）委员会负责制定并完善本村（居）地震应急预案（行动节点：制定地震应急预案（村居））。（来源：行动“制定地震应急预案（村居）”）\n- 村委会与地方政府负责选址并设立临时安置点，组织安置点的生活秩序管理和基本服务；应配备必要的应急物资和场所标识。 （来源：行动“建立临时安置点并维护生活秩序”；资源要求“应急物资储备, 场所标识牌”）\n- 社区居民委员会可以承担部署与验证基于案例推理的应急决策支持系统、以及构建社区级应急知识图谱等信息化与决策支持工作。 （来源：行动“部署基于案例推理的应急决策支持系统”、“在典型地震案例中验证决策支持系统”；行动“构建社区地震应急知识图谱”；执行者均标注为“社区居民委员会”）\n- 社区应建立常态化对话平台，组织科学家、政策制定者与社区代表开展协商与信息交流。 （来源：行动“建立长期对话机制”）\n\n【执行步骤】\n- 地震应急预案制定的执行者为村（居）委员会（图谱仅记录行动与执行者，未返回具体条款步骤）。（来源：行动“制定地震应急预案（村居）”）\n- 建立临时安置点的一般步骤包括：选址并设立临时安置点；组织安置点内的生活秩序管理和基本服务（执行者：村委会、地方政府；所需资源：应急物资储备、场所标识牌）。（来源：行动“建立临时安置点并维护生活秩序”；资源要求条目）\n- 部署基于案例推理的决策支持系统的步骤包括：建立历史地震案例知识库（收集汶川、芦山、九寨沟等典型案例并组织为可检索知识库）；利用案例相似度匹配算法生成参考方案；结合社区实际对方案调整形成可执行决策（执行者：社区居民委员会）。（来源：措施“基于案例推理的社区地震应急决策支持系统” → 行动“部署基于案例推理的应急决策支持系统”）\n- 构建社区地震应急知识图谱的步骤包括：本体设计、实体识别、关系抽取（执行者：社区居民委员会）。（来源：措施“基于图数据库的社区地震应急知识图谱构建方法” → 行动“构建社区地震应急知识图谱”）\n- 历史案例表明：在汶川地震中曾实施建立临时安置点并维护生活秩序的行动，作为安置与秩序维护的实践证据。 （来源：案例“汶川地震” — 示范行动“建立临时安置点并维护生活秩序”）\n\n证据限制说明\n- 本次检索未返回《防震减灾法》原文条款或逐条解读，知识图谱中呈现的是将法律/政策目标在社区层面具体化的治理措施与行动节点。若需逐条对照《防震减灾法》原文的具体规定，请提供该法条或允许检索法律文本以获得更直接的政策依据（当前结论基于图谱中相关治理措施与案例条目）。（来源：图谱检索结果 — 未检索到《防震减灾法》原文条目）\n\n如果你需要，我可以：\n- 基于这些措施为你整理一份社区地震应急预案模板草案（包含责任分工与物资清单）；或\n- 进一步检索并逐条对应《防震减灾法》原文条款（需要调用法律文本检索）。",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '防震减灾法' OR m.description CONTAINS '防震减灾法' OR m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '社区应急预案' OR m.description CONTAINS '社区应急预案' OR m.name CONTAINS '避难场所' OR m.description CONTAINS '避难场所' OR m.name CONTAINS '宣传培训' OR m.description CONTAINS '宣传培训') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_foster_long_term_dialogue_01",
+          "measure_name": "促进科学、政策与社区之间的长期对话",
+          "measure_desc": "强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。",
+          "priority": null,
+          "phase": "预防",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_kg_construction_01",
+          "measure_name": "基于图数据库的社区地震应急知识图谱构建方法",
+          "measure_desc": "提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。",
+          "priority": null,
+          "phase": "预防",
+          "category": "信息与通讯"
+        },
+        {
+          "measure_id": "measure_village_plan_01",
+          "measure_name": "制定地震应急预案（社区层面）",
+          "measure_desc": "村（居）委员会制定地震应急预案。",
+          "priority": null,
+          "phase": "准备",
+          "category": "应急预案与演练"
+        }
+      ],
+      "execution_time_ms": 14.8
+    },
+    {
+      "step_name": "Downward: Measure → Action → Steps/Performers/Resources",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20",
+      "result_count": 6,
+      "sample_results": [
+        {
+          "measure_id": "measure_cbr_decision_support_01",
+          "measure_name": "基于案例推理的社区地震应急决策支持系统",
+          "action_id": "action_deploy_cbr_system_01",
+          "action_name": "部署基于案例推理的应急决策支持系统",
+          "action_desc": "建立历史地震案例知识库，并通过案例相似度匹配算法为社区应急决策者提供参考方案，结合实际情况对方案进行调整。",
+          "difficulty": null,
+          "steps": [
+            "建立历史地震案例知识库（收集汶川、芦山、九寨沟等典型地震案例并组织为可检索的知识库）。",
+            "利用案例相似度匹配算法，根据实时事件与知识库中的历史案例进行相似度计算，生成参考方案。",
+            "结合社区实际情况对系统生成的参考方案进行调整以形成可执行的应急决策。"
+          ],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_cbr_decision_support_01",
+          "measure_name": "基于案例推理的社区地震应急决策支持系统",
+          "action_id": "action_validate_system_01",
+          "action_name": "在典型地震案例中验证决策支持系统",
+          "action_desc": "在汶川、芦山、九寨沟等典型地震案例中验证系统并评估效果。",
+          "difficulty": null,
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        },
+        {
+          "measure_id": "measure_foster_long_term_dialogue_01",
+          "measure_name": "促进科学、政策与社区之间的长期对话",
+          "action_id": "action_establish_long_term_dialogue_mechanism_01",
+          "action_name": "建立长期对话机制",
+          "action_desc": "设立常态化的平台或机制，支持科学家、政策制定者与社区之间的持续对话与协商。",
+          "difficulty": null,
+          "steps": [],
+          "performers": [
+            "社区居民委员会"
+          ],
+          "resources": []
+        }
+      ],
+      "execution_time_ms": 2.0
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 2,
+      "sample_results": [
+        {
+          "case_name": "汶川地震",
+          "magnitude": 8.0,
+          "location": "汶川县, 四川省",
+          "date": "2008-05-12",
+          "demonstrated_actions": [
+            "建立临时安置点并维护生活秩序"
+          ]
+        },
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "成都市某社区",
+          "date": null,
+          "demonstrated_actions": [
+            "构建社区地震应急知识图谱"
+          ]
+        }
+      ],
+      "execution_time_ms": 2.1
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '防震减灾法' OR m.description CONTAINS '防震减灾法' OR m.name CONTAINS '社区' OR m.description CONTAINS '社区' OR m.name CONTAINS '社区应急预案' OR m.description CONTAINS '社区应急预案' OR m.name CONTAINS '避难场所' OR m.description CONTAINS '避难场所' OR m.name CONTAINS '宣传培训' OR m.description CONTAINS '宣传培训') AND ph.name IN ['预防', '准备', '响应', '恢复']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (14.8ms)\n  Sample 1: {\"measure_id\": \"measure_foster_long_term_dialogue_01\", \"measure_name\": \"促进科学、政策与社区之间的长期对话\", \"measure_desc\": \"强调建立并保持科学界、决策者与社区之间的长期对话机制，以便将科学前瞻性知识纳入风险治理。\", \"priority\": null, \"phase\": \"预防\", \"category\":\n  Sample 2: {\"measure_id\": \"measure_kg_construction_01\", \"measure_name\": \"基于图数据库的社区地震应急知识图谱构建方法\", \"measure_desc\": \"提出一种基于图数据库技术的社区地震应急知识图谱构建方法，包含本体设计、实体识别和关系抽取，并在成都市某社区验证应用效果。\", \"priority\": null, \"phase\": \"预防\", \"\n\n──────────────────────────────────────────────────\nStep 2: Downward: Measure → Action → Steps/Performers/Resources\nCypher: MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a:CommunityAction)\nWHERE m.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\", \"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_cbr_decision_support_01\", \"measure_response_protocols_01\", \"measure_foster_long_term_dialogue_01\"]\nOPTIONAL MATCH (a)-[:HAS_STEP]->(s:ExecutionStep)\nOPTIONAL MATCH (a)-[:PERFORMED_BY]->(org:CommunityOrganization)\nOPTIONAL MATCH (a)-[:REQUIRES_RESOURCE]->(r:ResourceRequirement)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       a.entity_id AS action_id, a.name AS action_name,\n       a.description AS action_desc, a.difficulty_level AS difficulty,\n       collect(DISTINCT s.description) AS steps,\n       collect(DISTINCT org.name) AS performers,\n       collect(DISTINCT r.resource_name) AS resources\nLIMIT 20\nResults: 6 records (2.0ms)\n  Sample 1: {\"measure_id\": \"measure_cbr_decision_support_01\", \"measure_name\": \"基于案例推理的社区地震应急决策支持系统\", \"action_id\": \"action_deploy_cbr_system_01\", \"action_name\": \"部署基于案例推理的应急决策支持系统\", \"action_desc\": \"建立历史地震案例知识库，并通过\n  Sample 2: {\"measure_id\": \"measure_cbr_decision_support_01\", \"measure_name\": \"基于案例推理的社区地震应急决策支持系统\", \"action_id\": \"action_validate_system_01\", \"action_name\": \"在典型地震案例中验证决策支持系统\", \"action_desc\": \"在汶川、芦山、九寨沟等典型地震案例中\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_foster_long_term_dialogue_01\", \"measure_kg_construction_01\", \"measure_village_plan_01\", \"measure_shelter_01\", \"measure_recovery_planning_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 2 records (2.1ms)\n  Sample 1: {\"case_name\": \"汶川地震\", \"magnitude\": 8.0, \"location\": \"汶川县, 四川省\", \"date\": \"2008-05-12\", \"demonstrated_actions\": [\"建立临时安置点并维护生活秩序\"]}\n  Sample 2: {\"case_name\": null, \"magnitude\": null, \"location\": \"成都市某社区\", \"date\": null, \"demonstrated_actions\": [\"构建社区地震应急知识图谱\"]}",
+  "evidence": [
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_cbr_decision_support_01",
+        "name": "基于案例推理的社区地震应急决策支持系统"
+      },
+      "action": {
+        "id": "action_deploy_cbr_system_01",
+        "name": "部署基于案例推理的应急决策支持系统",
+        "description": "建立历史地震案例知识库，并通过案例相似度匹配算法为社区应急决策者提供参考方案，结合实际情况对方案进行调整。",
+        "difficulty": null
+      },
+      "steps": [
+        "建立历史地震案例知识库（收集汶川、芦山、九寨沟等典型地震案例并组织为可检索的知识库）。",
+        "利用案例相似度匹配算法，根据实时事件与知识库中的历史案例进行相似度计算，生成参考方案。",
+        "结合社区实际情况对系统生成的参考方案进行调整以形成可执行的应急决策。"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_cbr_decision_support_01",
+        "name": "基于案例推理的社区地震应急决策支持系统"
+      },
+      "action": {
+        "id": "action_validate_system_01",
+        "name": "在典型地震案例中验证决策支持系统",
+        "description": "在汶川、芦山、九寨沟等典型地震案例中验证系统并评估效果。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_foster_long_term_dialogue_01",
+        "name": "促进科学、政策与社区之间的长期对话"
+      },
+      "action": {
+        "id": "action_establish_long_term_dialogue_mechanism_01",
+        "name": "建立长期对话机制",
+        "description": "设立常态化的平台或机制，支持科学家、政策制定者与社区之间的持续对话与协商。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_kg_construction_01",
+        "name": "基于图数据库的社区地震应急知识图谱构建方法"
+      },
+      "action": {
+        "id": "action_build_kg_01",
+        "name": "构建社区地震应急知识图谱",
+        "description": "实施基于图数据库的知识图谱构建流程，包含本体设计、实体识别、关系抽取并构建覆盖政策、措施、行动三层的知识图谱，用于地震应急决策支持。",
+        "difficulty": null
+      },
+      "steps": [
+        "本体设计",
+        "实体识别",
+        "关系抽取",
+        "构建知识图谱并在成都市某社区验证"
+      ],
+      "performers": [
+        "社区居民委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_shelter_01",
+        "name": "设立应急避难场所并配备应急物资"
+      },
+      "action": {
+        "id": "action_establish_shelter_01",
+        "name": "建立临时安置点并维护生活秩序",
+        "description": "建立临时安置点，为受灾群众提供基本生活保障并维持现场秩序。",
+        "difficulty": "moderate"
+      },
+      "steps": [
+        "选址并设立临时安置点",
+        "组织安置点内的生活秩序管理和基本服务"
+      ],
+      "performers": [
+        "村委会",
+        "各地（地方政府）"
+      ],
+      "resources": [
+        "应急物资储备",
+        "场所标识牌"
+      ]
+    },
+    {
+      "type": "measure_action_chain",
+      "measure": {
+        "id": "measure_village_plan_01",
+        "name": "制定地震应急预案（社区层面）"
+      },
+      "action": {
+        "id": "action_village_formulate_plan_01",
+        "name": "制定地震应急预案（村居）",
+        "description": "村（居）委员会制定本村（居）地震应急预案。",
+        "difficulty": null
+      },
+      "steps": [],
+      "performers": [
+        "村（居）委员会"
+      ],
+      "resources": []
+    },
+    {
+      "type": "case_evidence",
+      "case": "汶川地震",
+      "magnitude": 8.0,
+      "location": "汶川县, 四川省",
+      "actions": [
+        "建立临时安置点并维护生活秩序"
+      ]
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "成都市某社区",
+      "actions": [
+        "构建社区地震应急知识图谱"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "policy_tracing",
+    "governance_phases": [
+      "prevention",
+      "preparedness",
+      "response",
+      "recovery"
+    ],
+    "target_layers": [
+      "Policy",
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "top_down",
+    "key_entities": [
+      "防震减灾法",
+      "社区",
+      "社区应急预案",
+      "避难场所",
+      "宣传培训",
+      "隐患排查",
+      "紧急救援",
+      "演练"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "从法律节点“防震减灾法”出发，匹配与“社区”相关的条款（Policy->Measure），再展开到具体措施/行动（Measure->Action），如制定社区应急预案、建设/维护避难场所、组织宣传培训与演练、开展隐患排查与加固、建立救援联动等。"
+  },
+  "confidence": 0.95,
+  "mode": "graph_only",
+  "latency_seconds": 32.97
+}

@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_3c07bf2120ca",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "大数据与人工智能在地震应急管理中的应用综述",
+    "date": "2022-04-15",
+    "authority": "刘伟, 吴鑫, 杨华",
+    "url": "10.20015/j.cnki.1000-0666.2022.0018",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "地震研究",
+    "doi": "10.20015/j.cnki.1000-0666.2022.0018"
+  },
+  "content": {
+    "full_text": "本文综述了大数据分析和人工智能技术在地震应急管理中的研究进展，重点梳理了机器学习在震后损失评估、知识图谱在应急决策支持、自然语言处理在灾情信息提取等方面的最新研究成果，并展望了未来发展方向。",
+    "scope": "大数据, 人工智能, 地震应急管理, 知识图谱",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

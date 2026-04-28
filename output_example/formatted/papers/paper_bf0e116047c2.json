@@ -1,0 +1,35 @@
+{
+  "formatted_id": "paper_bf0e116047c2",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response",
+    "recovery"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Ontology-Based Knowledge Representation for Earthquake Emergency Response",
+    "date": "2023-01-15",
+    "authority": "Chen, W., Li, Z., Sun, Y.",
+    "url": "10.3724/SP.J.1047.2023.01234",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "Geo-Information Science",
+    "doi": "10.3724/SP.J.1047.2023.01234"
+  },
+  "content": {
+    "full_text": "This paper proposes an ontology-based knowledge representation framework for earthquake emergency response information management. The ontology covers four emergency phases (prevention, preparedness, response, recovery) and supports multi-source data integration from government documents, technical standards, and field case reports. Application to the 2022 Luding earthquake demonstrates effective knowledge retrieval for response decision support.",
+    "scope": "ontology, earthquake emergency response, knowledge representation, phases",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

@@ -1,0 +1,30 @@
+{
+  "formatted_id": "349bba01b327",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\policy\\provincial\\349bba01b327.json",
+  "source_type": "policy",
+  "ontology_layer": "Policy",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "metadata": {
+    "title": "云南省防震减灾条例",
+    "date": "2014-01-01",
+    "authority": "云南省人民代表大会常务委员会",
+    "url": "https://www.yn.gov.cn/zwgk/zcfg/dffg/201410/t20141001_27895.html",
+    "jurisdiction": "Yunnan Province",
+    "doc_type": "policy"
+  },
+  "content": {
+    "full_text": "云南省防震减灾条例\n（2013年11月29日云南省第十二届人民代表大会常务委员会第六次会议通过）\n\n第一章 总则\n第一条 为了防御和减轻地震灾害，保护人民生命财产安全，促进云南省经济社会可持续发展，根据《中华人民共和国防震减灾法》等法律、法规，结合云南实际，制定本条例。\n\n第四条 县级以上人民政府应当把防震减灾纳入本地区国民经济和社会发展规划，建立政府主导、社会参与、多元投入的防震减灾工作机制。\n\n第十五条 村（居）委员会应当协助做好地震灾害预防工作，开展防震减灾宣传教育，制定地震应急预案，组织居民开展自救互救训练和应急演练。\n\n第十六条 学校应当每学期开展不少于一次地震应急疏散演练，切实提高师生应急避震能力。\n\n第二十二条 各地应当结合实际，充分利用公园、广场、绿地等开敞空间，设立应急避难场所，并设置明显标志，配备应急物资。\n\n第三十三条 地震发生后，村（居）委员会和基层政府应当迅速启动应急预案，组织居民有序疏散，开展自救互救，并及时向上级报告灾情。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

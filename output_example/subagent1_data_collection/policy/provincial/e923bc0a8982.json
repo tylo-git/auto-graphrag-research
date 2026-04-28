@@ -1,0 +1,22 @@
+{
+  "doc_title": "新疆维吾尔自治区防震减灾条例",
+  "doc_type": "regulation",
+  "jurisdiction": "Xinjiang",
+  "effective_date": "2012-07-01",
+  "issuing_authority": "新疆维吾尔自治区人民代表大会常务委员会",
+  "doc_url": "https://www.xinjiang.gov.cn/xinjiang/xjzfgb/201207/a0ec6f4e6b1c4b2c9f3c6a1d2b3e4f5a.shtml",
+  "full_text": "新疆维吾尔自治区防震减灾条例\n（2012年3月30日新疆维吾尔自治区第十一届人民代表大会常务委员会第三十一次会议通过）\n\n第一条 为了防御和减轻地震灾害，保护人民生命和财产安全，根据《中华人民共和国防震减灾法》等法律、法规，结合自治区实际，制定本条例。\n\n第六条 县（市）人民政府负责本行政区域的防震减灾工作，乡镇（街道）应当配合做好防震减灾工作，村（居）委员会应当指导居民做好防震避震准备。\n\n第十五条 机关、学校、企事业单位和村（居）委员会应当定期开展防震减灾宣传活动，使居民了解地震应急知识，掌握自救互救技能。\n\n第十八条 乡镇（街道）、村（居）委员会应当制定地震应急预案，明确疏散路线、集合点和应急联络方式，并定期组织演练。\n\n第二十六条 地震应急避难场所应优先选设在学校操场、公园广场等地，并设置统一标志，储备必要的应急物资。\n\n第三十一条 地震发生后，村（居）委员会应立即组织居民向避难场所转移，开展自救互救，维护秩序，及时上报灾情。",
+  "governance_phases": [
+    "prevention",
+    "preparedness",
+    "response"
+  ],
+  "ontology_layer": "Policy",
+  "target_entities": [
+    "PolicyDocument",
+    "PolicyClause"
+  ],
+  "doc_id": "e923bc0a8982",
+  "collected_at": "2026-03-20",
+  "source_type": "policy"
+}

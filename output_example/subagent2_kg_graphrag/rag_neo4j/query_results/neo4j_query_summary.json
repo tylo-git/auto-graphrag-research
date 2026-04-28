@@ -1,0 +1,437 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "社区如何开展地震风险评估？",
+    "phase": "prevention",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 35.4,
+      "evidence_count": 9,
+      "cypher_steps": 5,
+      "text_context_count": 5,
+      "answer_length": 2396
+    },
+    "graph_only": {
+      "confidence": 0.88,
+      "latency_seconds": 34.84,
+      "evidence_count": 4,
+      "cypher_steps": 3,
+      "text_context_count": 0,
+      "answer_length": 1818
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 34.96,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 2129
+    }
+  },
+  {
+    "query_id": "Q02",
+    "question": "老旧小区建筑抗震鉴定的流程是什么？",
+    "phase": "prevention",
+    "hybrid": {
+      "confidence": 0.45,
+      "latency_seconds": 30.94,
+      "evidence_count": 5,
+      "cypher_steps": 6,
+      "text_context_count": 5,
+      "answer_length": 999
+    },
+    "graph_only": {
+      "confidence": 0.1,
+      "latency_seconds": 32.71,
+      "evidence_count": 0,
+      "cypher_steps": 5,
+      "text_context_count": 0,
+      "answer_length": 1007
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 34.81,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1125
+    }
+  },
+  {
+    "query_id": "Q03",
+    "question": "社区应急预案应包含哪些核心内容？",
+    "phase": "preparedness",
+    "hybrid": {
+      "confidence": 0.92,
+      "latency_seconds": 62.59,
+      "evidence_count": 6,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 2923
+    },
+    "graph_only": {
+      "confidence": 0.1,
+      "latency_seconds": 33.32,
+      "evidence_count": 0,
+      "cypher_steps": 2,
+      "text_context_count": 0,
+      "answer_length": 1479
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 44.45,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 2126
+    }
+  },
+  {
+    "query_id": "Q04",
+    "question": "社区地震应急演练如何组织和实施？",
+    "phase": "preparedness",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 50.91,
+      "evidence_count": 15,
+      "cypher_steps": 4,
+      "text_context_count": 5,
+      "answer_length": 3348
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 39.09,
+      "evidence_count": 26,
+      "cypher_steps": 6,
+      "text_context_count": 0,
+      "answer_length": 1931
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 28.94,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1891
+    }
+  },
+  {
+    "query_id": "Q05",
+    "question": "社区应急物资储备的种类和数量标准？",
+    "phase": "preparedness",
+    "hybrid": {
+      "confidence": 0.67,
+      "latency_seconds": 24.58,
+      "evidence_count": 6,
+      "cypher_steps": 4,
+      "text_context_count": 5,
+      "answer_length": 1249
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 29.42,
+      "evidence_count": 12,
+      "cypher_steps": 3,
+      "text_context_count": 0,
+      "answer_length": 1822
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 43.83,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 2211
+    }
+  },
+  {
+    "query_id": "Q06",
+    "question": "社区老年人和残障人员的应急准备措施？",
+    "phase": "preparedness",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 26.76,
+      "evidence_count": 12,
+      "cypher_steps": 5,
+      "text_context_count": 5,
+      "answer_length": 1565
+    },
+    "graph_only": {
+      "confidence": 0.1,
+      "latency_seconds": 35.78,
+      "evidence_count": 0,
+      "cypher_steps": 5,
+      "text_context_count": 0,
+      "answer_length": 2580
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 38.11,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1872
+    }
+  },
+  {
+    "query_id": "Q07",
+    "question": "地震发生后社区应如何组织紧急疏散？",
+    "phase": "response",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 43.78,
+      "evidence_count": 10,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 2110
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 44.2,
+      "evidence_count": 20,
+      "cypher_steps": 6,
+      "text_context_count": 0,
+      "answer_length": 2194
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 34.18,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1711
+    }
+  },
+  {
+    "query_id": "Q08",
+    "question": "社区如何开展震后初步搜救？",
+    "phase": "response",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 45.42,
+      "evidence_count": 13,
+      "cypher_steps": 5,
+      "text_context_count": 5,
+      "answer_length": 1975
+    },
+    "graph_only": {
+      "confidence": 0.86,
+      "latency_seconds": 33.54,
+      "evidence_count": 3,
+      "cypher_steps": 3,
+      "text_context_count": 0,
+      "answer_length": 1365
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 45.96,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1748
+    }
+  },
+  {
+    "query_id": "Q09",
+    "question": "社区如何应对地震引发的次生灾害？",
+    "phase": "response",
+    "hybrid": {
+      "confidence": 0.88,
+      "latency_seconds": 56.06,
+      "evidence_count": 4,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 2629
+    },
+    "graph_only": {
+      "confidence": 0.86,
+      "latency_seconds": 34.66,
+      "evidence_count": 3,
+      "cypher_steps": 3,
+      "text_context_count": 0,
+      "answer_length": 1571
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 32.11,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1508
+    }
+  },
+  {
+    "query_id": "Q10",
+    "question": "震后社区如何进行建筑安全快速评估？",
+    "phase": "response",
+    "hybrid": {
+      "confidence": 0.1,
+      "latency_seconds": 41.52,
+      "evidence_count": 0,
+      "cypher_steps": 2,
+      "text_context_count": 5,
+      "answer_length": 1862
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 46.4,
+      "evidence_count": 19,
+      "cypher_steps": 6,
+      "text_context_count": 0,
+      "answer_length": 3054
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 38.8,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1971
+    }
+  },
+  {
+    "query_id": "Q11",
+    "question": "社区震后损失评估如何开展？",
+    "phase": "recovery",
+    "hybrid": {
+      "confidence": 0.59,
+      "latency_seconds": 41.53,
+      "evidence_count": 2,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 1688
+    },
+    "graph_only": {
+      "confidence": 0.1,
+      "latency_seconds": 30.23,
+      "evidence_count": 0,
+      "cypher_steps": 2,
+      "text_context_count": 0,
+      "answer_length": 932
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 30.43,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1387
+    }
+  },
+  {
+    "query_id": "Q12",
+    "question": "震后社区心理援助和危机干预如何开展？",
+    "phase": "recovery",
+    "hybrid": {
+      "confidence": 0.1,
+      "latency_seconds": 42.73,
+      "evidence_count": 0,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 2399
+    },
+    "graph_only": {
+      "confidence": 0.45,
+      "latency_seconds": 41.94,
+      "evidence_count": 5,
+      "cypher_steps": 5,
+      "text_context_count": 0,
+      "answer_length": 2025
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 39.56,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1852
+    }
+  },
+  {
+    "query_id": "Q13",
+    "question": "积石山地震中社区应急响应有哪些经验教训？",
+    "phase": "recovery",
+    "hybrid": {
+      "confidence": 0.57,
+      "latency_seconds": 56.02,
+      "evidence_count": 1,
+      "cypher_steps": 3,
+      "text_context_count": 5,
+      "answer_length": 2530
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 33.73,
+      "evidence_count": 10,
+      "cypher_steps": 5,
+      "text_context_count": 0,
+      "answer_length": 1846
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 34.02,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1563
+    }
+  },
+  {
+    "query_id": "Q14",
+    "question": "社区如何针对老旧住宅进行防震加固？",
+    "phase": "prevention",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 48.96,
+      "evidence_count": 11,
+      "cypher_steps": 4,
+      "text_context_count": 5,
+      "answer_length": 2228
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 30.82,
+      "evidence_count": 16,
+      "cypher_steps": 7,
+      "text_context_count": 0,
+      "answer_length": 1743
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 36.6,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1506
+    }
+  },
+  {
+    "query_id": "Q15",
+    "question": "防震减灾法对社区有哪些具体要求？",
+    "phase": "prevention",
+    "hybrid": {
+      "confidence": 0.95,
+      "latency_seconds": 41.36,
+      "evidence_count": 8,
+      "cypher_steps": 4,
+      "text_context_count": 5,
+      "answer_length": 2100
+    },
+    "graph_only": {
+      "confidence": 0.95,
+      "latency_seconds": 32.97,
+      "evidence_count": 8,
+      "cypher_steps": 3,
+      "text_context_count": 0,
+      "answer_length": 1665
+    },
+    "vector_only": {
+      "confidence": 0.1,
+      "latency_seconds": 34.57,
+      "evidence_count": 0,
+      "cypher_steps": 0,
+      "text_context_count": 5,
+      "answer_length": 1849
+    }
+  }
+]

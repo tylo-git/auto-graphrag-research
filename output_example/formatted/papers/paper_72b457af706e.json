@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_72b457af706e",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Disaster Risk Reduction through Community Knowledge Graphs: A Case Study in Nepal",
+    "date": "2023-09-01",
+    "authority": "Thapa, B., Sharma, S., Jones, A.",
+    "url": "10.1007/s13753-023-00467-6",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "International Journal of Disaster Risk Science",
+    "doi": "10.1007/s13753-023-00467-6"
+  },
+  "content": {
+    "full_text": "This paper presents a community-scale knowledge graph for earthquake disaster risk reduction in rural Nepal, integrating indigenous knowledge, local governance structures, and technical standards. The system demonstrates how structured knowledge representation can bridge formal policy frameworks with community-level actionable guidance, improving disaster preparedness outcomes in resource-limited settings.",
+    "scope": "knowledge graph, community, earthquake, disaster risk reduction, Nepal",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

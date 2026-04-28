@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_ea07bbc43050",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "基于大数据的社区地震灾害风险评估方法",
+    "date": "2023-03-20",
+    "authority": "黄鑫, 周超, 林梅",
+    "url": "10.3969/j.issn.1000-0844.2023.01.005",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "地震工程学报",
+    "doi": "10.3969/j.issn.1000-0844.2023.01.005"
+  },
+  "content": {
+    "full_text": "利用城市大数据（建筑台账、人口数据、地质数据）构建了社区尺度的地震灾害风险评估模型。通过对西安市100个社区的实证分析，识别出高风险社区，并基于风险等级提出了差异化的社区防震减灾措施建议，为精准化社区防震减灾提供决策支持。",
+    "scope": "大数据, 社区, 地震风险评估, 精准防灾",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

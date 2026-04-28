@@ -1,0 +1,186 @@
+{
+  "question": "社区如何开展地震风险评估？",
+  "answer": "【政策依据】\n- 要求建立社区地震风险评估制度，社区应建立并“定期更新地震风险档案”（中华人民共和国防震减灾法（修订草案） 第（2）条）。（中华人民共和国防震减灾法（修订草案））\n- 社区地震应急预案应包含“社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求”等内容，说明风险评估需纳入社区预案编制（昆明市社区地震应急预案编制指南 第三部分）。（昆明市社区地震应急预案编制指南）\n- 评估应识别社区地震脆弱性要素，如建筑结构老旧程度、地质条件、特殊群体分布等（社区地震应急预案（示范文本）2.2）。（社区地震应急预案（示范文本））\n\n【治理措施】\n- 建立“社区地震风险评估制度”，明确建立并定期更新社区地震风险档案的制度性要求（措施：社区地震风险评估制度；中华人民共和国防震减灾法（修订草案） 第（2）条）。（社区地震风险评估制度；中华人民共和国防震减灾法（修订草案））\n- 在社区地震应急预案中制度化风险评估内容，将评估结果与组织体系、疏散方案、响应程序、物资与信息保障、特殊群体保障和演练要求等联动（昆明市社区地震应急预案编制指南）。（昆明市社区地震应急预案编制指南）\n\n【社区行动】\n- 建立并定期更新“社区地震风险档案”，作为日常管理与应急预案的基础资料（社区地震风险评估制度；中华人民共和国防震减灾法（修订草案） 第（2）条）。（社区地震风险评估制度；中华人民共和国防震减灾法（修订草案））\n- 在预案编制与更新时，收集并记录“社区基本情况”（人口、建筑、基础设施等）并纳入风险评估（昆明市社区地震应急预案编制指南）。（昆明市社区地震应急预案编制指南）\n- 识别社区脆弱性要素：重点评估建筑结构老旧程度、地质条件、特殊群体（老年人、残疾人等）分布等脆弱因素（社区地震应急预案（示范文本）2.2）。（社区地震应急预案（示范文本））\n- 可探索构建社区尺度的地震灾害风险评估模型，以量化或系统化风险判定（西安市100个社区实证分析示例）。但关于模型方法与指标的具体技术细节，现有证据并不充分，需结合专业技术支撑进一步制定。（西安市（100个社区实证分析））\n\n【执行步骤】\n基于上述政策和措施，社区可按下列步骤推进（下列步骤均有政策或案例依据；关于技术方法和频次等具体细则，检索证据不足，应向专业机构或上级防震减灾部门咨询）：\n1. 成立或明确责任组织体系，将风险评估纳入社区应急管理职责（预案应包括组织体系）（昆明市社区地震应急预案编制指南）。（昆明市社区地震应急预案编制指南）\n2. 收集社区基本情况并建立风险档案：记录人口、建筑类型与年代、基础设施分布、地质与环境状况、特殊群体分布等信息，形成档案并制度化“定期更新”机制（社区地震风险评估制度；示范文本2.2；防震减灾法修订草案第（2）条）。（社区地震风险评估制度；社区地震应急预案（示范文本）；中华人民共和国防震减灾法（修订草案））\n3. 开展脆弱性识别与暴露评估：针对档案中关键要素（如老旧建筑、地质不良地段、特殊群体集中区）进行识别与分级（社区地震应急预案（示范文本）2.2）。（社区地震应急预案（示范文本））\n4. 汇总形成社区风险评估结论并写入社区地震应急预案，明确基于评估的疏散方案、响应程序、物资与信息保障及特殊群体保障措施（昆明市社区地震应急预案编制指南）。（昆明市社区地震应急预案编制指南）\n5. 若具备条件，可借鉴或开发“社区尺度地震灾害风险评估模型”以支持决策（存在西安市实证案例），同时明确模型应用的责任单位与更新机制（西安市（100个社区实证分析））。（西安市（100个社区实证分析））\n6. 将评估结果用于演练与资源配置，定期复核并更新风险档案（昆明市社区地震应急预案编制指南；防震减灾法修订草案关于定期更新档案的要求）。（昆明市社区地震应急预案编制指南；中华人民共和国防震减灾法（修订草案））\n\n证据限度说明：\n- 可明确的制度要求、评估要素（建筑老旧、地质、特殊群体）、应将评估纳入预案并建立定期更新档案等，上述内容有政策与示范文本支持（已在文中标注）。\n- 但关于具体技术方法（如采用何种模型、数据来源、指标体系、评估频次、人员资质、软件工具或评分标准等）的详细操作规范，检索得到的证据不足，需结合地方科技或地震专业机构的技术指导与上级防震减灾部门的具体标准来落实（证据不足）。（证据不足）",
+  "cypher_chain": [
+    {
+      "step_name": "Find relevant GovernanceMeasures by keywords + phase",
+      "cypher": "MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震风险评估' OR m.description CONTAINS '地震风险评估' OR m.name CONTAINS '危险性分析' OR m.description CONTAINS '危险性分析' OR m.name CONTAINS '脆弱性评估' OR m.description CONTAINS '脆弱性评估' OR m.name CONTAINS '暴露评估' OR m.description CONTAINS '暴露评估' OR m.name CONTAINS '风险图' OR m.description CONTAINS '风险图') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10",
+      "result_count": 10,
+      "sample_results": [
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "measure_desc": "建立社区地震风险评估制度，要求社区建立并定期更新地震风险档案",
+          "priority": "high",
+          "phase": "预防",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "measure_desc": "建立社区地震风险评估制度，要求社区建立并定期更新地震风险档案",
+          "priority": "high",
+          "phase": "预防",
+          "category": "风险评估与监测"
+        },
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "measure_desc": "建立社区地震风险评估制度，要求社区建立并定期更新地震风险档案",
+          "priority": "high",
+          "phase": "预防",
+          "category": "风险评估与监测"
+        }
+      ],
+      "execution_time_ms": 91.8
+    },
+    {
+      "step_name": "Upward: Measure ← PolicyClause ← PolicyDocument",
+      "cypher": "MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15",
+      "result_count": 3,
+      "sample_results": [
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "clause_id": "clause_2_risk_assessment_system",
+          "clause_text": "增设社区地震风险评估制度，要求社区建立并定期更新地震风险档案",
+          "clause_number": "（2）",
+          "doc_id": "policy_doc_fangzhen_01",
+          "doc_title": "中华人民共和国防震减灾法（修订草案）",
+          "doc_type": "law"
+        },
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "clause_id": "policy_clause_main_contents_01",
+          "clause_text": "预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。",
+          "clause_number": "三",
+          "doc_id": "policy_doc_kunming_community_earthquake_guideline_2019",
+          "doc_title": "昆明市社区地震应急预案编制指南",
+          "doc_type": "guideline"
+        },
+        {
+          "measure_id": "measure_risk_assessment_01",
+          "measure_name": "社区地震风险评估制度",
+          "clause_id": "clause_2_2_risk_assessment_01",
+          "clause_text": "识别本社区地震脆弱性：建筑结构老旧程度、地质条件、特殊群体分布等。",
+          "clause_number": "2.2",
+          "doc_id": "policy_doc_community_plan_01",
+          "doc_title": "社区地震应急预案（示范文本）",
+          "doc_type": "emergency_plan"
+        }
+      ],
+      "execution_time_ms": 2.8
+    },
+    {
+      "step_name": "Historical evidence: related case studies",
+      "cypher": "MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5",
+      "result_count": 1,
+      "sample_results": [
+        {
+          "case_name": null,
+          "magnitude": null,
+          "location": "西安市（100个社区实证分析）",
+          "date": null,
+          "demonstrated_actions": [
+            "构建社区尺度地震灾害风险评估模型"
+          ]
+        }
+      ],
+      "execution_time_ms": 3.6
+    }
+  ],
+  "cypher_chain_display": "\n──────────────────────────────────────────────────\nStep 1: Find relevant GovernanceMeasures by keywords + phase\nCypher: MATCH (m:GovernanceMeasure)-[:BELONGS_TO_PHASE]->(ph:GovernancePhase)\nWHERE (m.name CONTAINS '地震风险评估' OR m.description CONTAINS '地震风险评估' OR m.name CONTAINS '危险性分析' OR m.description CONTAINS '危险性分析' OR m.name CONTAINS '脆弱性评估' OR m.description CONTAINS '脆弱性评估' OR m.name CONTAINS '暴露评估' OR m.description CONTAINS '暴露评估' OR m.name CONTAINS '风险图' OR m.description CONTAINS '风险图') AND ph.name IN ['预防', '准备']\nOPTIONAL MATCH (m)-[:HAS_CATEGORY]->(cat:MeasureCategory)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       m.description AS measure_desc, m.priority AS priority,\n       ph.name AS phase, cat.name AS category\nORDER BY m.priority DESC\nLIMIT 10\nResults: 10 records (91.8ms)\n  Sample 1: {\"measure_id\": \"measure_risk_assessment_01\", \"measure_name\": \"社区地震风险评估制度\", \"measure_desc\": \"建立社区地震风险评估制度，要求社区建立并定期更新地震风险档案\", \"priority\": \"high\", \"phase\": \"预防\", \"category\": \"风险评估与监测\"}\n  Sample 2: {\"measure_id\": \"measure_risk_assessment_01\", \"measure_name\": \"社区地震风险评估制度\", \"measure_desc\": \"建立社区地震风险评估制度，要求社区建立并定期更新地震风险档案\", \"priority\": \"high\", \"phase\": \"预防\", \"category\": \"风险评估与监测\"}\n\n──────────────────────────────────────────────────\nStep 2: Upward: Measure ← PolicyClause ← PolicyDocument\nCypher: MATCH (pc:PolicyClause)-[:MANDATES]->(m:GovernanceMeasure)\nWHERE m.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\nOPTIONAL MATCH (pd:PolicyDocument)-[:CONTAINS]->(pc)\nRETURN m.entity_id AS measure_id, m.name AS measure_name,\n       pc.entity_id AS clause_id, pc.clause_text AS clause_text,\n       pc.clause_id AS clause_number,\n       pd.entity_id AS doc_id, pd.title AS doc_title,\n       pd.document_type AS doc_type\nLIMIT 15\nResults: 3 records (2.8ms)\n  Sample 1: {\"measure_id\": \"measure_risk_assessment_01\", \"measure_name\": \"社区地震风险评估制度\", \"clause_id\": \"clause_2_risk_assessment_system\", \"clause_text\": \"增设社区地震风险评估制度，要求社区建立并定期更新地震风险档案\", \"clause_number\": \"（2）\", \"doc\n  Sample 2: {\"measure_id\": \"measure_risk_assessment_01\", \"measure_name\": \"社区地震风险评估制度\", \"clause_id\": \"policy_clause_main_contents_01\", \"clause_text\": \"预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。\", \"cl\n\n──────────────────────────────────────────────────\nStep 3: Historical evidence: related case studies\nCypher: MATCH (a:CommunityAction)-[:DEMONSTRATED_IN]->(c:CaseStudy)\nWHERE a.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\n   OR EXISTS {\n       MATCH (m:GovernanceMeasure)-[:OPERATIONALIZED_BY]->(a)\n       WHERE m.entity_id IN [\"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\", \"measure_risk_assessment_01\"]\n   }\nRETURN c.earthquake_name AS case_name, c.magnitude AS magnitude,\n       c.location AS location, c.date AS date,\n       collect(DISTINCT a.name) AS demonstrated_actions\nLIMIT 5\nResults: 1 records (3.6ms)\n  Sample 1: {\"case_name\": null, \"magnitude\": null, \"location\": \"西安市（100个社区实证分析）\", \"date\": null, \"demonstrated_actions\": [\"构建社区尺度地震灾害风险评估模型\"]}",
+  "evidence": [
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_risk_assessment_01",
+        "name": "社区地震风险评估制度"
+      },
+      "clause": {
+        "id": "clause_2_risk_assessment_system",
+        "text": "增设社区地震风险评估制度，要求社区建立并定期更新地震风险档案",
+        "number": "（2）"
+      },
+      "document": {
+        "id": "policy_doc_fangzhen_01",
+        "title": "中华人民共和国防震减灾法（修订草案）",
+        "type": "law"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_risk_assessment_01",
+        "name": "社区地震风险评估制度"
+      },
+      "clause": {
+        "id": "policy_clause_main_contents_01",
+        "text": "预案主要内容：社区基本情况、风险评估、组织体系、疏散方案、响应程序、物资保障、信息报告、特殊群体保障、演练要求。",
+        "number": "三"
+      },
+      "document": {
+        "id": "policy_doc_kunming_community_earthquake_guideline_2019",
+        "title": "昆明市社区地震应急预案编制指南",
+        "type": "guideline"
+      }
+    },
+    {
+      "type": "policy_chain",
+      "measure": {
+        "id": "measure_risk_assessment_01",
+        "name": "社区地震风险评估制度"
+      },
+      "clause": {
+        "id": "clause_2_2_risk_assessment_01",
+        "text": "识别本社区地震脆弱性：建筑结构老旧程度、地质条件、特殊群体分布等。",
+        "number": "2.2"
+      },
+      "document": {
+        "id": "policy_doc_community_plan_01",
+        "title": "社区地震应急预案（示范文本）",
+        "type": "emergency_plan"
+      }
+    },
+    {
+      "type": "case_evidence",
+      "case": null,
+      "magnitude": null,
+      "location": "西安市（100个社区实证分析）",
+      "actions": [
+        "构建社区尺度地震灾害风险评估模型"
+      ]
+    }
+  ],
+  "text_contexts": [],
+  "query_understanding": {
+    "intent": "action_seeking",
+    "governance_phases": [
+      "prevention",
+      "preparedness"
+    ],
+    "target_layers": [
+      "Measure",
+      "Action"
+    ],
+    "traversal_direction": "bottom_up",
+    "key_entities": [
+      "地震风险评估",
+      "危险性分析",
+      "脆弱性评估",
+      "暴露评估",
+      "风险图",
+      "房屋抗震能力",
+      "避难场所",
+      "救援资源",
+      "社区居民"
+    ],
+    "building_types": [],
+    "population_groups": [],
+    "cypher_hints": "Match (Community)-[:HAS_HAZARD]->(Earthquake)-[:AFFECTS]->(Exposure),(Vulnerability),(Capacity) => return links to (Risk_Map),(Prioritized_Mitigation),(Resource_Inventory). Look for actions: community_surveys, structural_assessments, GIS_mapping, drills, retrofit_programs, and related measures/policies."
+  },
+  "confidence": 0.88,
+  "mode": "graph_only",
+  "latency_seconds": 34.84
+}

@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_698cc51dab3b",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "地震后72小时黄金救援：社区第一响应者培训的重要性",
+    "date": "2022-05-10",
+    "authority": "新华网",
+    "url": "https://www.xinhuanet.com/2022/05-10/example.htm",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "新华网北京5月10日电 研究表明，地震后72小时是被压埋人员生存的'黄金窗口期'，而在大型地震中，专业救援力量难以在72小时内覆盖所有受灾区域，社区'第一响应者'的培训因此至关重要。\n\n应急管理部、中国地震局正在全国推广社区应急响应培训（CERT）项目，计划到2025年，在地震高风险城市的社区培训不少于100万名具备基本搜救和急救技能的'第一响应者'。\n\n培训内容主要包括：废墟搜索基本技能（听声识位、简单破拆）、基本急救技能（心肺复苏、止血包扎、骨折固定）、危险识别与规避、搜救团队协作等。\n\n成都市试点项目数据显示，接受培训的社区居民在模拟搜救演练中，搜救效率比未培训居民高出60%，响应时间快30%。参与者普遍反映培训对提高心理准备和技能信心有显著作用。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

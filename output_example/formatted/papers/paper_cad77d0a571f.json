@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_cad77d0a571f",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "基于案例推理的社区地震应急决策支持系统研究",
+    "date": "2021-12-28",
+    "authority": "杨帆, 刘一凡, 陈国良",
+    "url": "10.16208/j.issn1000-7024.2021.12.030",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "计算机工程与设计",
+    "doi": "10.16208/j.issn1000-7024.2021.12.030"
+  },
+  "content": {
+    "full_text": "本文提出了一种基于案例推理技术的社区地震应急决策支持系统。系统通过建立历史地震案例知识库，利用案例相似度匹配算法为社区应急决策者提供参考方案，并结合实际情况进行方案调整。系统在汶川、芦山、九寨沟等典型地震案例验证中取得了良好效果。",
+    "scope": "案例推理, 地震应急, 社区, 决策支持",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

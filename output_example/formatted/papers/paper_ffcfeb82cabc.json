@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_ffcfeb82cabc",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\english\\papers_english.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "all"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "Large Language Models Meet Knowledge Graphs: A Survey",
+    "date": "2023-06-14",
+    "authority": "Pan, S., Luo, L., Wang, Y., Chen, C., Wang, J., Wu, X.",
+    "url": "10.48550/arXiv.2306.08302",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "en",
+    "journal": "arXiv preprint",
+    "doi": "10.48550/arXiv.2306.08302"
+  },
+  "content": {
+    "full_text": "This survey explores the integration of large language models (LLMs) with knowledge graphs (KGs), categorizing approaches into: KG-enhanced LLMs, LLM-augmented KGs, and Synergized LLMs+KGs. We analyze over 100 papers on methods, benchmarks, and applications, revealing that hybrid approaches significantly outperform either approach alone on knowledge-intensive tasks requiring multi-hop reasoning.",
+    "scope": "large language models, knowledge graphs, survey, multi-hop reasoning, RAG",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

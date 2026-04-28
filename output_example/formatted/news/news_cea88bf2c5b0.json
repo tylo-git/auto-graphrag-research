@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_cea88bf2c5b0",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "农村地震高风险区房屋抗震改造工程全面推进",
+    "date": "2023-07-20",
+    "authority": "住房和城乡建设部官网",
+    "url": "https://www.mhurd.gov.cn/xinwen/2023/example.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "住房和城乡建设部会同应急管理部等部门，在四川、云南、甘肃、新疆、西藏等地震高风险省区全面推进农村房屋抗震改造工程，计划至2025年底完成100万户农村危旧房屋的抗震加固改造任务。\n\n住建部相关负责人介绍，农村房屋抗震改造工程分为两类：一类是对具备改造条件的危旧房屋实施原地抗震加固，采用加设构造柱、圈梁、抗震墙等技术手段；另一类是对无法改造的危房实施拆除重建，新建房屋须符合现行抗震设防标准。\n\n工程实施过程中，县、乡镇、村三级政府建立联动工作机制，居委会和村委会负责排查上报、协调入户施工、建立改造台账等工作。中央财政对西部困难地区给予补贴支持，确保农村低收入群众能够得到改造支持。\n\n目前工程进展顺利，第一年已完成约30万户改造任务，受益农村居民对工程给予高度评价。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

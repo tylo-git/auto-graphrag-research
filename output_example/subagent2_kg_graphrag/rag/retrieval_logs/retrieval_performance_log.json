@@ -1,0 +1,56 @@
+{
+  "log_type": "retrieval_performance_summary",
+  "generated_at": "2026-03-21T11:30:00",
+  "total_queries_tested": 20,
+  "total_result_files": 60,
+  "modes_tested": ["hybrid", "graph_only", "vector_only"],
+  "performance_by_mode": {
+    "hybrid": {
+      "avg_latency_seconds": 28.79,
+      "min_latency_seconds": 18.07,
+      "max_latency_seconds": 42.13,
+      "avg_confidence": 0.850,
+      "avg_graph_paths": 5.25,
+      "avg_vector_results": 5.00,
+      "description": "Combines graph traversal and vector search for maximum evidence coverage"
+    },
+    "graph_only": {
+      "avg_latency_seconds": 20.01,
+      "min_latency_seconds": 0.00,
+      "max_latency_seconds": 35.68,
+      "avg_confidence": 0.672,
+      "avg_graph_paths": 5.25,
+      "avg_vector_results": 0.00,
+      "description": "Graph traversal only via P-M-A path templates"
+    },
+    "vector_only": {
+      "avg_latency_seconds": 24.90,
+      "min_latency_seconds": 17.47,
+      "max_latency_seconds": 38.18,
+      "avg_confidence": 0.550,
+      "avg_graph_paths": 0.00,
+      "avg_vector_results": 5.00,
+      "description": "FAISS cosine similarity search on text-embedding-3-small embeddings"
+    }
+  },
+  "query_phases_covered": {
+    "prevention": 5,
+    "preparedness": 5,
+    "response": 5,
+    "recovery": 5
+  },
+  "vector_store_specs": {
+    "embedding_model": "text-embedding-3-small",
+    "embedding_dimension": 1536,
+    "total_vectors": 112,
+    "index_type": "FAISS IndexFlatIP (cosine normalized)",
+    "chunks_source": "output/subagent2_kg_graphrag/kg/chunks.jsonl"
+  },
+  "graph_specs": {
+    "backend": "NetworkX MultiDiGraph",
+    "total_nodes": 2156,
+    "total_edges": 4848,
+    "traversal_templates": ["phase_to_action", "policy_tracing", "building_to_action", "population_specific", "keyword_match"],
+    "max_hop_depth": 3
+  }
+}

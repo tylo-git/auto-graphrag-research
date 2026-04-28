@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_e0c0d7e1b71f",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "prevention"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "社区与政府协同：构建社区地震治理协同机制",
+    "date": "2023-11-01",
+    "authority": "人民网",
+    "url": "https://www.people.com.cn/n1/2023/1101/c32306-example.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": ""
+  },
+  "content": {
+    "full_text": "如何构建有效的社区地震治理协同机制，让国家防震减灾政策真正落地到社区层面，是当前基层应急治理体系建设的重要课题。\n\n研究表明，当前社区地震治理面临三个协同挑战：\n（1）纵向协同不畅：国家政策要求与基层社区能力之间存在落差；\n（2）横向协同不足：社区与相邻社区、企业单位、学校等缺乏有效协同机制；\n（3）内部协同弱：社区内部各功能小组之间协调有余而配合不足。\n\n成都市武侯区的探索提供了一种解决思路：建立'街道统筹+社区落实+专业支撑'的三层协同机制，街道层面制定统一标准和培训机制，社区层面负责具体实施，区应急管理局提供专业技术指导和资源支持，形成清晰的分工体系。\n\n上海徐汇区则通过'社区应急联合会'形式，将辖区内学校、医院、企业等单位纳入社区应急响应体系，建立了跨主体的联合应急机制，提高了整体应急能力。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

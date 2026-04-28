@@ -1,0 +1,5 @@
+Ref,Authors,Year,LLM Application,Domain,Method,KG Integration,Evaluation,Key Findings,Limitations
+[19],Ma et al.,2025,LLM + KG for QA synthesis,General KGQA,LLM-as-reasoner over KG,LLM navigates KG structure,Benchmark QA metrics,LLMs serve as flexible KG reasoning engines,No governance domain; no hierarchical traversal
+[20],Jiang et al.,2023,Multi-hop KGQA,General KG benchmarks,Unified retrieval + reasoning,Unified entity retrieval + path reasoning,"MetaQA, WebQSP",Joint retrieval-reasoning improves multi-hop QA,Pre-LLM era; no domain adaptation; no governance
+[2],Zhou W et al.,2025,LLM-based earthquake KGQA,Earthquake emergency,LLM extraction + QA pipeline,LLM-extracted KG entities,89-90% QA accuracy,LLM-based KG achieves competitive QA accuracy,Flat ontology; no cross-level traversal
+[1],Yao L et al.,2025,KG + RAG for earthquake QA,Earthquake emergency,KG construction + RAG generation,KG provides retrieval context,QA accuracy evaluation,KG-to-RAG pipeline enables earthquake QA,Macro-level; flat ontology; no P-M-A hierarchy

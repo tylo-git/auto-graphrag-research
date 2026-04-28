@@ -1,0 +1,32 @@
+{
+  "formatted_id": "paper_ec958bd852c7",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\papers\\chinese\\papers_chinese.csv",
+  "source_type": "paper",
+  "ontology_layer": "Measure",
+  "governance_phases": [
+    "preparedness"
+  ],
+  "target_entities": [
+    "GovernanceMeasure",
+    "CommunityAction",
+    "DocumentSource"
+  ],
+  "metadata": {
+    "title": "地震应急演练效果评估与改进策略研究",
+    "date": "2022-02-28",
+    "authority": "田峰, 杨雪, 曹建国",
+    "url": "10.13409/j.cnki.jdpme.2022.01.008",
+    "jurisdiction": "academic",
+    "doc_type": "paper",
+    "language": "zh",
+    "journal": "防灾减灾工程学报",
+    "doi": "10.13409/j.cnki.jdpme.2022.01.008"
+  },
+  "content": {
+    "full_text": "本文通过问卷调查和现场观察，对全国20个城市50个社区的地震应急演练效果进行了系统评估。研究发现，演练频率、组织规范性和居民参与度是影响演练效果的关键因素。提出了'情景模拟+技能培训+总结反馈'的演练优化模型，并通过对照实验验证了其有效性。",
+    "scope": "地震应急演练, 效果评估, 社区, 优化策略",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:00"
+}

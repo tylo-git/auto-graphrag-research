@@ -1,0 +1,30 @@
+{
+  "formatted_id": "news_56b28bd5f3a4",
+  "source_path": "<PROJECT_ROOT>\\output\\subagent1_data_collection\\news\\news_articles.csv",
+  "source_type": "news",
+  "ontology_layer": "Action/Supporting",
+  "governance_phases": [
+    "recovery"
+  ],
+  "target_entities": [
+    "CommunityAction",
+    "CaseStudy",
+    "CommunityOrganization"
+  ],
+  "metadata": {
+    "title": "积石山地震后：如何让社区防灾更有效",
+    "date": "2024-01-18",
+    "authority": "人民网",
+    "url": "https://www.people.com.cn/n1/2024/0118/c32306-40161001.html",
+    "jurisdiction": "media",
+    "doc_type": "news",
+    "related_earthquake": "2023年积石山地震"
+  },
+  "content": {
+    "full_text": "人民网北京1月18日电 2023年12月18日积石山6.2级地震发生后，灾区农村社区防灾减灾能力不足的问题引发广泛关注。专家指出，此次地震深夜发生，大量房屋倒塌，老旧土坯房的脆弱性暴露无遗，加强农村社区防灾能力已刻不容缓。\n\n中国地震局专家表示，积石山地震再次证明，农村地区房屋抗震改造是减少人员伤亡的最根本措施。同时，应加快推进西部农村地区防震减灾宣传培训，提高居民自救互救能力。\n\n甘肃省应急管理厅已部署，将在灾区社区全面建立地震应急预案，培训社区应急志愿者队伍，配备应急物资，并着力补齐深夜地震应对的短板。\n\n记者在受灾社区采访时了解到，多个社区表示将利用灾后重建机遇，全面提升社区防震减灾基础能力，防止类似灾害再次造成重大损失。",
+    "scope": "",
+    "lessons_learned": [],
+    "community_actions": []
+  },
+  "formatted_at": "2026-03-20 14:49:01"
+}

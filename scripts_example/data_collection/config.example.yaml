@@ -1,0 +1,205 @@
+# ===================================================================
+# Data Collection Configuration — TEMPLATE
+# Project: Graph RAG-Enhanced Community Earthquake Governance
+#
+# Copy this to `config.yaml` and fill in your real API keys.
+# `config.yaml` is git-ignored.
+# ===================================================================
+
+# === General ===
+output_dir: "output/subagent1_data_collection"
+encoding: "utf-8"
+log_dir: "output/subagent1_data_collection/logs"
+
+# === Policy Document Collection ===
+policy_collection:
+  national_dir: "output/subagent1_data_collection/policy/national"
+  provincial_dir: "output/subagent1_data_collection/policy/provincial"
+  emergency_plans_dir: "output/subagent1_data_collection/policy/emergency_plans"
+  target_national: 5
+  target_provincial: 15
+  target_emergency_plans: 20
+  target_documents:
+    national:
+      - title: "中华人民共和国防震减灾法"
+        search_query: "中华人民共和国防震减灾法 全文"
+        doc_type: "law"
+        issuing_authority: "全国人民代表大会常务委员会"
+      - title: "中华人民共和国突发事件应对法"
+        search_query: "突发事件应对法 全文"
+        doc_type: "law"
+        issuing_authority: "全国人民代表大会常务委员会"
+      - title: "国家地震应急预案"
+        search_query: "国家地震应急预案 国务院"
+        doc_type: "emergency_plan"
+        issuing_authority: "国务院"
+      - title: "地震安全性评价管理条例"
+        search_query: "地震安全性评价管理条例"
+        doc_type: "regulation"
+        issuing_authority: "国务院"
+      - title: "建设工程抗震管理条例"
+        search_query: "建设工程抗震管理条例 2021"
+        doc_type: "regulation"
+        issuing_authority: "国务院"
+    provincial:
+      - "四川省防震减灾条例"
+      - "云南省防震减灾条例"
+      - "甘肃省防震减灾条例"
+      - "新疆维吾尔自治区防震减灾条例"
+      - "西藏自治区防震减灾条例"
+      - "青海省防震减灾条例"
+      - "河北省防震减灾条例"
+      - "山东省防震减灾条例"
+      - "福建省防震减灾条例"
+      - "广东省防震减灾条例"
+
+# === Technical Standards Collection ===
+standards_collection:
+  output_dir: "output/subagent1_data_collection/standards"
+  target_standards: 10
+  standards_list:
+    - code: "GB 50011"
+      title: "建筑抗震设计规范"
+      search_query: "GB 50011-2010 建筑抗震设计规范 2016修订版"
+    - code: "GB 50023"
+      title: "建筑抗震鉴定标准"
+      search_query: "GB 50023 建筑抗震鉴定标准"
+    - code: "GB 50367"
+      title: "混凝土结构加固设计规范"
+      search_query: "GB 50367 混凝土结构加固设计规范"
+    - code: "JGJ 116"
+      title: "建筑抗震加固技术规程"
+      search_query: "JGJ 116 建筑抗震加固技术规程"
+    - code: "GB 21734"
+      title: "地震应急避难场所场址及配套设施"
+      search_query: "GB 21734 地震应急避难场所"
+    - code: "GB/T 33744"
+      title: "社区应急避难场所建设规范"
+      search_query: "GB/T 33744 社区应急避难场所建设规范"
+
+# === Community Guidelines Collection ===
+guidelines_collection:
+  output_dir: "output/subagent1_data_collection/guidelines"
+  target_guidelines: 20
+  search_queries:
+    - "社区防震减灾指南 应急管理部"
+    - "社区地震应急手册"
+    - "社区防灾减灾工作指南"
+    - "防震减灾示范社区创建标准"
+    - "社区地震应急预案编制指南"
+    - "地震避险自救互救知识手册"
+    - "社区防震减灾宣传教育指南"
+
+# === Paper Collection ===
+paper_collection:
+  chinese_dir: "output/subagent1_data_collection/papers/chinese"
+  english_dir: "output/subagent1_data_collection/papers/english"
+  pdf_dir_chinese: "output/subagent1_data_collection/papers/chinese/pdfs"
+  pdf_dir_english: "output/subagent1_data_collection/papers/english/pdfs"
+  threshold_chinese: 30
+  threshold_english: 20
+  year_from: 2018
+  year_to: 2026
+  download_pdfs: true
+  chinese_queries:
+    - "社区防震减灾 社区地震治理"
+    - "社区应急管理 地震"
+    - "社区韧性 地震"
+    - "社区应急预案 地震"
+    - "社区应急演练 地震"
+    - "地震 社区治理措施"
+  english_queries:
+    - "community earthquake governance OR community earthquake preparedness"
+    - "community resilience earthquake governance measures"
+    - "community-based disaster risk reduction earthquake"
+    - "earthquake community knowledge graph"
+    - "graph RAG disaster earthquake"
+    - "earthquake emergency ontology knowledge graph"
+  semantic_scholar_fields: "title,abstract,authors,year,venue,externalIds,isOpenAccess,openAccessPdf,citationCount"
+
+# === Case Reports Collection ===
+cases_collection:
+  output_dir: "output/subagent1_data_collection/cases"
+  target_cases: 10
+  target_earthquakes:
+    - name: "2008年汶川地震"
+      magnitude: 8.0
+      date: "2008-05-12"
+      location: "四川省汶川县"
+      search_query: "汶川地震 灾后报告 社区响应"
+    - name: "2010年玉树地震"
+      magnitude: 7.1
+      date: "2010-04-14"
+      location: "青海省玉树县"
+      search_query: "玉树地震 灾后报告 社区响应"
+    - name: "2013年芦山地震"
+      magnitude: 7.0
+      date: "2013-04-20"
+      location: "四川省雅安市芦山县"
+      search_query: "芦山地震 灾后评估 社区应急"
+    - name: "2014年鲁甸地震"
+      magnitude: 6.5
+      date: "2014-08-03"
+      location: "云南省昭通市鲁甸县"
+      search_query: "鲁甸地震 灾后报告 社区响应"
+    - name: "2017年九寨沟地震"
+      magnitude: 7.0
+      date: "2017-08-08"
+      location: "四川省阿坝藏族羌族自治州九寨沟县"
+      search_query: "九寨沟地震 应急响应 社区"
+    - name: "2022年泸定地震"
+      magnitude: 6.8
+      date: "2022-09-05"
+      location: "四川省甘孜藏族自治州泸定县"
+      search_query: "泸定地震 灾后报告 社区响应"
+    - name: "2023年积石山地震"
+      magnitude: 6.2
+      date: "2023-12-18"
+      location: "甘肃省临夏回族自治州积石山县"
+      search_query: "积石山地震 灾后评估 社区应急"
+    - name: "2025年定日地震"
+      magnitude: 6.8
+      date: "2025-01-07"
+      location: "西藏自治区日喀则市定日县"
+      search_query: "定日地震 灾后报告 应急响应"
+
+# === News Article Collection ===
+news_collection:
+  output_dir: "output/subagent1_data_collection/news"
+  threshold: 100
+  date_from: "2018-01-01"
+  date_to: "2026-12-31"
+  search_queries:
+    - "地震 社区治理 防震减灾"
+    - "地震 社区应急 居委会"
+    - "防震减灾 社区 措施"
+    - "地震应急演练 社区"
+    - "地震避难场所 社区管理"
+    - "地震灾后重建 社区"
+    - "社区防震 志愿者 救援"
+  sources:
+    - name: "新华网"
+      base_url: "https://www.xinhuanet.com"
+    - name: "人民网"
+      base_url: "https://www.people.com.cn"
+    - name: "中国新闻网"
+      base_url: "https://www.chinanews.com.cn"
+
+# === API Keys (user must fill in) ===
+api_keys:
+  semantic_scholar: ""  # Optional, improves rate limits
+  apify: ""             # Optional, for Apify-based crawling
+
+# === Rate Limiting ===
+rate_limiting:
+  request_delay_seconds: 1.5
+  max_retries: 3
+  timeout_seconds: 30
+
+# === Data Quality ===
+quality:
+  min_text_length: 100  # Minimum characters for valid document text
+  required_fields_policy: ["doc_title", "doc_type", "jurisdiction", "issuing_authority", "doc_url"]
+  required_fields_paper: ["paper_title", "authors", "publication_date", "abstract"]
+  required_fields_news: ["article_title", "article_url", "publish_date", "source_name", "article_text"]
+  required_fields_case: ["earthquake_name", "magnitude", "date", "location", "report_title"]
