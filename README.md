@@ -65,7 +65,7 @@ The system is a deterministic pipeline of **8 Skills** (slash commands) and **3 
 <i>Figure: A real knowledge graph automatically constructed by the framework — every node and edge is extracted, verified, and persisted from real source material (zero fake sources policy).</i>
 </div>
 
-> 🌐 **Interactive version available.** The same graph is also published as a fully interactive HTML visualization → **[`graph.html`](graph.html)**. Open it locally, or browse it directly in your browser via [htmlpreview.github.io](https://htmlpreview.github.io/?https://github.com/<your-username>/Auto-GraphRAG-Research/blob/main/graph.html) (drag, zoom, click any node to inspect entities and relations).
+> 🌐 **Interactive version available.** The same graph is also published as a fully interactive HTML visualization → **[`graph.html`](graph.html)** ([download raw](https://raw.githubusercontent.com/tylo-git/auto-graphrag-research/main/graph.html)). Open it locally, or preview it directly in your browser via [htmlpreview.github.io](https://htmlpreview.github.io/?https://github.com/tylo-git/auto-graphrag-research/blob/main/graph.html) (drag, zoom, click any node to inspect entities and relations).
 
 ```
 USER IDEA

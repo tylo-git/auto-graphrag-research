@@ -65,7 +65,7 @@
 <i>图：框架在真实数据上自动构建的知识图谱——每一个节点和边都来自真实文献，并经过 DOI/arXiv/URL 验证（"零虚假来源"政策）。</i>
 </div>
 
-> 🌐 **同时提供交互式可视化版本。** 同一张图谱已发布为完整的交互式 HTML → **[`graph.html`](graph.html)**。可在本地直接打开，或通过 [htmlpreview.github.io](https://htmlpreview.github.io/?https://github.com/<your-username>/Auto-GraphRAG-Research/blob/main/graph.html) 在浏览器中浏览（支持拖拽、缩放、点击节点查看实体与关系详情）。
+> 🌐 **同时提供交互式可视化版本。** 同一张图谱已发布为完整的交互式 HTML → **[`graph.html`](graph.html)**（[下载原始文件](https://raw.githubusercontent.com/tylo-git/auto-graphrag-research/main/graph.html)）。可在本地直接打开，或通过 [htmlpreview.github.io](https://htmlpreview.github.io/?https://github.com/tylo-git/auto-graphrag-research/blob/main/graph.html) 在浏览器中浏览（支持拖拽、缩放、点击节点查看实体与关系详情）。
 
 ```
 用户 IDEA
