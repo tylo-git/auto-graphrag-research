@@ -1,0 +1,256 @@
+# ==============================================================
+# Auto-GraphRAG-Research — .gitignore
+# ==============================================================
+# Goal: prevent ANY API key, password, token, personal file path,
+# or local-only artifact from ever entering the public repo.
+# ==============================================================
+
+# ---------- 1. Secrets / Credentials ----------
+.env
+.env.*
+!.env.example
+*.env
+
+# Generic credential files
+credentials.json
+credentials.yaml
+secrets.json
+secrets.yaml
+secret.json
+secret.yaml
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# Cloud provider credentials
+.aws/
+.gcloud/
+.azure/
+service-account*.json
+gcp-key*.json
+
+# SSH / GPG
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.gpg
+.gnupg/
+
+# Local config overrides — keep templates only
+config.local.yaml
+config.local.yml
+config.local.json
+config.private.*
+*.local.yaml
+*.local.yml
+*.local.json
+
+# ---------- 2. Project-specific config with API keys ----------
+# These currently contain real API keys — DO NOT COMMIT
+scripts_example/kg_construction/config.yaml
+scripts_example/evaluation/config.yaml
+scripts_example/data_collection/config.yaml
+scripts/**/config.yaml
+.claude/skills/figure-generation/scripts/config.yaml
+
+# Keep the templates instead
+!**/config.example.yaml
+!**/config.template.yaml
+!**/config.sample.yaml
+
+# ---------- 3. Output / Generated artifacts ----------
+output/
+!output/.gitkeep
+output_test/
+output_local/
+output_real/
+research_test/
+*_test_output/
+
+# Local example/test material (contains personal absolute paths)
+output_example/
+scripts_example/
+
+# Per-skill working caches
+.claude/skills/**/cache/
+.claude/skills/**/.cache/
+
+# ---------- 4. Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual envs
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# mypy / ruff / type-checkers
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------- 5. Node / JS (if any tooling added later) ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+
+# ---------- 6. IDE / Editor ----------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+.factorypath
+
+# Cursor / Claude / Codeium / Windsurf local sessions
+.cursor/
+.claude/settings.local.json
+.claude/sessions/
+.claude/cache/
+.claude/logs/
+.claude/.local/
+.claudecode/
+.windsurf/
+.codeium/
+
+# ---------- 7. OS junk ----------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- 8. Large / binary research data ----------
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.parquet
+*.npy
+*.npz
+
+# Large model files
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Large media (keep README hero/KG image only — explicit allow below)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+# Allow promotional video reference, but the file itself is too large for git
+宣传/分享.mp4
+
+# ---------- 9. Databases / local stores ----------
+*.db
+*.sqlite
+*.sqlite3
+neo4j_data/
+neo4j_logs/
+*.dump
+
+# Vector stores / embeddings caches
+vector_store/
+embeddings/
+*.faiss
+*.index
+
+# ---------- 10. Logs ----------
+*.log
+logs/
+log/
+
+# ---------- 11. Personal / private docs ----------
+NOTES.private.md
+private/
+personal/
+*_private.*
+*.private.*
+
+# ---------- 12. Zotero exports (may contain unpublished metadata) ----------
+zotero_export*.json
+zotero_export*.bib
+
+# ---------- 13. Promotional folder — already migrated to assets/ ----------
+# Keep promo source material out of public repo (migrated to assets/)
+宣传/
+
+# ---------- 14. Backup files ----------
+*.bak
+*.backup
+*.orig
+*.rej
+*~
+
+# ---------- 15. Compressed archives (often contain raw data) ----------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ---------- 16. Allow-list (must come last) ----------
+# Re-allow specific small assets we DO want in the repo
+!assets/hero-banner.png
+!assets/knowledge-graph.png
+!graph.html
